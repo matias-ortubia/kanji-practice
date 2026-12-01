@@ -5,7 +5,7 @@ type Pt = { x: number; y: number };
 @Component({
   selector: 'app-writing-pad',
   standalone: true,
-  styleUrl: './writingPad.component.scss',
+  styleUrl: './writing-pad.component.scss',
   template: `
     <div class="backdrop" [class.on]="open()" (click)="open.set(false)"></div>
     <div class="sheet" [class.open]="open()">

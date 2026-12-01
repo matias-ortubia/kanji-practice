@@ -1,15 +1,15 @@
 import { Component, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { DeckService } from '../../../features/kanji/deck.service';
+import { DeckService } from '../deck.service';
 import { FuriganaPipe } from '../../../shared/furigana.pipe';
 import { Rating } from '../../../core/srs/srs.models';
-import { WritingPadComponent } from '../writingPad/writingPad.component';
+import { WritingPadComponent } from '../writing-pad/writing-pad.component';
 
 @Component({
   selector: 'app-study',
   standalone: true,
   imports: [FuriganaPipe, RouterLink, WritingPadComponent],
-  styleUrl: './study.component.scss',
+  styleUrl: '../../../shared/study.scss',
   template: `
     <div class="counts">
       <span><b>{{ deck.counts().new }}</b>sin ver</span>

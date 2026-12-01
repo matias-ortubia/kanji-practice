@@ -8,7 +8,7 @@ export const routes: Routes = [
     children: [
       { path: '', pathMatch: 'full', redirectTo: 'kanji' },
       { path: 'kanji', loadChildren: () => import('./features/kanji/kanji.routes').then(m => m.KANJI_ROUTES) },
-      // { path: 'gramatica', loadChildren: ... } más adelante
+      { path: 'gramatica', loadChildren: () => import('./features/grammar/grammar.routes').then(m => m.GRAMMAR_ROUTES) },
     ],
   },
   { path: '**', redirectTo: '' },

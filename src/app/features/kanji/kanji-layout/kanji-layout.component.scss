@@ -1,0 +1,42 @@
+:host {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.sub {
+  display: flex;
+  gap: 1rem;
+  padding: 0 0.9rem 0.4rem;
+}
+.sub a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+  font-size: 0.9rem;
+}
+.sub a.on {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+.decks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 0.9rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.decks button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.45rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+.decks .on {
+  background: var(--ink);
+  color: var(--paper);
+}

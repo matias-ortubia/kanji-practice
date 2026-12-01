@@ -33,26 +33,26 @@ export function previewGap(s: CardState, r: Rating, tick: number): number {
 }
 
 export function pickNext(
-  ids: string[], states: Record<string, CardState>, tick: number, avoid?: string,
+  ids: string[], states: Record<string, CardState>, tick: number,
+  avoid?: string | ((id: string) => boolean),
 ): string | null {
+  const skip = typeof avoid === 'function' ? avoid : (id: string) => id === avoid;
   const active = ids.filter(id => !states[id].suspended);
   const seen = active.filter(id => states[id].seen);
   const unseen = active.filter(id => !states[id].seen);
   const rnd = (a: string[]) => {
-    const pool = avoid && a.length > 1 ? a.filter(id => id !== avoid) : a;
-    return pool[Math.floor(Math.random() * pool.length)];
+    const pool = a.filter(id => !skip(id));
+    const src = pool.length ? pool : a;
+    return src[Math.floor(Math.random() * src.length)];
   };
 
-  // 1. las que ya les toca volver
   const due = seen.filter(id => states[id].due <= tick);
   if (due.length) return rnd(due);
 
-  // 2. una nueva, si no hay demasiadas en aprendizaje a la vez
   const learning = seen.filter(id => states[id].level < MASTERED_LEVEL).length;
   if (unseen.length && (learning < WORKING_SET || !seen.length)) return rnd(unseen);
 
-  // 3. nada vencido: la que esté más cerca de volver (nunca se queda sin tarjetas)
   const byDue = [...seen].sort((a, b) => states[a].due - states[b].due);
-  const next = byDue.find(id => id !== avoid) ?? byDue[0];
+  const next = byDue.find(id => !skip(id)) ?? byDue[0];
   return next ?? (unseen.length ? rnd(unseen) : null);
 }
