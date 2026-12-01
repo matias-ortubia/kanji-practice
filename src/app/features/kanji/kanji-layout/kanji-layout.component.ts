@@ -6,6 +6,7 @@ import { DeckService } from "../deck.service";
   selector: 'app-kanji-layout',
   standalone: true,
   imports: [RouterOutlet, RouterLink, RouterLinkActive],
+  styleUrl: './kanji-layout.component.scss',
   template: `
     <nav class="sub">
       <a routerLink="/kanji" routerLinkActive="on" [routerLinkActiveOptions]="{ exact: true }">Estudiar</a>
@@ -18,8 +19,7 @@ import { DeckService } from "../deck.service";
       }
     </div>
     <router-outlet />
-  `,
-  styleUrl: './kanji-layout.component.scss'
+  `
 })
 export class KanjiLayoutComponent {
   readonly deck = inject(DeckService);

@@ -6,6 +6,7 @@ import { KeigoService } from '../keigo.service';
   selector: 'app-keigo-study',
   standalone: true,
   imports: [ChoiceQuestionComponent],
+  styleUrl: '../../../../shared/study.scss',
   template: `
     <div class="counts">
       <span><b>{{ keigo.counts().new }}</b>sin ver</span>
@@ -20,8 +21,7 @@ import { KeigoService } from '../keigo.service';
         [correct]="v.correct" [explanation]="v.explanation"
         (done)="keigo.answer($event)" />
     }
-  `,
-  styleUrl: '../../../../shared/study.scss',
+  `
 })
 export class KeigoStudyComponent {
   readonly keigo = inject(KeigoService);
