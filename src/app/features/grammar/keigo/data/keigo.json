@@ -1,0 +1,171 @@
+{
+  "concepts": [
+    {
+      "id": "iku",
+      "base": "行[い]く・ 来[く]る",
+      "meaning": "ir / venir",
+      "forms": {
+        "sonkeigo": ["いらっしゃいます"],
+        "kenjougo": ["参[まい]ります"],
+        "teineigo": ["行[い]きます", "来[き]ます"]
+      }
+    },
+    {
+      "id": "iru",
+      "base": "いる",
+      "meaning": "estar (una persona)",
+      "forms": {
+        "sonkeigo": ["いらっしゃいます"],
+        "kenjougo": ["おります"],
+        "teineigo": ["います"]
+      }
+    },
+    {
+      "id": "iu",
+      "base": "言[い]う",
+      "meaning": "decir",
+      "forms": {
+        "sonkeigo": ["おっしゃいます"],
+        "kenjougo": ["申[もう]します"],
+        "teineigo": ["言[い]います"]
+      }
+    },
+    {
+      "id": "suru",
+      "base": "する",
+      "meaning": "hacer",
+      "forms": {
+        "sonkeigo": ["なさいます"],
+        "kenjougo": ["いたします"],
+        "teineigo": ["します"]
+      }
+    },
+    {
+      "id": "taberu",
+      "base": "食[た]べる・ 飲[の]む",
+      "meaning": "comer / beber",
+      "forms": {
+        "sonkeigo": ["召[め]し 上[あ]がります"],
+        "kenjougo": ["いただきます"],
+        "teineigo": ["食[た]べます", "飲[の]みます"]
+      },
+      "note": "いただきます también es la forma humilde de もらう (recibir)."
+    },
+    {
+      "id": "miru",
+      "base": "見[み]る",
+      "meaning": "ver, mirar",
+      "forms": {
+        "sonkeigo": ["ご 覧[らん]になります"],
+        "kenjougo": ["拝見[はいけん]します"],
+        "teineigo": ["見[み]ます"]
+      }
+    },
+    {
+      "id": "kiku",
+      "base": "聞[き]く",
+      "meaning": "escuchar, preguntar",
+      "forms": {
+        "sonkeigo": ["お 聞[き]きになります"],
+        "kenjougo": ["伺[うかが]います"],
+        "teineigo": ["聞[き]きます"]
+      }
+    },
+    {
+      "id": "shiru",
+      "base": "知[し]っている",
+      "meaning": "saber, conocer",
+      "forms": {
+        "sonkeigo": ["ご 存知[ぞんじ]です"],
+        "kenjougo": ["存[ぞん]じております"],
+        "teineigo": ["知[し]っています"]
+      }
+    },
+    {
+      "id": "omou",
+      "base": "思[おも]う",
+      "meaning": "pensar",
+      "forms": {
+        "kenjougo": ["存[ぞん]じます"],
+        "teineigo": ["思[おも]います"]
+      }
+    },
+    {
+      "id": "au",
+      "base": "会[あ]う",
+      "meaning": "encontrarse con",
+      "forms": {
+        "sonkeigo": ["お 会[あ]いになります"],
+        "kenjougo": ["お 目[め]にかかります"],
+        "teineigo": ["会[あ]います"]
+      }
+    },
+    {
+      "id": "azukaru",
+      "base": "預[あず]かる",
+      "meaning": "guardar, encargarse de (algo)",
+      "forms": {
+        "sonkeigo": ["お 預[あず]かりになります"],
+        "kenjougo": ["お 預[あず]かりします"],
+        "teineigo": ["預[あず]かります"]
+      }
+    },
+    {
+      "id": "ageru",
+      "base": "あげる",
+      "meaning": "dar (a otra persona)",
+      "forms": {
+        "kenjougo": ["差[さ]し 上[あ]げます"],
+        "teineigo": ["あげます"]
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "o-ni-narimasu",
+      "pattern": "お/ご～になります",
+      "register": "sonkeigo",
+      "example": "先生[せんせい]は もう お 帰[かえ]りになりました。",
+      "translation": "El profesor ya se retiró.",
+      "note": "お/ご + raíz del verbo + になります."
+    },
+    {
+      "id": "o-shimasu",
+      "pattern": "お/ご～します",
+      "register": "kenjougo",
+      "example": "私[わたし]が お 持[も]ちします。",
+      "translation": "Yo lo llevo.",
+      "note": "Se le saca ます a la forma ます y se agrega お/ご delante y します detrás."
+    },
+    {
+      "id": "passive",
+      "pattern": "受身[うけみ]（れる／られる）",
+      "register": "sonkeigo",
+      "example": "社長[しゃちょう]は 何時[なんじ]に 来[こ]られますか。",
+      "translation": "¿A qué hora llegará el presidente?",
+      "note": "La voz pasiva se usa con valor de respeto."
+    },
+    {
+      "id": "te-orimasu",
+      "pattern": "～て+おります",
+      "register": "kenjougo",
+      "example": "今[いま]、 資料[しりょう]を 作[つく]って おります。",
+      "translation": "Ahora estoy preparando los materiales."
+    },
+    {
+      "id": "te-irasshaimasu",
+      "pattern": "～て+いらっしゃいます",
+      "register": "sonkeigo",
+      "example": "先生[せんせい]は 今[いま]、 本[ほん]を 読[よ]んで いらっしゃいます。",
+      "translation": "El profesor está leyendo un libro ahora."
+    },
+    {
+      "id": "de-gozaimasu",
+      "pattern": "～でございます",
+      "register": "kenjougo",
+      "example": "こちらが 受付[うけつけ]で ございます。",
+      "translation": "Esta es la recepción.",
+      "note": "Forma muy formal de です."
+    }
+  ]
+}

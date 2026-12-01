@@ -1,0 +1,85 @@
+:host {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0 0.75rem calc(0.75rem + env(safe-area-inset-bottom));
+}
+.q {
+  padding: 1.25rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-align: center;
+  display: grid;
+  gap: 0.5rem;
+}
+p {
+  margin: 0;
+}
+.prompt {
+  font-family: var(--jp);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.7;
+}
+.hint {
+  color: var(--muted);
+}
+.options {
+  display: grid;
+  gap: 0.5rem;
+}
+.opt {
+  min-height: 56px;
+  padding: 0.7rem 0.8rem;
+  font-family: var(--jp);
+  font-size: 1.25rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.opt:disabled {
+  opacity: 1;
+}
+.opt.right {
+  background: var(--good);
+  border-color: var(--good);
+  color: #fff;
+}
+.opt.wrong {
+  background: var(--again);
+  border-color: var(--again);
+  color: #fff;
+}
+.feedback {
+  display: grid;
+  gap: 0.6rem;
+}
+.verdict {
+  font-weight: 700;
+}
+.verdict.ok {
+  color: var(--good);
+}
+.verdict.bad {
+  color: var(--again);
+}
+.explain {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.9;
+  text-align: center;
+}
+.next {
+  min-height: 52px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 600;
+}
