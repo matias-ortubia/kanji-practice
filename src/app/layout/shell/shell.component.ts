@@ -8,7 +8,7 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
   imports: [RouterOutlet, RouterLink, RouterLinkActive],
   template: `
     <header>
-      <span class="logo">漢字</span>
+      <span class="logo">勉強</span>
       <nav>
         <a routerLink="/kanji" routerLinkActive="on">Kanji</a>
         <a routerLink="/gramatica" routerLinkActive="on">Gramática</a>
