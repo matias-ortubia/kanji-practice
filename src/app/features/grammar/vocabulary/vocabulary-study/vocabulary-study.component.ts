@@ -8,6 +8,7 @@ import { VocabularyService } from '../vocabulary.service';
   selector: 'app-vocabulary-study',
   standalone: true,
   imports: [FuriganaPipe],
+  styleUrl: '../../../../shared/study.scss',
   template: `
     <div class="units">
       @for (u of vocab.units; track u) {
@@ -64,8 +65,7 @@ import { VocabularyService } from '../vocabulary.service';
         }
       </footer>
     }
-  `,
-  styleUrl: '../../../../shared/study.scss',
+  `
 })
 export class VocabularyStudyComponent {
   readonly vocab = inject(VocabularyService);

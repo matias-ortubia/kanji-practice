@@ -6,6 +6,7 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
   selector: 'app-shell',
   standalone: true,
   imports: [RouterOutlet, RouterLink, RouterLinkActive],
+  styleUrl: './shell.component.scss',
   template: `
     <header>
       <span class="logo">勉強</span>
@@ -15,7 +16,6 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
       </nav>
     </header>
     <router-outlet />
-  `,
-  styleUrl: './shell.component.scss',
+  `
 })
 export class ShellComponent {}
