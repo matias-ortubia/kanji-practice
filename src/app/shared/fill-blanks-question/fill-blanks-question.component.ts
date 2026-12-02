@@ -68,7 +68,7 @@ import { FuriganaPipe } from '../furigana.pipe';
         @if (!isRight()) {
           <p>
             Respuesta correcta:
-            <strong>{{ answers().join(' / ') }}</strong>
+            <strong>{{ getCorrectAnswersText() }}</strong>
           </p>
         }
 
@@ -90,7 +90,7 @@ import { FuriganaPipe } from '../furigana.pipe';
 export class FillBlanksQuestionComponent {
   readonly segments = input.required<string[]>();
   readonly options = input.required<string[]>();
-  readonly answers = input.required<string[]>();
+  readonly answers = input.required<(string | string[])[]>();
   readonly explanation = input('');
 
   @Output() done = new EventEmitter<boolean>();
@@ -124,7 +124,10 @@ export class FillBlanksQuestionComponent {
     this.filled().every(
       (optionIndex, blankIndex) =>
         optionIndex !== null &&
-        this.options()[optionIndex] === this.answers()[blankIndex]
+        this.isValidAnswer(
+          this.options()[optionIndex],
+          this.answers()[blankIndex]
+        )
     )
   );
 
@@ -172,12 +175,34 @@ export class FillBlanksQuestionComponent {
     const optionIndex = this.filled()[blankIndex];
 
     return optionIndex !== null &&
-      this.options()[optionIndex] === this.answers()[blankIndex];
+      this.isValidAnswer(
+        this.options()[optionIndex],
+        this.answers()[blankIndex]
+      );
+  }
+
+  isValidAnswer(
+    selected: string,
+    expected: string | string[]
+  ): boolean {
+    return Array.isArray(expected)
+      ? expected.includes(selected)
+      : selected === expected;
   }
 
   checkAnswers() {
     if (!this.complete() || this.checked()) return;
 
     this.validation.set(this.options());
+  }
+
+  getCorrectAnswersText(): string {
+    return this.answers()
+      .map(answer =>
+        Array.isArray(answer)
+          ? `(${answer.join(' o ')})`
+          : answer
+      )
+      .join(' / ');
   }
 }

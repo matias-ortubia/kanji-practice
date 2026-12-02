@@ -1,6 +1,6 @@
 import {
   ParticleQuestion,
-  ParticleQuestionView
+  ParticleQuestionView,
 } from './particles.models';
 
 function shuffle<T>(items: T[]): T[] {
@@ -22,21 +22,21 @@ export function present(
     throw new Error(`Cantidad de espacios inválida: ${question.id}`);
   }
 
-  const answers = [...question.answers];
+  // Cada respuesta alternativa aparece como opción.
+  // Conservamos repeticiones cuando corresponden a distintos espacios.
+  const correctOptions = question.answers.flatMap(answer =>
+    Array.isArray(answer) ? answer : [answer]
+  );
 
-  const distractors = shuffle(
-    [...new Set(question.distractors)].filter(option => !answers.includes(option))
-  ).slice(0, 3);
-
-  const options = shuffle([...answers, ...distractors]);
+  const distractors = [...new Set(question.distractors)]
+    .filter(option => !correctOptions.includes(option));
 
   return {
     segments: [...question.segments],
-    answers,
-    options,
-    explanation: `
-      <p>${question.translation}</p>
-      <p>${question.explanation}</p>
-    `
+    answers: question.answers.map(answer =>
+      Array.isArray(answer) ? [...answer] : answer
+    ),
+    options: shuffle([...correctOptions, ...distractors]),
+    explanation: `<p>${question.translation}</p><p>${question.explanation}</p>`,
   };
 }

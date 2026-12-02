@@ -7,8 +7,16 @@
         "この本[ほん]は有名[ゆうめい]な作家[さっか]",
         "書[か]かれました。"
       ],
-      "answers": ["によって"],
-      "distractors": ["について", "として", "にとって", "だけ", "ばかり"],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "だけ",
+        "ばかり"
+      ],
       "translation": "Este libro fue escrito por un autor famoso.",
       "explanation": "によって señala al agente de una acción expresada en voz pasiva."
     },
@@ -16,25 +24,41 @@
       "id": "u06-p002",
       "unit": 6,
       "segments": [
-        "インターネット",
-        "、世界中[せかいじゅう]の人[ひと]と話[はな]せるようになりました。"
+        "この絵[え]は有名[ゆうめい]な画家[がか]",
+        "描[か]かれました。"
       ],
-      "answers": ["によって"],
-      "distractors": ["について", "として", "にとって", "だけ", "しか"],
-      "translation": "Gracias a Internet, ahora podemos hablar con personas de todo el mundo.",
-      "explanation": "によって expresa el medio o la causa que hizo posible un cambio."
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "に",
+        "で",
+        "を"
+      ],
+      "translation": "Este cuadro fue pintado por un artista famoso.",
+      "explanation": "によって señala el agente en una oración pasiva."
     },
     {
       "id": "u06-p003",
       "unit": 6,
       "segments": [
-        "この町[まち]は観光客[かんこうきゃく]が増[ふ]えたこと",
-        "、にぎやかになりました。"
+        "この橋[はし]は多[おお]くの技術者[ぎじゅつしゃ]",
+        "建[た]てられました。"
       ],
-      "answers": ["によって"],
-      "distractors": ["について", "として", "にとって", "しか", "ばかり"],
-      "translation": "Esta ciudad se volvió más animada debido al aumento de turistas.",
-      "explanation": "によって indica una causa. Aquí, el aumento de turistas produjo un cambio en la ciudad."
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "に",
+        "で",
+        "を"
+      ],
+      "translation": "Este puente fue construido por muchos ingenieros.",
+      "explanation": "によって identifica a quienes realizaron la acción en la pasiva."
     },
     {
       "id": "u06-p004",
@@ -43,8 +67,16 @@
         "試験[しけん]",
         "合格[ごうかく]するために、毎日[まいにち]勉強[べんきょう]しています。"
       ],
-      "answers": ["に"],
-      "distractors": ["で", "を", "が", "として", "について"],
+      "answers": [
+        "に"
+      ],
+      "distractors": [
+        "で",
+        "を",
+        "が",
+        "として",
+        "について"
+      ],
       "translation": "Estudio todos los días para aprobar el examen.",
       "explanation": "合格する es un verbo que normalmente marca con に aquello que se aprueba. ために expresa la finalidad."
     },
@@ -55,8 +87,16 @@
         "健康[けんこう]",
         "ために、毎朝[まいあさ]運動[うんどう]しています。"
       ],
-      "answers": ["の"],
-      "distractors": ["に", "を", "が", "について", "として"],
+      "answers": [
+        "の"
+      ],
+      "distractors": [
+        "に",
+        "を",
+        "が",
+        "について",
+        "として"
+      ],
       "translation": "Hago ejercicio todas las mañanas por mi salud.",
       "explanation": "Con un sustantivo, la finalidad se expresa mediante Nのために."
     },
@@ -67,17 +107,36 @@
         "台風[たいふう]",
         "、飛行機[ひこうき]が欠航[けっこう]になりました。"
       ],
-      "answers": ["のために"],
-      "distractors": ["について", "として", "にとって", "だけ", "ばかり"],
+      "answers": [
+        "のために"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "だけ",
+        "ばかり"
+      ],
       "translation": "Debido al tifón, se canceló el vuelo.",
       "explanation": "Nのために también puede expresar una causa, especialmente cuando el resultado es desfavorable."
     },
     {
       "id": "u06-p007",
       "unit": 6,
-      "segments": ["弟[おとうと]はテレビをつけた", "寝[ね]てしまいました。"],
-      "answers": ["まま"],
-      "distractors": ["だけ", "ばかり", "しか", "として", "について"],
+      "segments": [
+        "弟[おとうと]はテレビをつけた",
+        "寝[ね]てしまいました。"
+      ],
+      "answers": [
+        "まま"
+      ],
+      "distractors": [
+        "だけ",
+        "ばかり",
+        "しか",
+        "として",
+        "について"
+      ],
       "translation": "Mi hermano menor se quedó dormido con la televisión encendida.",
       "explanation": "Vたまま indica que un estado se mantiene sin cambiar."
     },
@@ -88,270 +147,40 @@
         "靴[くつ]を履[は]いた",
         "部屋[へや]に入[はい]らないでください。"
       ],
-      "answers": ["まま"],
-      "distractors": ["だけ", "ばかり", "しか", "について", "として"],
+      "answers": [
+        "まま"
+      ],
+      "distractors": [
+        "だけ",
+        "ばかり",
+        "しか",
+        "について",
+        "として"
+      ],
       "translation": "No entres en la habitación con los zapatos puestos.",
       "explanation": "まま expresa que la acción se realiza manteniendo un estado anterior."
     },
     {
-      "id": "u07-p002",
-      "unit": 7,
-      "segments": [
-        "日本語[にほんご]を上手[じょうず]に話[はな]したい",
-        "、毎日[まいにち]練習[れんしゅう]したほうがいいです。"
-      ],
-      "answers": ["なら"],
-      "distractors": ["として", "について", "によって", "しか", "だけ"],
-      "translation": "Si querés hablar bien japonés, sería mejor practicar todos los días.",
-      "explanation": "なら toma una situación planteada y permite dar un consejo sobre ella."
-    },
-    {
-      "id": "u07-p003",
-      "unit": 7,
-      "segments": [
-        "時間[じかん]がある",
-        "、一緒[いっしょ]に映画[えいが]を見[み]ませんか。"
-      ],
-      "answers": ["なら"],
-      "distractors": ["として", "について", "によって", "しか", "ばかり"],
-      "translation": "Si tenés tiempo, ¿vemos una película juntos?",
-      "explanation": "なら introduce una condición tomada como punto de partida para una propuesta."
-    },
-    {
-      "id": "u07-p004",
-      "unit": 7,
-      "segments": [
-        "リサイクル",
-        "、まずごみを正[ただ]しく分[わ]けることが大切[たいせつ]です。"
-      ],
-      "answers": ["について"],
-      "distractors": ["によって", "として", "にとって", "だけ", "ばかり"],
-      "translation": "Con respecto al reciclaje, primero es importante separar correctamente la basura.",
-      "explanation": "について presenta el tema del que se habla."
-    },
-    {
-      "id": "u07-p005",
-      "unit": 7,
-      "segments": [
-        "この店[みせ]では古[ふる]い服[ふく]",
-        "、使[つか]わなくなった本[ほん]も売[う]っています。"
-      ],
-      "answers": ["だけでなく"],
-      "distractors": ["しか", "ばかり", "として", "について", "によって"],
-      "translation": "En esta tienda venden no solo ropa vieja, sino también libros que ya no se usan.",
-      "explanation": "だけでなく significa «no solamente... sino también»."
-    },
-    {
-      "id": "u08-p001",
-      "unit": 8,
-      "segments": [
-        "先生[せんせい]の説明[せつめい]",
-        "、少[すこ]し質問[しつもん]があります。"
-      ],
-      "answers": ["について"],
-      "distractors": ["によって", "として", "にとって", "しか", "ばかり"],
-      "translation": "Tengo algunas preguntas sobre la explicación del profesor.",
-      "explanation": "について indica el tema al que se refiere una pregunta."
-    },
-    {
-      "id": "u08-p002",
-      "unit": 8,
-      "segments": [
-        "将来[しょうらい]、日本語[にほんご]の教師[きょうし]",
-        "働[はたら]きたいです。"
-      ],
-      "answers": ["として"],
-      "distractors": ["について", "によって", "にとって", "だけ", "しか"],
-      "translation": "En el futuro quiero trabajar como profesor de japonés.",
-      "explanation": "として indica el papel o la función que desempeña una persona."
-    },
-    {
-      "id": "u08-p003",
-      "unit": 8,
-      "segments": [
-        "この建物[たてもの]は昔[むかし]、学校[がっこう]",
-        "使[つか]われていました。"
-      ],
-      "answers": ["として"],
-      "distractors": ["について", "によって", "にとって", "だけ", "ばかり"],
-      "translation": "Antiguamente este edificio se utilizaba como escuela.",
-      "explanation": "として expresa la función que cumplía el edificio."
-    },
-    {
-      "id": "u08-p004",
-      "unit": 8,
-      "segments": ["この問題[もんだい]", "、どう思[おも]いますか。"],
-      "answers": ["について"],
-      "distractors": ["として", "によって", "にとって", "だけ", "ばかり"],
-      "translation": "¿Qué pensás sobre este problema?",
-      "explanation": "について señala el asunto sobre el cual se solicita una opinión."
-    },
-    {
-      "id": "u08-p005",
-      "unit": 8,
-      "segments": ["国[くに]", "、あいさつの仕方[しかた]が違[ちが]います。"],
-      "answers": ["によって"],
-      "distractors": ["について", "として", "にとって", "だけ", "しか"],
-      "translation": "La manera de saludar cambia según el país.",
-      "explanation": "によって expresa que algo varía dependiendo de un factor."
-    },
-    {
-      "id": "u08-p006",
-      "unit": 8,
-      "segments": [
-        "私[わたし]",
-        "、家族[かぞく]は何[なに]よりも大切[たいせつ]です。"
-      ],
-      "answers": ["にとって"],
-      "distractors": ["によって", "について", "として", "だけ", "ばかり"],
-      "translation": "Para mí, la familia es más importante que cualquier otra cosa.",
-      "explanation": "にとって expresa el punto de vista o la valoración de alguien. Es una opción de contraste adicional, no una estructura principal del índice."
-    },
-    {
-      "id": "u08-p007",
-      "unit": 8,
-      "segments": [
-        "日本[にほん]の文化[ぶんか]",
-        "研究[けんきゅう]しています。"
-      ],
-      "answers": ["について"],
-      "distractors": ["として", "によって", "にとって", "だけ", "ばかり"],
-      "translation": "Estoy investigando sobre la cultura japonesa.",
-      "explanation": "について indica el tema de una investigación."
-    },
-    {
-      "id": "u09-p001",
-      "unit": 9,
-      "segments": [
-        "この会社[かいしゃ]では男性[だんせい]",
-        "女性[じょせい]も同[おな]じ仕事[しごと]をしています。"
-      ],
-      "answers": ["も"],
-      "distractors": ["しか", "だけ", "ばかり", "として", "について"],
-      "translation": "En esta empresa, tanto los hombres como las mujeres realizan el mismo trabajo.",
-      "explanation": "も añade otro elemento al mismo grupo. Aquí se relaciona con 女性も."
-    },
-    {
-      "id": "u09-p002",
-      "unit": 9,
-      "segments": [
-        "子[こ]どもが生[う]まれたので、父[ちち]も家事[かじ]",
-        "育児[いくじ]をするようになりました。"
-      ],
-      "answers": ["や"],
-      "distractors": ["しか", "だけ", "ばかり", "として", "について"],
-      "translation": "Desde que nació el bebé, mi padre empezó a ocuparse de tareas domésticas y del cuidado de los hijos, entre otras cosas.",
-      "explanation": "や enumera elementos de manera no exhaustiva."
-    },
-    {
-      "id": "u09-p003",
-      "unit": 9,
-      "segments": [
-        "家事[かじ]は女性[じょせい]",
-        "仕事[しごと]だと考[かんが]える人[ひと]もいます。"
-      ],
-      "answers": ["の"],
-      "distractors": ["が", "を", "で", "として", "について"],
-      "translation": "También hay personas que consideran que las tareas domésticas son trabajo de las mujeres.",
-      "explanation": "の vincula 女性 con 仕事 y expresa la relación entre ambos sustantivos."
-    },
-    {
-      "id": "u09-p004",
-      "unit": 9,
-      "segments": [
-        "この地域[ちいき]では高齢者[こうれいしゃ]が増[ふ]えている",
-        "、介護[かいご]の仕事[しごと]も増[ふ]えています。"
-      ],
-      "answers": ["一方で"],
-      "distractors": ["について", "によって", "として", "だけ", "しか"],
-      "translation": "En esta región está aumentando la población mayor y, paralelamente, también están aumentando los trabajos de cuidado.",
-      "explanation": "一方で puede presentar otro aspecto de una misma situación."
-    },
-    {
-      "id": "u10-p001",
-      "unit": 10,
-      "segments": [
-        "この漢字[かんじ]の読[よ]み方[かた]は、年齢[ねんれい]",
-        "違[ちが]うことがあります。"
-      ],
-      "answers": ["によって"],
-      "distractors": ["について", "として", "にとって", "だけ", "しか"],
-      "translation": "La lectura de este kanji puede variar según la edad.",
-      "explanation": "によって expresa variación en función de una característica."
-    },
-    {
-      "id": "u10-p002",
-      "unit": 10,
-      "segments": [
-        "今日[きょう]は母[はは]",
-        "、私[わたし]が晩[ばん]ご飯[はん]を作[つく]ります。"
-      ],
-      "answers": ["の代[か]わりに"],
-      "distractors": ["について", "によって", "として", "だけ", "ばかり"],
-      "translation": "Hoy voy a preparar la cena en lugar de mi madre.",
-      "explanation": "Nの代わりに expresa sustitución: una persona realiza algo en lugar de otra."
-    },
-    {
-      "id": "u10-p003",
-      "unit": 10,
-      "segments": [
-        "電車[でんしゃ]",
-        "、自転車[じてんしゃ]で学校[がっこう]へ行[い]きました。"
-      ],
-      "answers": ["の代[か]わりに"],
-      "distractors": ["について", "によって", "として", "だけ", "ばかり"],
-      "translation": "Fui a la escuela en bicicleta en vez de tomar el tren.",
-      "explanation": "の代わりに indica que se elige una alternativa en sustitución de otra."
-    },
-    {
-      "id": "u10-p004",
-      "unit": 10,
-      "segments": [
-        "先生[せんせい]",
-        "聞[き]かずに、自分[じぶん]で決[き]めてしまいました。"
-      ],
-      "answers": ["に"],
-      "distractors": ["を", "で", "が", "として", "について"],
-      "translation": "Decidí por mi cuenta sin preguntarle al profesor.",
-      "explanation": "聞く utiliza に para indicar a la persona a la que se le pregunta. 聞かずに significa «sin preguntar»."
-    },
-    {
-      "id": "u10-p005",
-      "unit": 10,
-      "segments": [
-        "朝[あさ]ご飯[はん]を食[た]べ",
-        "学校[がっこう]へ行[い]きました。"
-      ],
-      "answers": ["ずに"],
-      "distractors": ["だけ", "しか", "ばかり", "として", "について"],
-      "translation": "Fui a la escuela sin desayunar.",
-      "explanation": "Vない形からないを取ってずに expresa que no se realiza una acción antes de otra. 食べない pasa a 食べずに."
-    },
-    {
-      "id": "u10-p006",
-      "unit": 10,
-      "segments": [
-        "友達[ともだち]",
-        "頼[たの]まずに、自分[じぶん]で宿題[しゅくだい]をしました。"
-      ],
-      "answers": ["に"],
-      "distractors": ["を", "で", "が", "として", "について"],
-      "translation": "Hice la tarea por mi cuenta, sin pedir ayuda a mis amigos.",
-      "explanation": "頼む utiliza に para marcar a la persona a la que se le pide algo. 頼まずに expresa que no se realizó esa acción."
-    },
-
-    {
       "id": "u06-p009",
       "unit": 6,
       "segments": [
-        "この発明[はつめい]",
-        "、私[わたし]たちの生活[せいかつ]",
-        "便利[べんり]になりました。"
+        "この道具[どうぐ]は日本人[にほんじん]",
+        "発明[はつめい]され、今[いま]では世界中[せかいじゅう]",
+        "使[つか]われています。"
       ],
-      "answers": ["によって", "が"],
-      "distractors": ["について", "として", "にとって", "は", "を", "で"],
-      "translation": "Gracias a este invento, nuestra vida se volvió más cómoda.",
-      "explanation": "によって expresa la causa de un cambio. が marca aquello que cambió: 私たちの生活."
+      "answers": [
+        "によって",
+        "で"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "に",
+        "を",
+        "が"
+      ],
+      "translation": "Este instrumento fue inventado por japoneses y hoy se utiliza en todo el mundo.",
+      "explanation": "によって marca al agente de la pasiva; で indica el ámbito de uso."
     },
     {
       "id": "u06-p010",
@@ -361,8 +190,18 @@
         "作[つく]られ、世界中[せかいじゅう]",
         "使[つか]われています。"
       ],
-      "answers": ["によって", "で"],
-      "distractors": ["について", "として", "にとって", "に", "を", "が"],
+      "answers": [
+        "によって",
+        "で"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "に",
+        "を",
+        "が"
+      ],
       "translation": "Esta máquina fue fabricada por una empresa japonesa y se utiliza en todo el mundo.",
       "explanation": "によって identifica al agente de la pasiva. で señala el ámbito donde se utiliza la máquina."
     },
@@ -374,8 +213,18 @@
         "上手[じょうず]になるために、毎日[まいにち]ニュース",
         "聞[き]いています。"
       ],
-      "answers": ["が", "を"],
-      "distractors": ["は", "に", "で", "も", "について", "として"],
+      "answers": [
+        "が",
+        "を"
+      ],
+      "distractors": [
+        "は",
+        "に",
+        "で",
+        "も",
+        "について",
+        "として"
+      ],
       "translation": "Para mejorar mi japonés, escucho las noticias todos los días.",
       "explanation": "上手になる utiliza が para marcar la habilidad. を marca el objeto de 聞く. ために indica finalidad."
     },
@@ -387,8 +236,18 @@
         "かけたまま、ソファー",
         "寝[ね]てしまいました。"
       ],
-      "answers": ["を", "で"],
-      "distractors": ["に", "が", "は", "も", "だけ", "しか"],
+      "answers": [
+        "を",
+        "で"
+      ],
+      "distractors": [
+        "に",
+        "が",
+        "は",
+        "も",
+        "だけ",
+        "しか"
+      ],
       "translation": "Mi padre se quedó dormido en el sofá con los anteojos puestos.",
       "explanation": "を marca el objeto de かける. で indica dónde ocurrió la acción. たまま expresa un estado que se mantiene."
     },
@@ -400,8 +259,18 @@
         "、電車[でんしゃ]",
         "止[と]まってしまいました。"
       ],
-      "answers": ["のために", "が"],
-      "distractors": ["によって", "について", "として", "は", "を", "で"],
+      "answers": [
+        "のために",
+        "が"
+      ],
+      "distractors": [
+        "によって",
+        "について",
+        "として",
+        "は",
+        "を",
+        "で"
+      ],
       "translation": "Debido a las fuertes lluvias, los trenes terminaron deteniéndose.",
       "explanation": "のために expresa una causa. が marca el sujeto de 止まる."
     },
@@ -409,27 +278,204 @@
       "id": "u06-p014",
       "unit": 6,
       "segments": [
-        "この発明[はつめい]",
-        "、多[おお]くの人[ひと]",
+        "多[おお]くの人[ひと]",
+        "有名[ゆうめい]な医者[いしゃ]",
         "助[たす]けられました。"
       ],
-      "answers": ["によって", "が"],
-      "distractors": ["について", "として", "にとって", "を", "で", "は"],
-      "translation": "Gracias a este invento, muchas personas fueron ayudadas.",
-      "explanation": "によって señala la causa o el medio. が marca a las personas que recibieron la ayuda."
+      "answers": [
+        "が",
+        "によって"
+      ],
+      "distractors": [
+        "を",
+        "で",
+        "として",
+        "について",
+        "に"
+      ],
+      "translation": "Muchas personas fueron ayudadas por un médico famoso.",
+      "explanation": "が marca a quienes reciben la acción; によって identifica al agente de la pasiva."
     },
     {
-      "id": "u07-p006",
+      "id": "u06-p015",
+      "unit": 6,
+      "segments": [
+        "地震[じしん]",
+        "電車[でんしゃ]",
+        "止[と]まりました。"
+      ],
+      "answers": [
+        "のために",
+        "が"
+      ],
+      "distractors": [
+        "によって",
+        "として",
+        "を",
+        "で",
+        "に"
+      ],
+      "translation": "Los trenes se detuvieron a causa del terremoto.",
+      "explanation": "のために expresa causa; が marca el sujeto de 止まる."
+    },
+    {
+      "id": "u06-p016",
+      "unit": 6,
+      "segments": [
+        "日本[にほん]",
+        "留学[りゅうがく]するために、お金[かね]",
+        "貯[た]めています。"
+      ],
+      "answers": [
+        [
+          "に",
+          "へ"
+        ],
+        "を"
+      ],
+      "distractors": [
+        "で",
+        "が",
+        "は",
+        "として",
+        "について"
+      ],
+      "translation": "Estoy ahorrando dinero para estudiar en Japón.",
+      "explanation": "に/へ expresan destino; ために expresa finalidad; を marca el objeto de 貯める."
+    },
+    {
+      "id": "u06-p017",
+      "unit": 6,
+      "segments": [
+        "電気[でんき]",
+        "つけたまま、部屋[へや]",
+        "出[で]てしまいました。"
+      ],
+      "answers": [
+        "を",
+        [
+          "を",
+          "から"
+        ]
+      ],
+      "distractors": [
+        "に",
+        "が",
+        "で",
+        "も",
+        "だけ"
+      ],
+      "translation": "Salí de la habitación dejando la luz encendida.",
+      "explanation": "を marca el objeto de つける; 部屋を出る y 部屋から出る son válidos; まま indica un estado mantenido."
+    },
+    {
+      "id": "u06-p018",
+      "unit": 6,
+      "segments": [
+        "この薬[くすり]",
+        "飲[の]むために、水[みず]",
+        "用意[ようい]しました。"
+      ],
+      "answers": [
+        "を",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "に",
+        "は",
+        "も"
+      ],
+      "translation": "Preparé agua para tomar este medicamento.",
+      "explanation": "ために expresa propósito; を marca los objetos de 飲む y 用意する."
+    },
+    {
+      "id": "u06-p019",
+      "unit": 6,
+      "segments": [
+        "この本[ほん]は多[おお]くの人[ひと]",
+        "読[よ]まれ、世界中[せかいじゅう]",
+        "知[し]られています。"
+      ],
+      "answers": [
+        "に",
+        [
+          "で",
+          "に"
+        ]
+      ],
+      "distractors": [
+        "を",
+        "が",
+        "へ",
+        "として",
+        "について"
+      ],
+      "translation": "Este libro es leído por mucha gente y conocido en todo el mundo.",
+      "explanation": "に señala el agente de la pasiva; 世界中で/に puede marcar el ámbito de reconocimiento."
+    },
+    {
+      "id": "u07-p002",
       "unit": 7,
       "segments": [
-        "この店[みせ]では服[ふく]",
-        "、古[ふる]い本[ほん]",
-        "売[う]っています。"
+        "日本語[にほんご]を上手[じょうず]に話[はな]したい",
+        "、毎日[まいにち]練習[れんしゅう]したほうがいいです。"
       ],
-      "answers": ["だけでなく", "も"],
-      "distractors": ["しか", "ばかり", "だけ", "を", "が", "について"],
-      "translation": "En esta tienda venden no solo ropa, sino también libros usados.",
-      "explanation": "だけでなく presenta algo que no es lo único. も añade el segundo elemento."
+      "answers": [
+        "なら"
+      ],
+      "distractors": [
+        "として",
+        "について",
+        "によって",
+        "しか",
+        "だけ"
+      ],
+      "translation": "Si querés hablar bien japonés, sería mejor practicar todos los días.",
+      "explanation": "なら toma una situación planteada y permite dar un consejo sobre ella."
+    },
+    {
+      "id": "u07-p003",
+      "unit": 7,
+      "segments": [
+        "時間[じかん]がある",
+        "、一緒[いっしょ]に映画[えいが]を見[み]ませんか。"
+      ],
+      "answers": [
+        "なら"
+      ],
+      "distractors": [
+        "として",
+        "について",
+        "によって",
+        "しか",
+        "ばかり"
+      ],
+      "translation": "Si tenés tiempo, ¿vemos una película juntos?",
+      "explanation": "なら introduce una condición tomada como punto de partida para una propuesta."
+    },
+    {
+      "id": "u07-p004",
+      "unit": 7,
+      "segments": [
+        "日本語[にほんご]が話[はな]せる",
+        "、まだ簡単[かんたん]な会話[かいわ]",
+        "できません。"
+      ],
+      "answers": [
+        "といっても",
+        "しか"
+      ],
+      "distractors": [
+        "として",
+        "について",
+        "だけ",
+        "ばかり",
+        "も"
+      ],
+      "translation": "Aunque digo que puedo hablar japonés, todavía solo puedo mantener conversaciones sencillas.",
+      "explanation": "といっても matiza una afirmación; しか + negación limita la capacidad."
     },
     {
       "id": "u07-p007",
@@ -439,8 +485,18 @@
         "、使[つか]わなくなった物[もの]",
         "売[う]ることができます。"
       ],
-      "answers": ["では", "を"],
-      "distractors": ["に", "が", "は", "も", "について", "として"],
+      "answers": [
+        "では",
+        "を"
+      ],
+      "distractors": [
+        "に",
+        "が",
+        "は",
+        "も",
+        "について",
+        "として"
+      ],
       "translation": "En un mercado de segunda mano se pueden vender cosas que ya no se utilizan.",
       "explanation": "では presenta el lugar o contexto donde es posible hacer algo. を marca el objeto de 売る."
     },
@@ -452,8 +508,18 @@
         "住[す]むなら、ごみの出[だ]し方[かた]",
         "覚[おぼ]えたほうがいいです。"
       ],
-      "answers": ["に", "を"],
-      "distractors": ["で", "が", "は", "も", "として", "について"],
+      "answers": [
+        "に",
+        "を"
+      ],
+      "distractors": [
+        "で",
+        "が",
+        "は",
+        "も",
+        "として",
+        "について"
+      ],
       "translation": "Si vas a vivir en Japón, sería mejor aprender cómo sacar la basura.",
       "explanation": "住む utiliza に para el lugar de residencia. を marca aquello que se aprende. なら introduce una condición."
     },
@@ -462,13 +528,22 @@
       "unit": 7,
       "segments": [
         "この町[まち]では、ペットボトル",
-        "缶[かん]",
-        "別々[べつべつ]に捨[す]てなければなりません。"
+        "缶[かん]の両方[りょうほう]",
+        "分[わ]けて捨[す]てなければなりません。"
       ],
-      "answers": ["と", "を"],
-      "distractors": ["や", "が", "に", "で", "も", "だけ"],
-      "translation": "En esta ciudad hay que tirar las botellas de plástico y las latas por separado.",
-      "explanation": "と une los dos elementos de una enumeración completa. を marca los objetos que se desechan."
+      "answers": [
+        "と",
+        "を"
+      ],
+      "distractors": [
+        "や",
+        "が",
+        "に",
+        "で",
+        "も"
+      ],
+      "translation": "En esta ciudad hay que separar y tirar tanto las botellas como las latas.",
+      "explanation": "両方 aclara que se enumeran ambos elementos: と; を marca el objeto de 捨てる."
     },
     {
       "id": "u07-p010",
@@ -478,10 +553,346 @@
         "読[よ]みたいなら、図書館[としょかん]",
         "行[い]ってみたらどうですか。"
       ],
-      "answers": ["を", "に"],
-      "distractors": ["が", "で", "は", "も", "として", "について"],
+      "answers": [
+        "を",
+        "に"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "も",
+        "として",
+        "について"
+      ],
       "translation": "Si querés leer libros en japonés, ¿por qué no probás ir a la biblioteca?",
       "explanation": "を marca lo que se quiere leer. に indica el destino. なら introduce la situación sobre la que se da una sugerencia."
+    },
+    {
+      "id": "u07-p011",
+      "unit": 7,
+      "segments": [
+        "古[ふる]い物[もの]",
+        "捨[す]てるものだと思[おも]っていましたが、今[いま]は修理[しゅうり]して家[いえ]",
+        "使[つか]うこともできます。"
+      ],
+      "answers": [
+        "は",
+        "で"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "に",
+        "へ",
+        "として"
+      ],
+      "translation": "Pensaba que las cosas viejas se tiraban, pero también se pueden reparar y usar.",
+      "explanation": "ものだ expresa una idea general; は marca el tema y で el lugar donde se reutiliza el objeto."
+    },
+    {
+      "id": "u07-p012",
+      "unit": 7,
+      "segments": [
+        "兄[あに]は学生[がくせい]",
+        "、アルバイト",
+        "働[はたら]いています。"
+      ],
+      "answers": [
+        "として",
+        "で"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "に",
+        "を",
+        "が"
+      ],
+      "translation": "Mi hermano trabaja a tiempo parcial mientras es estudiante.",
+      "explanation": "として expresa la condición de estudiante; で marca el ámbito del trabajo."
+    },
+    {
+      "id": "u07-p013",
+      "unit": 7,
+      "segments": [
+        "安[やす]い",
+        "、品質[ひんしつ]",
+        "悪[わる]いわけではありません。"
+      ],
+      "answers": [
+        "といっても",
+        "が"
+      ],
+      "distractors": [
+        "として",
+        "について",
+        "は",
+        "を",
+        "に"
+      ],
+      "translation": "Aunque sea barato, eso no significa que su calidad sea mala.",
+      "explanation": "といっても matiza la primera afirmación; が marca la calidad evaluada."
+    },
+    {
+      "id": "u07-p014",
+      "unit": 7,
+      "segments": [
+        "新[あたら]しい物[もの]を買[か]う",
+        "、今[いま]ある物[もの]を直[なお]した",
+        "いいと思[おも]います。"
+      ],
+      "answers": [
+        "より",
+        "ほうが"
+      ],
+      "distractors": [
+        "だけ",
+        "しか",
+        "として",
+        "について",
+        "に"
+      ],
+      "translation": "Creo que es mejor reparar lo que ya tenemos que comprar algo nuevo.",
+      "explanation": "V1よりV2ほうが compara dos acciones y señala la preferible."
+    },
+    {
+      "id": "u07-p015",
+      "unit": 7,
+      "segments": [
+        "時間[じかん]",
+        "あるなら、フリーマーケット",
+        "行[い]きませんか。"
+      ],
+      "answers": [
+        "が",
+        [
+          "に",
+          "へ"
+        ]
+      ],
+      "distractors": [
+        "を",
+        "で",
+        "は",
+        "について",
+        "として"
+      ],
+      "translation": "Si tenés tiempo, ¿vamos al mercado de segunda mano?",
+      "explanation": "なら introduce una condición; に/へ son válidos como destino."
+    },
+    {
+      "id": "u07-p016",
+      "unit": 7,
+      "segments": [
+        "母[はは]は私[わたし]",
+        "ごみ",
+        "分[わ]けて欲[ほ]しいと言[い]いました。"
+      ],
+      "answers": [
+        "に",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "として",
+        "について"
+      ],
+      "translation": "Mi madre dijo que quería que yo separara la basura.",
+      "explanation": "Vて欲しい expresa el deseo de que otro haga algo; に marca a esa persona y を el objeto."
+    },
+    {
+      "id": "u07-p017",
+      "unit": 7,
+      "segments": [
+        "先生[せんせい]は学生[がくせい]",
+        "授業中[じゅぎょうちゅう]",
+        "話[はな]さないで欲[ほ]しいと言[い]いました。"
+      ],
+      "answers": [
+        "に",
+        "に"
+      ],
+      "distractors": [
+        "を",
+        "が",
+        "で",
+        "は",
+        "として"
+      ],
+      "translation": "El profesor dijo que no quería que los alumnos hablaran durante la clase.",
+      "explanation": "Vないで欲しい expresa el deseo de que otra persona no haga algo."
+    },
+    {
+      "id": "u07-p018",
+      "unit": 7,
+      "segments": [
+        "雨[あめ]",
+        "降[ふ]ったら、家[いえ]",
+        "映画[えいが]を見[み]ます。"
+      ],
+      "answers": [
+        "が",
+        "で"
+      ],
+      "distractors": [
+        "を",
+        "に",
+        "は",
+        "も",
+        "として"
+      ],
+      "translation": "Si llueve, miraré una película en casa.",
+      "explanation": "たら introduce una condición; が marca el fenómeno y で el lugar de la acción."
+    },
+    {
+      "id": "u07-p019",
+      "unit": 7,
+      "segments": [
+        "日本[にほん]",
+        "行[い]くなら、京都[きょうと]",
+        "行[い]ってみたいです。"
+      ],
+      "answers": [
+        [
+          "に",
+          "へ"
+        ],
+        [
+          "に",
+          "へ"
+        ]
+      ],
+      "distractors": [
+        "で",
+        "を",
+        "が",
+        "として"
+      ],
+      "translation": "Si voy a Japón, me gustaría visitar Kioto.",
+      "explanation": "なら plantea una situación; に y へ son posibles con 行く en ambos espacios."
+    },
+    {
+      "id": "u08-p001",
+      "unit": 8,
+      "segments": [
+        "先生[せんせい]の説明[せつめい]",
+        "、少[すこ]し質問[しつもん]があります。"
+      ],
+      "answers": [
+        "について"
+      ],
+      "distractors": [
+        "によって",
+        "として",
+        "にとって",
+        "しか",
+        "ばかり"
+      ],
+      "translation": "Tengo algunas preguntas sobre la explicación del profesor.",
+      "explanation": "について indica el tema al que se refiere una pregunta."
+    },
+    {
+      "id": "u08-p002",
+      "unit": 8,
+      "segments": [
+        "将来[しょうらい]、日本語[にほんご]の教師[きょうし]",
+        "働[はたら]きたいです。"
+      ],
+      "answers": [
+        "として"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "にとって",
+        "だけ",
+        "しか"
+      ],
+      "translation": "En el futuro quiero trabajar como profesor de japonés.",
+      "explanation": "として indica el papel o la función que desempeña una persona."
+    },
+    {
+      "id": "u08-p003",
+      "unit": 8,
+      "segments": [
+        "この建物[たてもの]は昔[むかし]、学校[がっこう]",
+        "使[つか]われていました。"
+      ],
+      "answers": [
+        "として"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "にとって",
+        "だけ",
+        "ばかり"
+      ],
+      "translation": "Antiguamente este edificio se utilizaba como escuela.",
+      "explanation": "として expresa la función que cumplía el edificio."
+    },
+    {
+      "id": "u08-p004",
+      "unit": 8,
+      "segments": [
+        "この問題[もんだい]",
+        "、どう思[おも]いますか。"
+      ],
+      "answers": [
+        "について"
+      ],
+      "distractors": [
+        "として",
+        "によって",
+        "にとって",
+        "だけ",
+        "ばかり"
+      ],
+      "translation": "¿Qué pensás sobre este problema?",
+      "explanation": "について señala el asunto sobre el cual se solicita una opinión."
+    },
+    {
+      "id": "u08-p005",
+      "unit": 8,
+      "segments": [
+        "国[くに]",
+        "、あいさつの仕方[しかた]が違[ちが]います。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "だけ",
+        "しか"
+      ],
+      "translation": "La manera de saludar cambia según el país.",
+      "explanation": "によって expresa que algo varía dependiendo de un factor."
+    },
+    {
+      "id": "u08-p007",
+      "unit": 8,
+      "segments": [
+        "日本[にほん]の文化[ぶんか]",
+        "研究[けんきゅう]しています。"
+      ],
+      "answers": [
+        "について"
+      ],
+      "distractors": [
+        "として",
+        "によって",
+        "にとって",
+        "だけ",
+        "ばかり"
+      ],
+      "translation": "Estoy investigando sobre la cultura japonesa.",
+      "explanation": "について indica el tema de una investigación."
     },
     {
       "id": "u08-p008",
@@ -491,8 +902,18 @@
         "日本[にほん]の文化[ぶんか]",
         "質問[しつもん]しました。"
       ],
-      "answers": ["に", "について"],
-      "distractors": ["を", "で", "として", "によって", "にとって", "が"],
+      "answers": [
+        "に",
+        "について"
+      ],
+      "distractors": [
+        "を",
+        "で",
+        "として",
+        "によって",
+        "にとって",
+        "が"
+      ],
       "translation": "Le hice preguntas al profesor sobre la cultura japonesa.",
       "explanation": "に indica a quién se dirige la pregunta. について indica el tema de la pregunta."
     },
@@ -504,17 +925,41 @@
         "働[はたら]いていて、病院[びょういん]",
         "毎日[まいにち]忙[いそが]しそうです。"
       ],
-      "answers": ["として", "では"],
-      "distractors": ["について", "によって", "にとって", "を", "が", "だけ"],
+      "answers": [
+        "として",
+        "では"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "にとって",
+        "を",
+        "が",
+        "だけ"
+      ],
       "translation": "Mi hermano trabaja como médico y parece estar ocupado todos los días en el hospital.",
       "explanation": "として indica la profesión o función. では establece el ámbito en el que se describe la situación."
     },
     {
       "id": "u08-p010",
       "unit": 8,
-      "segments": ["人[ひと]", "、考[かんが]え方[かた]", "違[ちが]います。"],
-      "answers": ["によって", "が"],
-      "distractors": ["について", "として", "にとって", "を", "で", "も"],
+      "segments": [
+        "人[ひと]",
+        "、考[かんが]え方[かた]",
+        "違[ちが]います。"
+      ],
+      "answers": [
+        "によって",
+        "が"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "を",
+        "で",
+        "も"
+      ],
       "translation": "La manera de pensar varía según la persona.",
       "explanation": "によって indica el factor que determina la variación. が marca aquello que varía."
     },
@@ -526,8 +971,18 @@
         "調[しら]べて、クラス",
         "発表[はっぴょう]しました。"
       ],
-      "answers": ["について", "で"],
-      "distractors": ["によって", "として", "にとって", "を", "が", "も"],
+      "answers": [
+        "について",
+        "で"
+      ],
+      "distractors": [
+        "によって",
+        "として",
+        "にとって",
+        "を",
+        "が",
+        "も"
+      ],
       "translation": "Investigué sobre las costumbres japonesas y las presenté en clase.",
       "explanation": "について marca el tema de la investigación. で indica el contexto donde se hizo la presentación."
     },
@@ -539,36 +994,277 @@
         "作[つく]られ、世界中[せかいじゅう]",
         "人気[にんき]があります。"
       ],
-      "answers": ["によって", "で"],
-      "distractors": ["について", "として", "にとって", "を", "が", "も"],
+      "answers": [
+        "によって",
+        "で"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "を",
+        "が",
+        "も"
+      ],
       "translation": "Esta película fue realizada por un director famoso y es popular en todo el mundo.",
       "explanation": "によって marca al agente de la pasiva. で indica el ámbito donde tiene popularidad."
     },
     {
-      "id": "u08-p013",
+      "id": "u08-p014",
       "unit": 8,
       "segments": [
-        "留学生[りゅうがくせい]",
-        "、日本語[にほんご]で自分[じぶん]の意見[いけん]",
-        "言[い]うのは難[むずか]しいことがあります。"
+        "私[わたし]",
+        "料理[りょうり]しているあいだ、弟[おとうと]",
+        "テレビを見[み]ていました。"
       ],
-      "answers": ["にとって", "を"],
-      "distractors": ["によって", "について", "として", "が", "で", "も"],
-      "translation": "Para los estudiantes extranjeros, a veces es difícil expresar sus opiniones en japonés.",
-      "explanation": "にとって expresa desde qué perspectiva se evalúa la dificultad. を marca el objeto de 言う."
+      "answers": [
+        "が",
+        "は"
+      ],
+      "distractors": [
+        "を",
+        "で",
+        "に",
+        "も"
+      ],
+      "translation": "Mientras yo cocinaba, mi hermano miraba televisión.",
+      "explanation": "あいだ expresa dos situaciones simultáneas; が identifica al sujeto subordinado y は al tema principal."
     },
     {
-      "id": "u09-p005",
+      "id": "u08-p015",
+      "unit": 8,
+      "segments": [
+        "授業[じゅぎょう]",
+        "あいだに、友達[ともだち]",
+        "メールが届[とど]きました。"
+      ],
+      "answers": [
+        "の",
+        "から"
+      ],
+      "distractors": [
+        "に",
+        "を",
+        "で",
+        "が",
+        "として"
+      ],
+      "translation": "Durante la clase me llegó un mensaje de un amigo.",
+      "explanation": "あいだに indica un acontecimiento puntual dentro de un período; の une el sustantivo con あいだに."
+    },
+    {
+      "id": "u08-p016",
+      "unit": 8,
+      "segments": [
+        "日本語[にほんご]が話[はな]せる",
+        "、漢字[かんじ]",
+        "全部[ぜんぶ]読[よ]めるわけではありません。"
+      ],
+      "answers": [
+        "からといって",
+        "が"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "を",
+        "に",
+        "は"
+      ],
+      "translation": "Que alguien pueda hablar japonés no significa que pueda leer todos los kanji.",
+      "explanation": "わけではない niega una conclusión general; が marca la capacidad de lectura."
+    },
+    {
+      "id": "u08-p017",
+      "unit": 8,
+      "segments": [
+        "毎日[まいにち]勉強[べんきょう]していても、言葉[ことば]",
+        "忘[わす]れること",
+        "あります。"
+      ],
+      "answers": [
+        "を",
+        "が"
+      ],
+      "distractors": [
+        "に",
+        "で",
+        "も",
+        "しか"
+      ],
+      "translation": "Aunque estudie todos los días, a veces olvido palabras.",
+      "explanation": "Vることがある expresa que algo ocurre en ocasiones; を marca el objeto de 忘れる."
+    },
+    {
+      "id": "u08-p018",
+      "unit": 8,
+      "segments": [
+        "先生[せんせい]",
+        "来[く]るまで、教室[きょうしつ]",
+        "待[ま]っていてください。"
+      ],
+      "answers": [
+        "が",
+        "で"
+      ],
+      "distractors": [
+        "を",
+        "に",
+        "へ",
+        "として"
+      ],
+      "translation": "Esperen en el aula hasta que llegue el profesor.",
+      "explanation": "Vるまで señala el límite temporal; が marca al sujeto de 来る y で el lugar de esperar."
+    },
+    {
+      "id": "u08-p019",
+      "unit": 8,
+      "segments": [
+        "国[くに]",
+        "、あいづちの仕方[しかた]",
+        "違[ちが]うことがあります。"
+      ],
+      "answers": [
+        "によって",
+        "が"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "を",
+        "で",
+        "に"
+      ],
+      "translation": "La manera de responder mientras escuchamos puede variar según el país.",
+      "explanation": "によって indica variación según un factor; が marca aquello que cambia."
+    },
+    {
+      "id": "u08-p020",
+      "unit": 8,
+      "segments": [
+        "この問題[もんだい]",
+        "、先生[せんせい]",
+        "質問[しつもん]しました。"
+      ],
+      "answers": [
+        "について",
+        "に"
+      ],
+      "distractors": [
+        "によって",
+        "として",
+        "を",
+        "が",
+        "で"
+      ],
+      "translation": "Le pregunté al profesor sobre este problema.",
+      "explanation": "について indica tema; に marca al destinatario de la pregunta."
+    },
+    {
+      "id": "u08-p021",
+      "unit": 8,
+      "segments": [
+        "日本[にほん]",
+        "住[す]んでいるからといって、日本語[にほんご]",
+        "上手[じょうず]なわけではありません。"
+      ],
+      "answers": [
+        "に",
+        "が"
+      ],
+      "distractors": [
+        "で",
+        "を",
+        "は",
+        "として",
+        "について"
+      ],
+      "translation": "Vivir en Japón no significa necesariamente hablar bien japonés.",
+      "explanation": "わけではない niega una conclusión necesaria; に con 住む y が con 上手."
+    },
+    {
+      "id": "u09-p001",
       "unit": 9,
       "segments": [
-        "この会社[かいしゃ]では、男性[だんせい]",
-        "女性[じょせい]",
-        "同[おな]じ仕事[しごと]をしています。"
+        "女性[じょせい]の社会進出[しゃかいしんしゅつ]",
+        "ともなって、働[はたら]き方[かた]",
+        "変[か]わってきました。"
       ],
-      "answers": ["も", "も"],
-      "distractors": ["だけ", "しか", "ばかり", "は", "が", "を"],
-      "translation": "En esta empresa, tanto los hombres como las mujeres realizan el mismo trabajo.",
-      "explanation": "NもNも indica que ambos elementos están incluidos. Se necesitan dos fichas も."
+      "answers": [
+        "に",
+        "も"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "で",
+        "は",
+        "として"
+      ],
+      "translation": "A medida que las mujeres se incorporan a la sociedad laboral, también han cambiado las formas de trabajar.",
+      "explanation": "にともなって vincula cambios; も añade el segundo fenómeno."
+    },
+    {
+      "id": "u09-p002",
+      "unit": 9,
+      "segments": [
+        "子[こ]どもが生[う]まれたので、父[ちち]も家事[かじ]",
+        "育児[いくじ]をするようになりました。"
+      ],
+      "answers": [
+        "や"
+      ],
+      "distractors": [
+        "しか",
+        "だけ",
+        "ばかり",
+        "として",
+        "について"
+      ],
+      "translation": "Desde que nació el bebé, mi padre empezó a ocuparse de tareas domésticas y del cuidado de los hijos, entre otras cosas.",
+      "explanation": "や enumera elementos de manera no exhaustiva."
+    },
+    {
+      "id": "u09-p003",
+      "unit": 9,
+      "segments": [
+        "家事[かじ]は女性[じょせい]",
+        "仕事[しごと]だと考[かんが]える人[ひと]もいます。"
+      ],
+      "answers": [
+        "の"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "で",
+        "として",
+        "について"
+      ],
+      "translation": "También hay personas que consideran que las tareas domésticas son trabajo de las mujeres.",
+      "explanation": "の vincula 女性 con 仕事 y expresa la relación entre ambos sustantivos."
+    },
+    {
+      "id": "u09-p004",
+      "unit": 9,
+      "segments": [
+        "父[ちち]は家[いえ]",
+        "仕事[しごと]をする一方[いっぽう]で、母[はは]は会社[かいしゃ]",
+        "働[はたら]いています。"
+      ],
+      "answers": [
+        "で",
+        "で"
+      ],
+      "distractors": [
+        "に",
+        "を",
+        "が",
+        "へ",
+        "として"
+      ],
+      "translation": "Mi padre trabaja en casa, mientras que mi madre trabaja en una empresa.",
+      "explanation": "一方で contrapone dos situaciones; で indica el lugar de las acciones."
     },
     {
       "id": "u09-p006",
@@ -578,49 +1274,340 @@
         "忙[いそが]しい一方[いっぽう]で、家族[かぞく]",
         "時間[じかん]も大切[たいせつ]にしています。"
       ],
-      "answers": ["で", "との"],
-      "distractors": ["が", "を", "に", "として", "について", "だけ"],
+      "answers": [
+        "で",
+        "との"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "に",
+        "として",
+        "について",
+        "だけ"
+      ],
       "translation": "Mi padre está ocupado con el trabajo, pero también valora el tiempo con su familia.",
       "explanation": "で indica la causa de estar ocupado. との relaciona 家族 con 時間. 一方で presenta otro aspecto de la situación."
-    },
-    {
-      "id": "u09-p007",
-      "unit": 9,
-      "segments": [
-        "昔[むかし]",
-        "比[くら]べて、今[いま]は女性[じょせい]",
-        "働[はたら]く機会[きかい]が増[ふ]えました。"
-      ],
-      "answers": ["に", "が"],
-      "distractors": ["で", "を", "は", "も", "について", "として"],
-      "translation": "En comparación con antes, hoy aumentaron las oportunidades de que las mujeres trabajen.",
-      "explanation": "に比べて introduce el punto de comparación. が marca el sujeto de 働く dentro de la oración que modifica 機会."
-    },
-    {
-      "id": "u09-p008",
-      "unit": 9,
-      "segments": [
-        "この町[まち]では、若[わか]い人[ひと]",
-        "高齢者[こうれいしゃ]",
-        "一緒[いっしょ]に活動[かつどう]しています。"
-      ],
-      "answers": ["も", "も"],
-      "distractors": ["だけ", "しか", "ばかり", "が", "を", "で"],
-      "translation": "En esta ciudad, tanto los jóvenes como las personas mayores participan juntos en actividades.",
-      "explanation": "も...も incluye ambos grupos. Es una práctica de partículas repetidas."
     },
     {
       "id": "u09-p009",
       "unit": 9,
       "segments": [
-        "日本[にほん]では、男性[だんせい]",
+        "男性[だんせい]",
         "育児[いくじ]",
-        "参加[さんか]する人[ひと]が増[ふ]えています。"
+        "参加[さんか]して欲[ほ]しいものです。"
       ],
-      "answers": ["も", "に"],
-      "distractors": ["だけ", "しか", "ばかり", "を", "で", "が"],
-      "translation": "En Japón está aumentando la cantidad de hombres que también participan en la crianza de los hijos.",
-      "explanation": "も expresa inclusión: los hombres también participan. 参加する utiliza に para señalar la actividad en la que se participa."
+      "answers": [
+        "にも",
+        "に"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "で",
+        "として",
+        "について"
+      ],
+      "translation": "Ojalá los hombres también participaran en la crianza de los hijos.",
+      "explanation": "Vて欲しいものだ expresa un deseo; に marca la actividad y にも a los hombres como participantes deseados."
+    },
+    {
+      "id": "u09-p010",
+      "unit": 9,
+      "segments": [
+        "人口[じんこう]",
+        "増[ふ]えるのにともなって、町[まち]",
+        "大[おお]きくなりました。"
+      ],
+      "answers": [
+        "が",
+        "が"
+      ],
+      "distractors": [
+        "を",
+        "で",
+        "に",
+        "も",
+        "として"
+      ],
+      "translation": "A medida que aumenta la población, la ciudad crece.",
+      "explanation": "にともなって expresa cambios relacionados; が marca los sujetos de ambos verbos."
+    },
+    {
+      "id": "u09-p011",
+      "unit": 9,
+      "segments": [
+        "技術[ぎじゅつ]",
+        "発展[はってん]するのにともなって、仕事[しごと]の仕方[しかた]",
+        "変[か]わっています。"
+      ],
+      "answers": [
+        "が",
+        "も"
+      ],
+      "distractors": [
+        "を",
+        "に",
+        "で",
+        "は",
+        "について"
+      ],
+      "translation": "A medida que avanza la tecnología, también cambia la forma de trabajar.",
+      "explanation": "にともなって vincula dos cambios; も añade el segundo fenómeno."
+    },
+    {
+      "id": "u09-p012",
+      "unit": 9,
+      "segments": [
+        "この仕事[しごと]は家[いえ]",
+        "できます。つまり、会社[かいしゃ]",
+        "行[い]く必要[ひつよう]がありません。"
+      ],
+      "answers": [
+        "で",
+        [
+          "に",
+          "へ"
+        ]
+      ],
+      "distractors": [
+        "を",
+        "が",
+        "は",
+        "として"
+      ],
+      "translation": "Este trabajo puede hacerse desde casa. Es decir, no es necesario ir a la empresa.",
+      "explanation": "つまり reformula una idea; で indica lugar y に/へ destino."
+    },
+    {
+      "id": "u09-p013",
+      "unit": 9,
+      "segments": [
+        "父[ちち]は料理[りょうり]",
+        "得意[とくい]です。一方[いっぽう]、母[はは]は掃除[そうじ]",
+        "得意[とくい]です。"
+      ],
+      "answers": [
+        "が",
+        "が"
+      ],
+      "distractors": [
+        "を",
+        "に",
+        "で",
+        "も"
+      ],
+      "translation": "Mi padre es bueno cocinando; por otro lado, mi madre es buena limpiando.",
+      "explanation": "一方 contrapone dos características; 得意 utiliza が."
+    },
+    {
+      "id": "u09-p014",
+      "unit": 9,
+      "segments": [
+        "この問題[もんだい]",
+        "重要[じゅうよう]であるため、全員[ぜんいん]",
+        "説明[せつめい]します。"
+      ],
+      "answers": [
+        "は",
+        "に"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "で",
+        "として"
+      ],
+      "translation": "Como este problema es importante, se lo explicaré a todos.",
+      "explanation": "である es una forma escrita/formal de だ; に marca el destinatario."
+    },
+    {
+      "id": "u09-p015",
+      "unit": 9,
+      "segments": [
+        "子[こ]どものころ、母[はは]",
+        "野菜[やさい]",
+        "食[た]べさせられました。"
+      ],
+      "answers": [
+        "に",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "も",
+        "として"
+      ],
+      "translation": "Cuando era chico, mi madre me obligaba a comer verduras.",
+      "explanation": "使役受身 expresa ser obligado a actuar; に indica quién obliga y を el objeto."
+    },
+    {
+      "id": "u09-p016",
+      "unit": 9,
+      "segments": [
+        "弟[おとうと]",
+        "部屋[へや]",
+        "片付[かたづ]けさせられました。"
+      ],
+      "answers": [
+        "に",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "も",
+        "として"
+      ],
+      "translation": "Mi hermano menor me obligó a ordenar la habitación.",
+      "explanation": "使役受身 indica obligación impuesta; に marca al causante y を el objeto."
+    },
+    {
+      "id": "u09-p017",
+      "unit": 9,
+      "segments": [
+        "もっと多[おお]くの人[ひと]",
+        "育児[いくじ]",
+        "参加[さんか]して欲[ほ]しいものです。"
+      ],
+      "answers": [
+        "に",
+        "に"
+      ],
+      "distractors": [
+        "が",
+        "を",
+        "で",
+        "として",
+        "について"
+      ],
+      "translation": "Ojalá más personas participaran en la crianza de los hijos.",
+      "explanation": "Vて欲しいものだ expresa un deseo intenso; に marca tanto al participante deseado como la actividad."
+    },
+    {
+      "id": "u09-p018",
+      "unit": 9,
+      "segments": [
+        "会社[かいしゃ]",
+        "、働[はたら]きやすい環境[かんきょう]",
+        "作[つく]って欲[ほ]しいものです。"
+      ],
+      "answers": [
+        "には",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "に",
+        "は",
+        "として"
+      ],
+      "translation": "Quisiera que las empresas crearan un entorno donde fuera fácil trabajar.",
+      "explanation": "Vて欲しいものだ expresa un deseo; には marca al destinatario enfatizado y を el objeto."
+    },
+    {
+      "id": "u10-p001",
+      "unit": 10,
+      "segments": [
+        "この漢字[かんじ]の読[よ]み方[かた]は、年齢[ねんれい]",
+        "違[ちが]うことがあります。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "だけ",
+        "しか"
+      ],
+      "translation": "La lectura de este kanji puede variar según la edad.",
+      "explanation": "によって expresa variación en función de una característica."
+    },
+    {
+      "id": "u10-p002",
+      "unit": 10,
+      "segments": [
+        "今日[きょう]は母[はは]",
+        "、私[わたし]が晩[ばん]ご飯[はん]を作[つく]ります。"
+      ],
+      "answers": [
+        "の代わりに"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "として",
+        "だけ",
+        "ばかり"
+      ],
+      "translation": "Hoy voy a preparar la cena en lugar de mi madre.",
+      "explanation": "Nの代わりに expresa sustitución: una persona realiza algo en lugar de otra."
+    },
+    {
+      "id": "u10-p003",
+      "unit": 10,
+      "segments": [
+        "電車[でんしゃ]",
+        "、自転車[じてんしゃ]で学校[がっこう]へ行[い]きました。"
+      ],
+      "answers": [
+        "の代わりに"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "として",
+        "だけ",
+        "ばかり"
+      ],
+      "translation": "Fui a la escuela en bicicleta en vez de tomar el tren.",
+      "explanation": "の代わりに indica que se elige una alternativa en sustitución de otra."
+    },
+    {
+      "id": "u10-p004",
+      "unit": 10,
+      "segments": [
+        "先生[せんせい]",
+        "聞[き]かずに、自分[じぶん]で決[き]めてしまいました。"
+      ],
+      "answers": [
+        "に"
+      ],
+      "distractors": [
+        "を",
+        "で",
+        "が",
+        "として",
+        "について"
+      ],
+      "translation": "Decidí por mi cuenta sin preguntarle al profesor.",
+      "explanation": "聞く utiliza に para indicar a la persona a la que se le pregunta. 聞かずに significa «sin preguntar»."
+    },
+    {
+      "id": "u10-p005",
+      "unit": 10,
+      "segments": [
+        "朝[あさ]ご飯[はん]を食[た]べ",
+        "学校[がっこう]へ行[い]きました。"
+      ],
+      "answers": [
+        "ずに"
+      ],
+      "distractors": [
+        "だけ",
+        "しか",
+        "ばかり",
+        "として",
+        "について"
+      ],
+      "translation": "Fui a la escuela sin desayunar.",
+      "explanation": "Vない形からないを取ってずに expresa que no se realiza una acción antes de otra. 食べない pasa a 食べずに."
     },
     {
       "id": "u10-p007",
@@ -630,8 +1617,18 @@
         "変[か]わること",
         "あります。"
       ],
-      "answers": ["によって", "が"],
-      "distractors": ["について", "として", "にとって", "を", "で", "も"],
+      "answers": [
+        "によって",
+        "が"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "を",
+        "で",
+        "も"
+      ],
       "translation": "La lectura de un kanji puede cambiar dependiendo de la palabra.",
       "explanation": "によって indica de qué depende el cambio. が forma parte de ことがある, que expresa que algo sucede en ocasiones."
     },
@@ -643,8 +1640,18 @@
         "代[か]わりに、電車[でんしゃ]",
         "会社[かいしゃ]へ行[い]きました。"
       ],
-      "answers": ["の", "で"],
-      "distractors": ["に", "を", "が", "として", "について", "だけ"],
+      "answers": [
+        "の",
+        "で"
+      ],
+      "distractors": [
+        "に",
+        "を",
+        "が",
+        "として",
+        "について",
+        "だけ"
+      ],
       "translation": "Hoy fui al trabajo en tren en lugar de ir en auto.",
       "explanation": "Nの代わりに expresa sustitución. で indica el medio de transporte."
     },
@@ -656,8 +1663,18 @@
         "聞[き]かずに、自分[じぶん]",
         "決[き]めてしまいました。"
       ],
-      "answers": ["に", "で"],
-      "distractors": ["を", "が", "は", "も", "として", "について"],
+      "answers": [
+        "に",
+        "で"
+      ],
+      "distractors": [
+        "を",
+        "が",
+        "は",
+        "も",
+        "として",
+        "について"
+      ],
       "translation": "Decidí por mi cuenta sin preguntarle al profesor.",
       "explanation": "に marca a la persona a la que se le pregunta. で aparece en 自分で, «por cuenta propia». ずに expresa que una acción no se realizó."
     },
@@ -669,8 +1686,18 @@
         "食[た]べずに、学校[がっこう]",
         "行[い]ってしまいました。"
       ],
-      "answers": ["を", "に"],
-      "distractors": ["が", "で", "は", "も", "だけ", "しか"],
+      "answers": [
+        "を",
+        "に"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "も",
+        "だけ",
+        "しか"
+      ],
       "translation": "Terminé yendo a la escuela sin desayunar.",
       "explanation": "を marca lo que no se comió. に indica el destino. 食べずに significa «sin comer»."
     },
@@ -682,8 +1709,18 @@
         "代[か]わりに、兄[あに]",
         "夕食[ゆうしょく]を作[つく]りました。"
       ],
-      "answers": ["の", "が"],
-      "distractors": ["に", "で", "を", "として", "について", "だけ"],
+      "answers": [
+        "の",
+        "が"
+      ],
+      "distractors": [
+        "に",
+        "で",
+        "を",
+        "として",
+        "について",
+        "だけ"
+      ],
       "translation": "Mi hermano mayor preparó la cena en lugar de mi madre.",
       "explanation": "の completa Nの代わりに. が marca a la persona que realizó la acción."
     },
@@ -695,86 +1732,192 @@
         "、意味[いみ]",
         "変[か]わることがあります。"
       ],
-      "answers": ["によって", "が"],
-      "distractors": ["について", "として", "にとって", "を", "で", "は"],
+      "answers": [
+        "によって",
+        "が"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "を",
+        "で",
+        "は"
+      ],
       "translation": "El significado de las palabras japonesas puede cambiar según el contexto en el que se utilizan.",
       "explanation": "によって indica el factor del que depende el significado. が marca aquello que cambia."
     },
     {
-      "id": "u05-p001",
-      "unit": 5,
+      "id": "u10-p013",
+      "unit": 10,
       "segments": [
-        "財布[さいふ]に千円[せんえん]",
-        "入[はい]っていないので、昼[ひる]ご飯[はん]",
-        "買[か]えません。"
+        "電車[でんしゃ]",
+        "乗[の]る代[か]わりに、自転車[じてんしゃ]",
+        "行[い]きました。"
       ],
-      "answers": ["しか", "が"],
-      "distractors": ["だけ", "ばかり", "も", "は", "を", "で"],
-      "translation": "Como solamente tengo mil yenes en la billetera, no puedo comprar el almuerzo.",
-      "explanation": "しか se utiliza con una forma negativa para expresar una cantidad limitada. が marca aquello que no se puede comprar."
+      "answers": [
+        "に",
+        "で"
+      ],
+      "distractors": [
+        "を",
+        "が",
+        "へ",
+        "として",
+        "について"
+      ],
+      "translation": "Fui en bicicleta en lugar de tomar el tren.",
+      "explanation": "Vる代わりに expresa sustitución de acciones; に con 乗る y で para transporte."
     },
     {
-      "id": "u05-p002",
-      "unit": 5,
+      "id": "u10-p014",
+      "unit": 10,
       "segments": [
-        "弟[おとうと]はゲーム",
-        "していて、宿題[しゅくだい]",
-        "全然[ぜんぜん]しません。"
+        "母[はは]",
+        "代[か]わりに、私[わたし]",
+        "買[か]い物[もの]に行[い]きました。"
       ],
-      "answers": ["ばかり", "を"],
-      "distractors": ["だけ", "しか", "も", "が", "で", "として"],
-      "translation": "Mi hermano menor se la pasa jugando videojuegos y no hace nada de tarea.",
-      "explanation": "ばかり expresa una concentración excesiva en una actividad. を marca el objeto de する."
+      "answers": [
+        "の",
+        "が"
+      ],
+      "distractors": [
+        "に",
+        "を",
+        "で",
+        "として",
+        "について"
+      ],
+      "translation": "Fui de compras en lugar de mi madre.",
+      "explanation": "Nの代わりに expresa sustitución; が marca al sujeto de la acción."
     },
     {
-      "id": "u05-p003",
-      "unit": 5,
+      "id": "u10-p015",
+      "unit": 10,
       "segments": [
-        "昨日[きのう]は忙[いそが]しくて、水[みず]",
-        "飲[の]む時間[じかん]",
-        "ありませんでした。"
+        "最近[さいきん]、日本語[にほんご]",
+        "少[すこ]しずつ分[わ]かるようになってきました。"
       ],
-      "answers": ["を", "も"],
-      "distractors": ["しか", "だけ", "ばかり", "が", "に", "で"],
-      "translation": "Ayer estuve tan ocupado que ni siquiera tuve tiempo de beber agua.",
-      "explanation": "を marca el objeto de 飲む. も, acompañado de una negación, enfatiza que ni siquiera existió ese tiempo."
+      "answers": [
+        "が"
+      ],
+      "distractors": [
+        "を",
+        "に",
+        "で",
+        "は",
+        "として"
+      ],
+      "translation": "Últimamente he ido comprendiendo japonés poco a poco.",
+      "explanation": "てくる indica un cambio que llega hasta el presente; が marca lo que se comprende."
     },
     {
-      "id": "u05-p004",
-      "unit": 5,
+      "id": "u10-p016",
+      "unit": 10,
       "segments": [
-        "この漢字[かんじ]は何回[なんかい]",
-        "練習[れんしゅう]したのに、まだ覚[おぼ]えられません。"
+        "これからも日本語[にほんご]",
+        "勉強[べんきょう]していくつもりです。"
       ],
-      "answers": ["も"],
-      "distractors": ["しか", "だけ", "ばかり", "を", "が"],
-      "translation": "Aunque practiqué este kanji muchísimas veces, todavía no puedo recordarlo.",
-      "explanation": "数量表現＋も enfatiza una cantidad elevada o sorprendente. 何回も significa «muchísimas veces»."
+      "answers": [
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "に",
+        "で",
+        "は",
+        "として"
+      ],
+      "translation": "Tengo intención de seguir estudiando japonés de ahora en adelante.",
+      "explanation": "ていく indica continuidad hacia el futuro; を marca el objeto de 勉強する."
     },
     {
-      "id": "u05-p005",
-      "unit": 5,
+      "id": "u10-p017",
+      "unit": 10,
       "segments": [
-        "昨日[きのう]は試験[しけん]のために、五時間[ごじかん]",
-        "勉強[べんきょう]しました。"
+        "約束[やくそく]",
+        "守[まも]るべきだと、先生[せんせい]",
+        "言[い]われました。"
       ],
-      "answers": ["も"],
-      "distractors": ["しか", "だけ", "ばかり", "が", "を"],
-      "translation": "Ayer estudié nada menos que cinco horas para el examen.",
-      "explanation": "五時間も enfatiza que cinco horas es una cantidad considerable."
+      "answers": [
+        "を",
+        "に"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "として",
+        "について"
+      ],
+      "translation": "El profesor me dijo que hay que cumplir las promesas.",
+      "explanation": "べきだ expresa deber; を marca el objeto y に el agente de la pasiva."
     },
     {
-      "id": "u05-p006",
-      "unit": 5,
+      "id": "u10-p018",
+      "unit": 10,
       "segments": [
-        "この店[みせ]には、外国人[がいこくじん]のお客[きゃく]さん",
-        "何十人[なんじゅうにん]",
-        "来[き]ました。"
+        "人[ひと]",
+        "意見[いけん]を聞[き]かずに、勝手[かって]",
+        "決[き]めるべきではありません。"
       ],
-      "answers": ["が", "も"],
-      "distractors": ["しか", "だけ", "ばかり", "を", "で", "に"],
-      "translation": "A esta tienda vinieron nada menos que decenas de clientes extranjeros.",
-      "explanation": "が marca al sujeto. 何十人も enfatiza una cantidad elevada de personas."
+      "answers": [
+        "の",
+        "に"
+      ],
+      "distractors": [
+        "を",
+        "が",
+        "で",
+        "は",
+        "として"
+      ],
+      "translation": "No se debería decidir arbitrariamente sin escuchar las opiniones de los demás.",
+      "explanation": "ずに expresa ausencia de una acción; べきではない expresa que no se debería hacer algo."
+    },
+    {
+      "id": "u10-p019",
+      "unit": 10,
+      "segments": [
+        "先生[せんせい]",
+        "お話[はなし]",
+        "伺[うかが]いました。"
+      ],
+      "answers": [
+        "に",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "で",
+        "は",
+        "として",
+        "について"
+      ],
+      "translation": "Le pregunté al profesor acerca de un asunto.",
+      "explanation": "伺う es una forma humilde de 聞く; に indica destinatario y を el asunto."
+    },
+    {
+      "id": "u10-p020",
+      "unit": 10,
+      "segments": [
+        "この言葉[ことば]は、使[つか]う場面[ばめん]",
+        "意味[いみ]",
+        "変[か]わることがあります。"
+      ],
+      "answers": [
+        "によって",
+        "が"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "を",
+        "で",
+        "に"
+      ],
+      "translation": "El significado de esta palabra puede cambiar según la situación.",
+      "explanation": "によって expresa variación según el contexto; が marca aquello que cambia."
     }
   ]
 }

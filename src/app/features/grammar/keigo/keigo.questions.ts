@@ -3,7 +3,7 @@ import { KeigoData, KeigoQuestion, QuestionView, Register } from './keigo.models
 const REGISTERS: Register[] = ['sonkeigo', 'kenjougo', 'teineigo'];
 const LABEL: Record<Register, string> = { sonkeigo: 'Sonkeigo', kenjougo: 'Kenjougo', teineigo: 'Teineigo' };
 const HINT: Record<Register, string> = {
-  sonkeigo: 'sonkeigo (lenguaje respetuosa)',
+  sonkeigo: 'sonkeigo (lenguaje respetuoso)',
   kenjougo: 'kenjougo (lenguaje humilde)',
   teineigo: 'teineigo (lenguaje cortés)',
 };
