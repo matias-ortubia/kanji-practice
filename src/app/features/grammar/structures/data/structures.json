@@ -1,0 +1,542 @@
+{
+  "questions": [
+    {
+      "id": "u06-f001",
+      "unit": 6,
+      "segments": [
+        "日本語[にほんご]が上手[じょうず]に話[はな]せる",
+        "、毎日[まいにち]練習[れんしゅう]しています。"
+      ],
+      "answers": ["ように"],
+      "distractors": ["ために", "として", "まま", "によって"],
+      "translation": "Practico todos los días para poder hablar japonés con fluidez.",
+      "explanation": "ように se usa cuando lo que sigue no es una acción voluntaria, como la forma potencial (話せる). Con verbos volitivos se usa ために."
+    },
+    {
+      "id": "u06-f002",
+      "unit": 6,
+      "segments": [
+        "子[こ]どもにも分[わ]かる",
+        "、ゆっくり説明[せつめい]しました。"
+      ],
+      "answers": ["ように"],
+      "distractors": ["ために", "として", "まま", "によって"],
+      "translation": "Expliqué despacio para que hasta un niño pudiera entender.",
+      "explanation": "分かる no es una acción que se elija hacer, por eso va con ように."
+    },
+    {
+      "id": "u06-f003",
+      "unit": 6,
+      "segments": [
+        "早[はや]く風邪[かぜ]が治[なお]る",
+        "、薬[くすり]を飲[の]んで寝[ね]ました。"
+      ],
+      "answers": ["ように"],
+      "distractors": ["ために", "として", "まま", "によって"],
+      "translation": "Tomé la medicina y me acosté para que el resfriado se curara pronto.",
+      "explanation": "治る es un cambio que no depende de la voluntad de quien actúa. ように también expresa deseos: 早く治るように祈ります («ojalá te cures pronto»)."
+    },
+    {
+      "id": "u06-f005",
+      "unit": 6,
+      "segments": ["窓[まど]を", "まま、出[で]かけてしまいました。"],
+      "answers": ["開[あ]けた"],
+      "distractors": ["開[あ]けて", "開[あ]ける", "開[あ]けます"],
+      "translation": "Salí dejando la ventana abierta.",
+      "explanation": "まま se une a la forma た (開けたまま) para indicar que un estado se mantiene sin cambiar."
+    },
+    {
+      "id": "u06-f006",
+      "unit": 6,
+      "segments": ["ありの", "の自分[じぶん]を見[み]せてください。"],
+      "answers": ["まま"],
+      "distractors": ["よう", "ため", "ほう", "わけ"],
+      "translation": "Muéstrame tal como eres.",
+      "explanation": "ありのまま significa «tal cual es», sin cambiar ni adornar nada."
+    },
+    {
+      "id": "u06-f007",
+      "unit": 6,
+      "segments": [
+        "友[とも]だちに会[あ]う",
+        "、東京[とうきょう]へ行[い]きます。"
+      ],
+      "answers": ["ために"],
+      "distractors": ["ように", "として", "まま", "によって"],
+      "translation": "Voy a Tokio para ver a mis amigos.",
+      "explanation": "ために se usa con verbos volitivos cuando el sujeto de las dos partes es el mismo: ver a un amigo es algo que uno decide hacer. ように no sirve aquí."
+    },
+
+    {
+      "id": "u07-f001",
+      "unit": 7,
+      "segments": ["子[こ]どものころは、よくこの川[かわ]で", "ものだ。"],
+      "answers": ["泳[およ]いだ"],
+      "distractors": [
+        "泳[およ]いで",
+        "泳[およ]いでいる",
+        "泳[およ]ごう",
+        "泳[およ]がない"
+      ],
+      "translation": "Cuando era niño, solía nadar mucho en este río.",
+      "explanation": "Vたものだ recuerda con nostalgia un hábito del pasado («solía...»)."
+    },
+    {
+      "id": "u07-f002",
+      "unit": 7,
+      "segments": [
+        "学生[がくせい]のころは、友[とも]だちと夜[よる]遅[おそ]くまで",
+        "ものです。"
+      ],
+      "answers": ["遊[あそ]んだ"],
+      "distractors": [
+        "遊[あそ]んで",
+        "遊[あそ]んでいる",
+        "遊[あそ]ぼう",
+        "遊[あそ]ばない"
+      ],
+      "translation": "En mis años de estudiante, solía divertirme con mis amigos hasta tarde.",
+      "explanation": "Con ものだ / ものです, la forma た evoca recuerdos de hábitos del pasado."
+    },
+    {
+      "id": "u07-f003",
+      "unit": 7,
+      "segments": [
+        "「旅行[りょこう]」",
+        "、近[ちか]くの温泉[おんせん]に一泊[いっぱく]しただけです。"
+      ],
+      "answers": ["と言[い]っても"],
+      "distractors": ["のに", "ので", "から", "について", "によって"],
+      "translation": "Aunque digamos «viaje», solo pasé una noche en unas termas cercanas.",
+      "explanation": "Aと言ってもB: aunque se lo llame A, en realidad B es algo más modesto de lo que parece. のに, en cambio, refuerza que la segunda parte es algo negativo."
+    },
+    {
+      "id": "u07-f004",
+      "unit": 7,
+      "segments": [
+        "古[ふる]い物[もの]",
+        "、まだ十分[じゅうぶん]使[つか]えます。"
+      ],
+      "answers": ["と言[い]っても"],
+      "distractors": ["のに", "ので", "から", "ために"],
+      "translation": "Aunque sean cosas viejas, todavía se pueden usar perfectamente.",
+      "explanation": "Aと言ってもB: «aunque se diga A, B». のに, en cambio, refuerza que la segunda parte es algo negativo o inesperado."
+    },
+    {
+      "id": "u07-f005",
+      "unit": 7,
+      "segments": [
+        "店[みせ]で買[か]う",
+        "フリーマーケットで買[か]う",
+        "がずっと安[やす]く買[か]えます。"
+      ],
+      "answers": ["より", "ほう"],
+      "distractors": ["から", "まで", "よう", "ところ"],
+      "translation": "Es mucho más barato comprar en el mercadillo que en una tienda.",
+      "explanation": "V1よりV2ほうが compara dos acciones: «hacer V2 es mejor o más... que hacer V1»."
+    },
+    {
+      "id": "u07-f011",
+      "unit": 7,
+      "segments": ["先生[せんせい]にもう一度[いちど]", "ほしいです。"],
+      "answers": ["説明[せつめい]して"],
+      "distractors": [
+        "説明[せつめい]しないで",
+        "説明[せつめい]した",
+        "説明[せつめい]する",
+        "説明[せつめい]します"
+      ],
+      "translation": "Quiero que el profesor lo explique una vez más.",
+      "explanation": "Vてほしい: quiero que otra persona haga V. Con Vないでほしい se pide lo contrario."
+    },
+    {
+      "id": "u07-f012",
+      "unit": 7,
+      "segments": ["ここは禁煙[きんえん]です。たばこを", "ほしいです。"],
+      "answers": ["吸[す]わないで"],
+      "distractors": ["吸[す]って", "吸[す]わない", "吸[す]わず"],
+      "translation": "Aquí está prohibido fumar. Quiero que no fumen.",
+      "explanation": "Vないでほしい: quiero que otra persona no haga V."
+    },
+    {
+      "id": "u07-f013",
+      "unit": 7,
+      "segments": ["このボタンを", "、ドアが開[あ]きます。"],
+      "answers": [["押[お]すと", "押[お]せば", "押[お]したら"]],
+      "distractors": ["押[お]すなら"],
+      "translation": "Si presionas este botón, la puerta se abre.",
+      "explanation": "Con una máquina y un resultado automático, と es lo más típico; ば y たら también son posibles. なら no encaja: sirve para retomar un tema o dar un consejo, no para un resultado automático."
+    },
+    {
+      "id": "u07-f014",
+      "unit": 7,
+      "segments": ["ドアを", "、中[なか]に猫[ねこ]がいました。"],
+      "answers": [["開[あ]けると", "開[あ]けたら"]],
+      "distractors": ["開[あ]ければ", "開[あ]けるなら"],
+      "translation": "Al abrir la puerta, había un gato adentro.",
+      "explanation": "Para algo que se descubre al hacer una acción puntual en el pasado se usa と o たら. ば no se usa en hechos puntuales del pasado, y なら no corresponde."
+    },
+    {
+      "id": "u07-f015",
+      "unit": 7,
+      "segments": ["駅[えき]に", "、電話[でんわ]してください。"],
+      "answers": ["着[つ]いたら"],
+      "distractors": ["着[つ]くと", "着[つ]けば", "着[つ]くなら"],
+      "translation": "Cuando llegues a la estación, llámame.",
+      "explanation": "Para «cuando ocurra x...» (algo puntual) con un pedido en la segunda parte se usa たら. と y ば no admiten pedidos, y なら cambiaría el sentido («si vas a llegar...»)."
+    },
+    {
+      "id": "u07-f016",
+      "unit": 7,
+      "segments": ["もし良[よ]い雑誌[ざっし]が", "、買[か]ってきてください。"],
+      "answers": [["あったら", "あるなら"]],
+      "distractors": ["あれば", "あると"],
+      "translation": "Si hay una buena revista, por favor cómprala.",
+      "explanation": "Con un pedido en la segunda parte no se usan と ni ば. たら (y también なら) sí."
+    },
+    {
+      "id": "u07-f017",
+      "unit": 7,
+      "segments": [
+        "あさって、もし",
+        "、映画[えいが]を見[み]に行[い]きませんか。"
+      ],
+      "answers": [["暇[ひま]なら", "暇[ひま]だったら"]],
+      "distractors": ["暇[ひま]だと"],
+      "translation": "Si pasado mañana estás libre, ¿vamos al cine?",
+      "explanation": "Una invitación en la segunda parte no admite と. なら y たら sí."
+    },
+    {
+      "id": "u07-f018",
+      "unit": 7,
+      "segments": [
+        "もし2019年[ねん]にビットコインを",
+        "、今[いま]ごろお金持[かねも]ちになっていただろう。"
+      ],
+      "answers": [["買[か]っていたら", "買[か]っていれば"]],
+      "distractors": ["買[か]っていると", "買[か]っているなら"],
+      "translation": "Si hubiera comprado bitcoin en 2019, ahora sería rico.",
+      "explanation": "Una suposición contraria a lo que ocurrió en el pasado se expresa con たら (también con ば). と no sirve para suposiciones, y なら en presente no concuerda con el pasado."
+    },
+    {
+      "id": "u07-f019",
+      "unit": 7,
+      "segments": ["", "、九時[くじ]の電車[でんしゃ]に乗[の]れます。"],
+      "answers": ["急[いそ]げば"],
+      "distractors": ["急[いそ]いだら", "急[いそ]ぐと", "急[いそ]ぐなら"],
+      "translation": "Si te apuras, puedes tomar el tren de las nueve.",
+      "explanation": "Cuando el resultado depende de una condición (causa → consecuencia), con frases como esta se usa ば: 急げば → 乗れます."
+    },
+    {
+      "id": "u07-f020",
+      "unit": 7,
+      "segments": [
+        "日本語[にほんご]を上手[じょうず]に",
+        "、毎日[まいにち]練習[れんしゅう]したほうがいいです。"
+      ],
+      "answers": [
+        ["話[はな]したいなら", "話[はな]したければ", "話[はな]したかったら"]
+      ],
+      "distractors": ["話[はな]したいと"],
+      "translation": "Si quieres hablar bien japonés, es mejor practicar todos los días.",
+      "explanation": "Con un consejo (〜たほうがいい) se usan なら, ば o たら; と no. En la forma 〜たら、〜ほうがいい se puede cambiar たら por ば."
+    },
+    {
+      "id": "u07-f021",
+      "unit": 7,
+      "segments": [
+        "京都[きょうと]へ",
+        "、この本[ほん]を読[よ]んだほうがいいですよ。"
+      ],
+      "answers": ["行[い]くなら"],
+      "distractors": ["行[い]ったら", "行[い]けば", "行[い]くと"],
+      "translation": "Si vas a ir a Kioto, es mejor que leas este libro.",
+      "explanation": "なら toma el plan del interlocutor y da un consejo previo («si vas a ir...»). たら significaría «después de ir», lo que no tiene sentido con este consejo."
+    },
+
+    {
+      "id": "u08-f001",
+      "unit": 8,
+      "segments": ["春[はる]の", "、ずっと北海道[ほっかいどう]にいました。"],
+      "answers": ["間"],
+      "distractors": ["間に", "まで", "ために", "まま"],
+      "translation": "Durante toda la primavera estuve en Hokkaido.",
+      "explanation": "間 indica que una acción o un estado continúa durante todo el período. Combina bien con ずっと."
+    },
+    {
+      "id": "u08-f002",
+      "unit": 8,
+      "segments": ["春[はる]の", "、引[ひ]っ越[こ]ししたいです。"],
+      "answers": ["間に"],
+      "distractors": ["間", "まで", "ために", "まま"],
+      "translation": "Quiero mudarme en algún momento de la primavera.",
+      "explanation": "間に indica que algo ocurre en un momento dentro del período, no durante todo él."
+    },
+    {
+      "id": "u08-f003",
+      "unit": 8,
+      "segments": [
+        "母[はは]が買[か]い物[もの]に行[い]っている",
+        "、ずっとテレビを見[み]ていました。"
+      ],
+      "answers": ["間"],
+      "distractors": ["間に", "まで", "ために"],
+      "translation": "Mientras mi madre estaba de compras, estuve viendo televisión todo el rato.",
+      "explanation": "Una acción continua durante todo el tiempo de otra se expresa con 間 (sin に)."
+    },
+    {
+      "id": "u08-f004",
+      "unit": 8,
+      "segments": [
+        "お金[かね]がない",
+        "ありませんが、あまり使[つか]いたくないんです。"
+      ],
+      "answers": ["わけでは"],
+      "distractors": ["わけが", "はずでは", "ものでは", "ことでは"],
+      "translation": "No es que no tenga dinero, pero no quiero gastar mucho.",
+      "explanation": "わけではない sirve para negar lo que podría deducirse de la otra parte de la frase: «no significa que...»."
+    },
+    {
+      "id": "u08-f005",
+      "unit": 8,
+      "segments": [
+        "雪[ゆき]の日[ひ]は、電車[でんしゃ]が遅[おく]れる",
+        "あります。"
+      ],
+      "answers": [["ことが", "ことも"]],
+      "distractors": ["ことに", "わけが", "ものが", "ために"],
+      "translation": "Los días de nieve, a veces los trenes se retrasan.",
+      "explanation": "Vることがある: algo que ocurre de vez en cuando, con menos frecuencia que un hábito."
+    },
+    {
+      "id": "u08-f006",
+      "unit": 8,
+      "segments": ["朝[あさ]ご飯[はん]を", "ことがあります。"],
+      "answers": ["食[た]べない"],
+      "distractors": ["食[た]べないで", "食[た]べず", "食[た]べなく"],
+      "translation": "A veces no desayuno.",
+      "explanation": "Con la forma negativa se dice Vないことがある: «a veces no hago V»."
+    },
+    {
+      "id": "u08-f007",
+      "unit": 8,
+      "segments": ["雨[あめ]が止[や]む", "、ここで待[ま]っていましょう。"],
+      "answers": ["まで"],
+      "distractors": ["間", "間に", "ために", "まま"],
+      "translation": "Esperemos aquí hasta que pare la lluvia.",
+      "explanation": "V1までV2: V2 (una acción que continúa) dura hasta que ocurre V1 (algo puntual)."
+    },
+    {
+      "id": "u08-f008",
+      "unit": 8,
+      "segments": [
+        "ホテルの窓[まど]からは、その日[ひ]の天気[てんき]に",
+        "富士山[ふじさん]が見[み]えたり、見[み]えなかったりします。"
+      ],
+      "answers": ["よって"],
+      "distractors": ["ついて", "とって"],
+      "translation": "Desde la ventana del hotel, según el clima de ese día, a veces se ve el monte Fuji y a veces no.",
+      "explanation": "によって indica que el resultado varía según un factor («dependiendo de»)."
+    },
+
+    {
+      "id": "u09-f001",
+      "unit": 9,
+      "segments": [
+        "人口[じんこう]が増[ふ]える",
+        "、交通[こうつう]の問題[もんだい]も増[ふ]えてきました。"
+      ],
+      "answers": ["に伴[ともな]って"],
+      "distractors": ["によって", "について", "にとって", "として"],
+      "translation": "A medida que aumenta la población, también aumentan los problemas de tráfico.",
+      "explanation": "にともなって: junto con un cambio, ocurre otro en paralelo."
+    },
+    {
+      "id": "u09-f002",
+      "unit": 9,
+      "segments": [
+        "経済[けいざい]の発展[はってん]",
+        "、人々[ひとびと]の生活[せいかつ]も大[おお]きく変[か]わりました。"
+      ],
+      "answers": [["に伴[ともな]って", "によって"]],
+      "distractors": ["について", "にとって", "として"],
+      "translation": "Junto con el desarrollo de la economía, la vida de la gente también cambió mucho.",
+      "explanation": "Nにともなって relaciona dos cambios que avanzan juntos. によって también es posible aquí, como causa."
+    },
+    {
+      "id": "u09-f003",
+      "unit": 9,
+      "segments": [
+        "彼[かれ]は毎日[まいにち]三時間[さんじかん]しか寝[ね]ません。",
+        "、寝不足[ねぶそく]なんです。"
+      ],
+      "answers": [["つまり", "だから"]],
+      "distractors": ["一方[いっぽう]", "しかし", "ところで"],
+      "translation": "Él duerme solo tres horas por día. Es decir, le falta sueño.",
+      "explanation": "つまり introduce una reformulación o conclusión: «es decir, en otras palabras». だから («por eso») también encaja."
+    },
+    {
+      "id": "u09-f004",
+      "unit": 9,
+      "segments": [
+        "都会[とかい]では人口[じんこう]が増[ふ]えています。",
+        "、田舎[いなか]では人口[じんこう]が減[へ]っています。"
+      ],
+      "answers": [["一方[いっぽう]", "しかし"]],
+      "distractors": ["つまり", "だから", "したがって"],
+      "translation": "En las ciudades la población está aumentando; por otro lado, en el campo está disminuyendo.",
+      "explanation": "一方 contrasta dos situaciones que ocurren a la vez: «por otro lado». しかし también es posible, con un contraste más fuerte."
+    },
+    {
+      "id": "u09-f005",
+      "unit": 9,
+      "segments": [
+        "（レポートの文[ぶん]）本稿[ほんこう]は日本語[にほんご]の変化[へんか]を調[しら]べたもの",
+        "。"
+      ],
+      "answers": ["である"],
+      "distractors": ["です", "でした", "でしょう", "でございます"],
+      "translation": "(Texto de un informe) El presente trabajo investiga los cambios del idioma japonés.",
+      "explanation": "La である体 es el estilo de la escritura formal (informes, artículos): se usa である en lugar de です."
+    },
+    {
+      "id": "u09-f006",
+      "unit": 9,
+      "segments": ["子[こ]どものころ、母[はは]に毎日[まいにち]ピアノを", "。"],
+      "answers": ["練習[れんしゅう]させられました"],
+      "distractors": [
+        "練習[れんしゅう]させました",
+        "練習[れんしゅう]されました",
+        "練習[れんしゅう]しました",
+        "練習[れんしゅう]できました"
+      ],
+      "translation": "De niño, mi madre me hacía practicar el piano todos los días.",
+      "explanation": "La forma causativa-pasiva (させられる) indica que alguien te obliga a hacer algo, generalmente en contra de tu voluntad."
+    },
+    {
+      "id": "u09-f007",
+      "unit": 9,
+      "segments": [
+        "会議[かいぎ]で突然[とつぜん]意見[いけん]を",
+        "、とても緊張[きんちょう]しました。"
+      ],
+      "answers": ["言[い]わされて"],
+      "distractors": ["言[い]わせて", "言[い]われて", "言[い]わない"],
+      "translation": "En la reunión me hicieron dar mi opinión de repente y me puse muy nervioso.",
+      "explanation": "言う → 言わされる (causativa-pasiva): te hacen decir algo."
+    },
+    {
+      "id": "u09-f008",
+      "unit": 9,
+      "segments": ["親[おや]には、いつまでも元気[げんき]で", "ものだ。"],
+      "answers": ["いてほしい"],
+      "distractors": ["いてほしくない", "いてもらう", "いてあげる"],
+      "translation": "Ojalá mis padres estén sanos para siempre.",
+      "explanation": "Vてほしいものだ expresa un deseo sentido hacia otra persona, con tono de «ojalá» o «cómo me gustaría que...»."
+    },
+
+    {
+      "id": "u10-f001",
+      "unit": 10,
+      "segments": [
+        "手紙[てがみ]",
+        "、気持[きも]ちを伝[つた]えることができます。"
+      ],
+      "answers": ["によって"],
+      "distractors": ["について", "にとって"],
+      "translation": "Por medio de una carta se pueden transmitir los sentimientos.",
+      "explanation": "によって también puede indicar el medio o el método. Es un uso distinto del «dependiendo de» de la unidad 8."
+    },
+    {
+      "id": "u10-f002",
+      "unit": 10,
+      "segments": ["バスに", "、歩[ある]いて行[い]きます。"],
+      "answers": [["乗[の]る代[か]わりに", "乗[の]らずに"]],
+      "distractors": ["乗[の]るために", "乗[の]ったまま", "乗[の]ると"],
+      "translation": "En vez de tomar el autobús, iré caminando.",
+      "explanation": "Vる代わりに: «en vez de...», se elige una alternativa. 乗らずに («sin tomarlo») también encaja."
+    },
+    {
+      "id": "u10-f003",
+      "unit": 10,
+      "segments": [
+        "レストランで食[た]べる",
+        "、家[いえ]で自分[じぶん]で料理[りょうり]を作[つく]りました。"
+      ],
+      "answers": ["代[か]わりに"],
+      "distractors": ["ために", "まで", "まま", "ように"],
+      "translation": "En vez de comer en un restaurante, cociné yo mismo en casa.",
+      "explanation": "Con un verbo en forma diccionario se dice Vる代わりに."
+    },
+    {
+      "id": "u10-f005",
+      "unit": 10,
+      "segments": [
+        "これからは、日本[にほん]の人口[じんこう]はもっと減[へ]",
+        "でしょう。"
+      ],
+      "answers": ["っていく"],
+      "distractors": ["ってきた", "ってある", "ってみる"],
+      "translation": "De ahora en adelante, la población de Japón seguirá disminuyendo.",
+      "explanation": "Vていく: un cambio que continúa hacia el futuro."
+    },
+    {
+      "id": "u10-f007",
+      "unit": 10,
+      "segments": ["お年寄[としよ]りには席[せき]を", "。"],
+      "answers": ["譲[ゆず]るべきだ"],
+      "distractors": [
+        "譲[ゆず]るはずだ",
+        "譲[ゆず]るわけだ",
+        "譲[ゆず]るようだ"
+      ],
+      "translation": "Se debería ceder el asiento a los ancianos.",
+      "explanation": "Vるべきだ expresa lo que se considera correcto o debido. Con する se dice するべきだ o すべきだ."
+    },
+    {
+      "id": "u10-f008",
+      "unit": 10,
+      "segments": [
+        "宿題[しゅくだい]を",
+        "、遊[あそ]びに行[い]ってしまいました。"
+      ],
+      "answers": [["せずに", "しないで"]],
+      "distractors": ["したまま", "しないと", "しなければ"],
+      "translation": "Me fui a jugar sin hacer la tarea.",
+      "explanation": "Vない + ずに: «sin hacer V». Con する es せずに. しないで también significa «sin hacer»."
+    },
+    {
+      "id": "u10-f009",
+      "unit": 10,
+      "segments": [
+        "これまで、日本[にほん]の人口[じんこう]は少[すこ]しずつ減[へ]",
+        "。"
+      ],
+      "answers": ["ってきました"],
+      "distractors": ["っていきました", "ってありました", "ってみました"],
+      "translation": "Hasta ahora, la población de Japón ha ido disminuyendo poco a poco.",
+      "explanation": "Vてくる: un cambio que viene desarrollándose hasta el presente. Con これまで se usa てきた; ていく mira hacia el futuro."
+    },
+    {
+      "id": "u10-f010",
+      "unit": 10,
+      "segments": [
+        "すぐ戻[もど]るよ。ちょっとコンビニで飲[の]み物[もの]を買[か]",
+        "ね。"
+      ],
+      "answers": ["ってくる"],
+      "distractors": ["っていく", "っておく", "ってしまう"],
+      "translation": "Vuelvo enseguida. Voy un momento a la tienda a comprar algo para tomar.",
+      "explanation": "Vてくる: ir a hacer V y volver. Con «すぐ戻る» la idea es ir y regresar."
+    },
+    {
+      "id": "u10-f011",
+      "unit": 10,
+      "segments": ["傘[かさ]を", "、出[で]かけて、雨[あめ]にぬれました。"],
+      "answers": [["持[も]たずに", "持[も]たないで"]],
+      "distractors": ["持[も]ったまま", "持[も]つために", "持[も]つように"],
+      "translation": "Salí sin llevar paraguas y me mojé con la lluvia.",
+      "explanation": "持つ → 持たずに (Vない形 + ずに). 持たないで también significa «sin llevar»."
+    }
+  ]
+}

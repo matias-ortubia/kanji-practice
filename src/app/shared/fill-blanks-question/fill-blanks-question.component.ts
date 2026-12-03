@@ -28,9 +28,8 @@ import { FuriganaPipe } from '../furigana.pipe';
               [class.incorrect]="checked() && !isBlankCorrect($index)"
               [disabled]="checked()"
               (click)="removeAnswer($index)"
-            >
-              {{ getBlankText($index) }}
-            </button>
+              [innerHTML]="getBlankText($index) | furigana"
+            ></button>
           }
         }
       </div>
@@ -68,7 +67,7 @@ import { FuriganaPipe } from '../furigana.pipe';
         @if (!isRight()) {
           <p>
             Respuesta correcta:
-            <strong>{{ getCorrectAnswersText() }}</strong>
+            <strong [innerHTML]="getCorrectAnswersText() | furigana"></strong>
           </p>
         }
 
