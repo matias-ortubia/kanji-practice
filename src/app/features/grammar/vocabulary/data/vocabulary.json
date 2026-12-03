@@ -4,7 +4,7 @@
     "unit": 6,
     "word": "胃[い]カメラ",
     "reading": "いカメラ",
-    "meaning": "gastroscopia (examen del estómago con cámara)",
+    "meaning": "gastroscopia (cámara gastrointestinal)",
     "example": "昨日[きのう]、 病院[びょういん]で {{胃[い]カメラ}}の 検査[けんさ]を 受[う]けました。",
     "translation": "Ayer me hice una gastroscopia en el hospital."
   },
@@ -22,9 +22,9 @@
     "unit": 6,
     "word": "サインペン",
     "reading": "",
-    "meaning": "rotulador (marcador de punta de fibra)",
+    "meaning": "marcador, fibra",
     "example": "この 紙[かみ]には {{サインペン}}で 書[か]いて ください。",
-    "translation": "Por favor, escriba en este papel con un rotulador."
+    "translation": "Por favor, escriba en este papel con una fibra."
   },
   {
     "id": "u06-04",
@@ -76,9 +76,9 @@
     "unit": 6,
     "word": "特許[とっきょ]を 取[と]る",
     "reading": "とっきょをとる",
-    "meaning": "obtener una patente",
+    "meaning": "patentar",
     "example": "彼[かれ]は 新[あたら]しい 機械[きかい]を 発明[はつめい]して、 {{特許[とっきょ]を 取[と]}}りました。",
-    "translation": "Inventó una máquina nueva y obtuvo la patente."
+    "translation": "Inventó una máquina nueva y la patentó."
   },
   {
     "id": "u06-10",
@@ -95,16 +95,16 @@
     "unit": 7,
     "word": "フリーマーケット",
     "reading": "",
-    "meaning": "mercadillo de segunda mano, mercado de pulgas",
+    "meaning": "feria de segunda mano, mercado de pulgas",
     "example": "日曜日[にちようび]に 公園[こうえん]で {{フリーマーケット}}が あります。",
-    "translation": "El domingo hay un mercadillo de segunda mano en el parque."
+    "translation": "El domingo hay una feria de segunda mano en el parque."
   },
   {
     "id": "u07-02",
     "unit": 7,
     "word": "温暖化[おんだんか]",
     "reading": "おんだんか",
-    "meaning": "calentamiento (global)",
+    "meaning": "calentamiento global",
     "example": "地球[ちきゅう]の {{温暖化[おんだんか]}}が 問題[もんだい]に なって います。",
     "translation": "El calentamiento global se ha vuelto un problema."
   },
@@ -122,7 +122,7 @@
     "unit": 7,
     "word": "自分[じぶん]たち",
     "reading": "じぶんたち",
-    "meaning": "nosotros mismos, uno mismo (en plural)",
+    "meaning": "nosotros mismos",
     "example": "{{自分[じぶん]たち}}で 考[かんが]えて 決[き]めましょう。",
     "translation": "Pensemos y decidamos por nosotros mismos."
   },
@@ -143,15 +143,6 @@
     "meaning": "conciencia, noción (de algo)",
     "example": "環境[かんきょう]に 対[たい]する {{意識[いしき]}}が 高[たか]く なりました。",
     "translation": "Ha aumentado la conciencia sobre el medio ambiente."
-  },
-  {
-    "id": "u07-07",
-    "unit": 7,
-    "word": "生[う]まれる",
-    "reading": "うまれる",
-    "meaning": "nacer; surgir",
-    "example": "あの 町[まち]で 私[わたし]は {{生[う]まれ}}ました。",
-    "translation": "Yo nací en aquel pueblo."
   },
   {
     "id": "u07-08",
@@ -186,8 +177,8 @@
     "word": "このような",
     "reading": "",
     "meaning": "como este, de este tipo",
-    "example": "{{このような}} 問題[もんだい]は 前[まえ]には ありませんでした。",
-    "translation": "Un problema como este no existía antes."
+    "example": "{{このような}} 場合[ばあい]は、どうすればいいですか。",
+    "translation": "¿Qué debería hacer en una situación como esta?"
   },
   {
     "id": "u07-12",
@@ -212,7 +203,7 @@
     "unit": 7,
     "word": "市町村[しちょうそん]",
     "reading": "しちょうそん",
-    "meaning": "municipios (ciudades, pueblos y aldeas)",
+    "meaning": "Los distintos tipos de centros urbanos / municipios (metrópolis, ciudad y pueblo)",
     "example": "ごみを 出[だ]す 日[ひ]は {{市町村[しちょうそん]}}によって 違[ちが]います。",
     "translation": "Los días para sacar la basura son distintos según el municipio."
   },
@@ -230,7 +221,7 @@
     "unit": 7,
     "word": "～と 呼[よ]びかける",
     "reading": "～とよびかける",
-    "meaning": "hacer un llamado a (hacer algo), exhortar",
+    "meaning": "hacer un llamado a (hacer algo). Llamar a la gente para que se reúna.",
     "example": "市長[しちょう]は 市民[しみん]に ごみを 減[へ]らそうと {{呼[よ]びかけ}}ました。",
     "translation": "El alcalde hizo un llamado a los ciudadanos para que reduzcan la basura."
   },
@@ -249,7 +240,7 @@
     "unit": 8,
     "word": "相手[あいて]",
     "reading": "あいて",
-    "meaning": "la otra persona, interlocutor, pareja",
+    "meaning": "la otra persona, interlocutor",
     "example": "話[はな]す 時[とき]は、 {{相手[あいて]}}の 顔[かお]を 見[み]ましょう。",
     "translation": "Cuando hables, mira la cara de tu interlocutor."
   },
@@ -268,15 +259,15 @@
     "word": "伝[つた]える",
     "reading": "つたえる",
     "meaning": "transmitir, comunicar, dar (un mensaje)",
-    "example": "先生[せんせい]に 私[わたし]の 気持[きも]ちを {{伝[つた]え}}ました。",
-    "translation": "Le transmití mis sentimientos al profesor."
+    "example": "友達[ともだち]に大切[たいせつ]なニュースを {{伝[つた]え}} ました。",
+    "translation": "Le comuniqué una noticia importante a un amigo."
   },
   {
     "id": "u08-05",
     "unit": 8,
     "word": "合図[あいず]",
     "reading": "あいず",
-    "meaning": "señal, seña",
+    "meaning": "señal, seña, gesto",
     "example": "先生[せんせい]の {{合図[あいず]}}で、 試験[しけん]が 始[はじ]まりました。",
     "translation": "Con la señal del profesor, comenzó el examen."
   },
@@ -303,7 +294,7 @@
     "unit": 8,
     "word": "不安[ふあん]な",
     "reading": "ふあんな",
-    "meaning": "inquieto, ansioso, incierto",
+    "meaning": "inquieto, preocupado",
     "example": "試験[しけん]の 前[まえ]は {{不安[ふあん]な}} 気持[きも]ちに なります。",
     "translation": "Antes del examen me entra una sensación de inquietud."
   },
@@ -312,7 +303,7 @@
     "unit": 8,
     "word": "確[たし]かめる",
     "reading": "たしかめる",
-    "meaning": "confirmar, verificar, cerciorarse",
+    "meaning": "confirmar, verificar, asegurarse",
     "example": "出[で]かける 前[まえ]に、 カギを かけたか {{確[たし]か}}めました。",
     "translation": "Antes de salir, verifiqué si había cerrado con llave."
   },
@@ -321,7 +312,7 @@
     "unit": 8,
     "word": "誤解[ごかい]する",
     "reading": "ごかいする",
-    "meaning": "malinterpretar, entender mal",
+    "meaning": "malinterpretar, tener un malentendido",
     "example": "私[わたし]の 言葉[ことば]を {{誤解[ごかい]}}しないで ください。",
     "translation": "Por favor, no malinterprete mis palabras."
   },
