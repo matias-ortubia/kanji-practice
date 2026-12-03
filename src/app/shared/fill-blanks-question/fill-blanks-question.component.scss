@@ -189,3 +189,19 @@
     min-height: 48px;
   }
 }
+@media (min-width: 700px) {
+  .options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .option {
+    min-width: 120px;
+  }
+  .check,
+  .continue {
+    width: 100%;
+    max-width: 320px;
+    margin-inline: auto;
+  }
+}
