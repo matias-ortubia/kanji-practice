@@ -775,6 +775,44 @@
       "explanation": "なら plantea una situación; に y へ son posibles con 行く en ambos espacios."
     },
     {
+      "id": "u07-pr01",
+      "unit": 7,
+      "segments": [
+        "自分[じぶん]たち",
+        "住[す]む地球[ちきゅう]を守[まも]ろう。"
+      ],
+      "answers": [
+        "が"
+      ],
+      "distractors": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "translation": "Protejamos la Tierra en la que vivimos.",
+      "explanation": "Dentro de una cláusula que modifica a un sustantivo (自分たちが住む), el sujeto se marca con が, no con は."
+    },
+    {
+      "id": "u07-pr02",
+      "unit": 7,
+      "segments": [
+        "お茶[ちゃ]は薬[くすり]",
+        "日本[にほん]に紹介[しょうかい]された。"
+      ],
+      "answers": [
+        "として"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "El té fue introducido en Japón como medicina.",
+      "explanation": "Nとして = «en calidad de / como». Aquí el té llegó con el papel de medicina."
+    },
+    {
       "id": "u08-p001",
       "unit": 8,
       "segments": [
@@ -1183,6 +1221,120 @@
       "explanation": "わけではない niega una conclusión necesaria; に con 住む y が con 上手."
     },
     {
+      "id": "u08-pr01",
+      "unit": 8,
+      "segments": [
+        "日本人[にほんじん]の習慣[しゅうかん]",
+        "レポートを書[か]いた。"
+      ],
+      "answers": [
+        "について"
+      ],
+      "distractors": [
+        "として",
+        "によって",
+        "にとって",
+        "を"
+      ],
+      "translation": "Escribí un informe sobre las costumbres de los japoneses.",
+      "explanation": "Nについて = «acerca de» (el tema). No marca un papel (として) ni un agente (によって)."
+    },
+    {
+      "id": "u08-pr02",
+      "unit": 8,
+      "segments": [
+        "ミゲルさんは小説家[しょうせつか]",
+        "有名[ゆうめい]だ。"
+      ],
+      "answers": [
+        "として"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "Miguel es famoso como novelista.",
+      "explanation": "Nとして indica la categoría o rol con el que se conoce a alguien."
+    },
+    {
+      "id": "u08-pr03",
+      "unit": 8,
+      "segments": [
+        "挨拶[あいさつ]のしかたは国[くに]",
+        "さまざまだ。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "に関[かん]して"
+      ],
+      "translation": "La forma de saludar varía según el país.",
+      "explanation": "Nによって = «según / depende de N». Se usa con さまざまだ, 違う, 変わる."
+    },
+    {
+      "id": "u08-pr04",
+      "unit": 8,
+      "segments": [
+        "何時[なんじ]に帰[かえ]るかはその日[ひ]の予定[よてい]",
+        "変[か]わる。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "A qué hora vuelvo cambia según los planes del día.",
+      "explanation": "によって (según): lo que sigue cambia dependiendo de N."
+    },
+    {
+      "id": "u08-pr05",
+      "unit": 8,
+      "segments": [
+        "彼[かれ]はアジア文学[ぶんがく]",
+        "博士論文[はくしろんぶん]を書[か]いた。"
+      ],
+      "answers": [
+        "について"
+      ],
+      "distractors": [
+        "として",
+        "によって",
+        "にとって",
+        "を"
+      ],
+      "translation": "Escribió su tesis doctoral sobre literatura asiática.",
+      "explanation": "Nについて introduce el tema de un escrito o investigación."
+    },
+    {
+      "id": "u08-pr06",
+      "unit": 8,
+      "segments": [
+        "スマホは連絡手段[れんらくしゅだん]",
+        "よく使[つか]われている。"
+      ],
+      "answers": [
+        "として"
+      ],
+      "distractors": [
+        "について",
+        "によって",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "El móvil se usa mucho como medio de comunicación.",
+      "explanation": "Nとして = «como» (función que cumple el objeto). Ojo: 手段 se usa con として, no con によって, cuando hay un papel."
+    },
+    {
       "id": "u09-p001",
       "unit": 9,
       "segments": [
@@ -1508,6 +1660,27 @@
       ],
       "translation": "Quisiera que las empresas crearan un entorno donde fuera fácil trabajar.",
       "explanation": "Vて欲しいものだ expresa un deseo; には marca al destinatario enfatizado y を el objeto."
+    },
+    {
+      "id": "u09-pr01",
+      "unit": 9,
+      "segments": [
+        "子[こ]どもの時[とき]、母[はは]",
+        "嫌[きら]いな野菜[やさい]",
+        "食[た]べさせられた。"
+      ],
+      "answers": [
+        "に",
+        "を"
+      ],
+      "distractors": [
+        "が",
+        "は",
+        "で",
+        "と"
+      ],
+      "translation": "De niño, mi madre me hizo comer verduras que no me gustaban.",
+      "explanation": "En 使役受身 quien obliga se marca con に (母に) y lo que se come sigue con を (野菜を)."
     },
     {
       "id": "u10-p001",
@@ -1918,6 +2091,82 @@
       ],
       "translation": "El significado de esta palabra puede cambiar según la situación.",
       "explanation": "によって expresa variación según el contexto; が marca aquello que cambia."
+    },
+    {
+      "id": "u10-pr01",
+      "unit": 10,
+      "segments": [
+        "兄[あに]の会社[かいしゃ]",
+        "訪[たず]ねる。"
+      ],
+      "answers": [
+        "を"
+      ],
+      "distractors": [
+        "に",
+        "へ",
+        "で",
+        "と"
+      ],
+      "translation": "Visito la empresa de mi hermano mayor.",
+      "explanation": "訪ねる es transitivo y lleva を (a diferencia de 会う, que lleva に)."
+    },
+    {
+      "id": "u10-pr02",
+      "unit": 10,
+      "segments": [
+        "試験[しけん]の結果[けっか]",
+        "、学生[がくせい]を2つのクラスに分[わ]ける。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "として",
+        "について",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "Según el resultado del examen, se divide a los estudiantes en dos clases.",
+      "explanation": "によって = «de acuerdo con» un criterio. No es として (rol) ni について (tema)."
+    },
+    {
+      "id": "u10-pr03",
+      "unit": 10,
+      "segments": [
+        "家[いえ]に帰[かえ]る時間[じかん]は日[ひ]",
+        "違[ちが]う。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "La hora a la que llego a casa es distinta según el día.",
+      "explanation": "Nによって違う = «difiere según N»."
+    },
+    {
+      "id": "u10-pr04",
+      "unit": 10,
+      "segments": [
+        "通信販売[つうしんはんばい]",
+        "、珍[めずら]しい食品[しょくひん]が簡単[かんたん]に買[か]えるようになった。"
+      ],
+      "answers": [
+        "によって"
+      ],
+      "distractors": [
+        "について",
+        "として",
+        "にとって",
+        "に対[たい]して"
+      ],
+      "translation": "Gracias a la venta por correo, ahora se pueden comprar fácilmente alimentos poco comunes.",
+      "explanation": "によって también indica el medio o método por el que algo se logra."
     }
   ]
 }

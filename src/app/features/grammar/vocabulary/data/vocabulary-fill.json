@@ -1,0 +1,490 @@
+{
+  "questions": [
+    {
+      "id": "u06-s01",
+      "unit": 6,
+      "segments": [
+        "胃[い]の検査[けんさ]のため、",
+        "を飲[の]まなければならない。"
+      ],
+      "answers": [
+        "胃[い]カメラ"
+      ],
+      "distractors": [
+        "乾電池[かんでんち]",
+        "サインペン",
+        "せんす"
+      ],
+      "translation": "Tengo que tragar una cámara para el examen de estómago.",
+      "explanation": "胃カメラ = gastroscopia."
+    },
+    {
+      "id": "u06-s02",
+      "unit": 6,
+      "segments": [
+        "Aさんのスピーチは非常[ひじょう]にすばらしく、みんなに",
+        "された。"
+      ],
+      "answers": [
+        "注目[ちゅうもく]"
+      ],
+      "distractors": [
+        "賛成[さんせい]",
+        "分担[ぶんたん]",
+        "確認[かくにん]"
+      ],
+      "translation": "El discurso de A fue tan excelente que atrajo la atención de todos.",
+      "explanation": "注目する = prestar atención, destacar."
+    },
+    {
+      "id": "u06-s03",
+      "unit": 6,
+      "segments": [
+        "発明[はつめい]した日本人[にほんじん]は",
+        "を取[と]らなかった。"
+      ],
+      "answers": [
+        "特許[とっきょ]"
+      ],
+      "distractors": [
+        "意識[いしき]",
+        "区別[くべつ]",
+        "合図[あいず]"
+      ],
+      "translation": "El japonés que lo inventó no sacó la patente.",
+      "explanation": "特許を取る = obtener una patente."
+    },
+    {
+      "id": "u06-s04",
+      "unit": 6,
+      "segments": [
+        "",
+        "、コーヒーは日本[にほん]ではあまり飲[の]まれていなかったため、ほとんど注目[ちゅうもく]されなかった。"
+      ],
+      "answers": [
+        "当時[とうじ]"
+      ],
+      "distractors": [
+        "本来[ほんらい]",
+        "最近[さいきん]",
+        "十分[じゅうぶん]"
+      ],
+      "translation": "En aquel entonces el café no se tomaba mucho en Japón, así que casi no llamó la atención.",
+      "explanation": "当時 = «en aquella época»."
+    },
+    {
+      "id": "u07-s01",
+      "unit": 7,
+      "segments": [
+        "新[あたら]しい資料[しりょう]を",
+        "。"
+      ],
+      "answers": [
+        "そろえる"
+      ],
+      "distractors": [
+        "そろう",
+        "ためる",
+        "えらぶ"
+      ],
+      "translation": "Reunir material nuevo.",
+      "explanation": "そろえる (transitivo) = juntar, completar un conjunto."
+    },
+    {
+      "id": "u07-s02",
+      "unit": 7,
+      "segments": [
+        "地球[ちきゅう]の温暖化[おんだんか]が",
+        "になっている。"
+      ],
+      "answers": [
+        "問題[もんだい]"
+      ],
+      "distractors": [
+        "意見[いけん]",
+        "質問[しつもん]",
+        "意識[いしき]"
+      ],
+      "translation": "El calentamiento global se ha vuelto un problema.",
+      "explanation": "問題になる = convertirse en problema; 意見 = opinión."
+    },
+    {
+      "id": "u07-s03",
+      "unit": 7,
+      "segments": [
+        "リサイクル運動[うんどう]の",
+        "としてフリーマーケットがある。"
+      ],
+      "answers": [
+        "一[ひと]つ"
+      ],
+      "distractors": [
+        "二[ふた]つ",
+        "一人[ひとり]",
+        "一回[いっかい]"
+      ],
+      "translation": "Un mercadillo es una de las formas del movimiento de reciclaje.",
+      "explanation": "Nの一つとして = «como una de las N»."
+    },
+    {
+      "id": "u07-s04",
+      "unit": 7,
+      "segments": [
+        "古[ふる]くなった物[もの]でも",
+        "大切[たいせつ]に使[つか]おう。"
+      ],
+      "answers": [
+        "十分[じゅうぶん]"
+      ],
+      "distractors": [
+        "当時[とうじ]",
+        "本来[ほんらい]",
+        "以前[いぜん]"
+      ],
+      "translation": "Aunque sean cosas viejas, usémoslas con mucho cuidado.",
+      "explanation": "十分 = suficientemente, de sobra."
+    },
+    {
+      "id": "u08-s01",
+      "unit": 8,
+      "segments": [
+        "メールの返事[へんじ]が来[こ]ないと、",
+        "になる。"
+      ],
+      "answers": [
+        "不安[ふあん]"
+      ],
+      "distractors": [
+        "不便[ふべん]",
+        "不満[ふまん]",
+        "不注意[ふちゅうい]"
+      ],
+      "translation": "Si no llega la respuesta del correo, me da inquietud.",
+      "explanation": "不安 = inquietud; 不便 = incomodidad práctica."
+    },
+    {
+      "id": "u08-s02",
+      "unit": 8,
+      "segments": [
+        "「あいづち」は話[はなし]を聞[き]いているという",
+        "だ。"
+      ],
+      "answers": [
+        "合図[あいず]"
+      ],
+      "distractors": [
+        "意味[いみ]",
+        "意見[いけん]",
+        "相手[あいて]"
+      ],
+      "translation": "El «aizuchi» es la señal de que estás escuchando.",
+      "explanation": "合図 = señal."
+    },
+    {
+      "id": "u08-s03",
+      "unit": 8,
+      "segments": [
+        "話[はなし]を聞[き]いているかどうか、相手[あいて]に",
+        "。"
+      ],
+      "answers": [
+        "確[たし]かめる"
+      ],
+      "distractors": [
+        "黙[だま]る",
+        "賛成[さんせい]する",
+        "うなずく"
+      ],
+      "translation": "Comprobar con el otro si está escuchando.",
+      "explanation": "確かめる = confirmar, asegurarse."
+    },
+    {
+      "id": "u08-s04",
+      "unit": 8,
+      "segments": [
+        "外国[がいこく]の習慣[しゅうかん]に",
+        "を持[も]つことがある。"
+      ],
+      "answers": [
+        "違和感[いわかん]"
+      ],
+      "distractors": [
+        "誤解[ごかい]",
+        "不安[ふあん]",
+        "意識[いしき]"
+      ],
+      "translation": "A veces siento extrañeza ante las costumbres extranjeras.",
+      "explanation": "違和感を持つ = sentir que algo no encaja."
+    },
+    {
+      "id": "u08-s05",
+      "unit": 8,
+      "segments": [
+        "外国[がいこく]の習慣[しゅうかん]を",
+        "してしまうこともある。"
+      ],
+      "answers": [
+        "誤解[ごかい]"
+      ],
+      "distractors": [
+        "注目[ちゅうもく]",
+        "賛成[さんせい]",
+        "分担[ぶんたん]"
+      ],
+      "translation": "A veces se malinterpretan las costumbres extranjeras.",
+      "explanation": "誤解する = malinterpretar."
+    },
+    {
+      "id": "u08-s06",
+      "unit": 8,
+      "segments": [
+        "クラスのみんなにあしたの出発時間[しゅっぱつじかん]を",
+        "ください。"
+      ],
+      "answers": [
+        "伝[つた]えて"
+      ],
+      "distractors": [
+        "確[たし]かめて",
+        "黙[だま]って",
+        "うなずいて"
+      ],
+      "translation": "Díganles a todos en la clase la hora de salida de mañana.",
+      "explanation": "伝える = comunicar."
+    },
+    {
+      "id": "u08-s07",
+      "unit": 8,
+      "segments": [
+        "授業中[じゅぎょうちゅう]はおしゃべりをしないで、",
+        "聞[き]いてください。"
+      ],
+      "answers": [
+        "黙[だま]って"
+      ],
+      "distractors": [
+        "うなずいて",
+        "伝[つた]えて",
+        "誤解[ごかい]して"
+      ],
+      "translation": "En clase no charlen, escuchen en silencio.",
+      "explanation": "黙る = callar."
+    },
+    {
+      "id": "u09-s01",
+      "unit": 9,
+      "segments": [
+        "職業[しょくぎょう]は男女[だんじょ]の",
+        "が少[すく]なくなった。"
+      ],
+      "answers": [
+        "区別[くべつ]"
+      ],
+      "distractors": [
+        "意識[いしき]",
+        "調査[ちょうさ]",
+        "名称[めいしょう]"
+      ],
+      "translation": "Las diferencias entre hombres y mujeres en las profesiones se han reducido.",
+      "explanation": "区別 = distinción."
+    },
+    {
+      "id": "u09-s02",
+      "unit": 9,
+      "segments": [
+        "男性[だんせい]の家事労働[かじろうどう]は39分[ふん]",
+        "だという。"
+      ],
+      "answers": [
+        "程度[ていど]"
+      ],
+      "distractors": [
+        "ごろ",
+        "ずつ",
+        "まで"
+      ],
+      "translation": "Dicen que el trabajo doméstico de los hombres es de unos 39 minutos.",
+      "explanation": "程度 = «aproximadamente» con cantidades; ごろ solo con horas puntuales."
+    },
+    {
+      "id": "u09-s03",
+      "unit": 9,
+      "segments": [
+        "職業[しょくぎょう]の",
+        "が変[か]わった。"
+      ],
+      "answers": [
+        "名称[めいしょう]"
+      ],
+      "distractors": [
+        "意識[いしき]",
+        "区別[くべつ]",
+        "調査[ちょうさ]"
+      ],
+      "translation": "Cambió el nombre de la profesión.",
+      "explanation": "名称 = denominación (看護婦 → 看護師)."
+    },
+    {
+      "id": "u09-s04",
+      "unit": 9,
+      "segments": [
+        "男性[だんせい]も家事労働[かじろうどう]を",
+        "して欲[ほ]しい。"
+      ],
+      "answers": [
+        "分担[ぶんたん]"
+      ],
+      "distractors": [
+        "注目[ちゅうもく]",
+        "賛成[さんせい]",
+        "変化[へんか]"
+      ],
+      "translation": "Quiero que los hombres también compartan las tareas domésticas.",
+      "explanation": "分担する = repartir tareas."
+    },
+    {
+      "id": "u09-s05",
+      "unit": 9,
+      "segments": [
+        "家庭[かてい]に目[め]を",
+        "ことも大切[たいせつ]だ。"
+      ],
+      "answers": [
+        "向[む]ける"
+      ],
+      "distractors": [
+        "打[う]つ",
+        "取[と]る",
+        "守[まも]る"
+      ],
+      "translation": "También es importante mirar hacia el hogar.",
+      "explanation": "目を向ける = fijar la atención en."
+    },
+    {
+      "id": "u09-s06",
+      "unit": 9,
+      "segments": [
+        "男性[だんせい]もすすんで家事[かじ]を分担[ぶんたん]するような",
+        "を持[も]って欲[ほ]しい。"
+      ],
+      "answers": [
+        "意識[いしき]"
+      ],
+      "distractors": [
+        "区別[くべつ]",
+        "名称[めいしょう]",
+        "程度[ていど]"
+      ],
+      "translation": "Quiero que los hombres también tengan conciencia de compartir las tareas por iniciativa propia.",
+      "explanation": "意識 = conciencia."
+    },
+    {
+      "id": "u10-s01",
+      "unit": 10,
+      "segments": [
+        "食事[しょくじ]の",
+        "で話[はな]してはいけない話題[わだい]がある。"
+      ],
+      "answers": [
+        "場[ば]"
+      ],
+      "distractors": [
+        "所[ところ]",
+        "間[あいだ]",
+        "時[とき]"
+      ],
+      "translation": "Hay temas que no se deben tratar durante una comida.",
+      "explanation": "食事の場 = la ocasión/el entorno de una comida."
+    },
+    {
+      "id": "u10-s02",
+      "unit": 10,
+      "segments": [
+        "ことばの使[つか]い方[かた]が",
+        "いる。特[とく]に、敬語[けいご]のまちがいが多[おお]い。"
+      ],
+      "answers": [
+        "乱[みだ]れて"
+      ],
+      "distractors": [
+        "訪[たず]ねて",
+        "感[かん]じて",
+        "確[たし]かめて"
+      ],
+      "translation": "El uso del lenguaje está desordenado; sobre todo hay muchos errores de keigo.",
+      "explanation": "乱れる = desordenarse, degradarse."
+    },
+    {
+      "id": "u10-s03",
+      "unit": 10,
+      "segments": [
+        "「小[ちい]さいことを",
+        "な」と先生[せんせい]に言[い]われた。"
+      ],
+      "answers": [
+        "気[き]にする"
+      ],
+      "distractors": [
+        "気[き]にした",
+        "注目[ちゅうもく]する",
+        "誤解[ごかい]する"
+      ],
+      "translation": "El profesor me dijo: «no te preocupes por las pequeñeces».",
+      "explanation": "気にする = preocuparse; 気にするな = no te preocupes."
+    },
+    {
+      "id": "u10-s04",
+      "unit": 10,
+      "segments": [
+        "夏休[なつやす]みに有名[ゆうめい]なドラマのロケ地[ち]を",
+        "予定[よてい]だ。"
+      ],
+      "answers": [
+        "訪[たず]ねる"
+      ],
+      "distractors": [
+        "確[たし]かめる",
+        "向[む]ける",
+        "伝[つた]える"
+      ],
+      "translation": "En vacaciones de verano pienso visitar el lugar de rodaje de un drama famoso.",
+      "explanation": "訪ねる = visitar (a alguien/un lugar)."
+    },
+    {
+      "id": "u10-s05",
+      "unit": 10,
+      "segments": [
+        "これは",
+        "なら、「受付[うけつけ]でお聞[き]きになってください」と言[い]うべきである。"
+      ],
+      "answers": [
+        "本来[ほんらい]"
+      ],
+      "distractors": [
+        "当時[とうじ]",
+        "特[とく]に",
+        "十分[じゅうぶん]"
+      ],
+      "translation": "Esto, en rigor, se debería decir «お聞きになってください».",
+      "explanation": "本来なら = «en principio / lo correcto sería»."
+    },
+    {
+      "id": "u10-s06",
+      "unit": 10,
+      "segments": [
+        "この",
+        "に、一度[いちど]自分[じぶん]のことばの使[つか]い方[かた]を確認[かくにん]してみよう。"
+      ],
+      "answers": [
+        "機会[きかい]"
+      ],
+      "distractors": [
+        "意識[いしき]",
+        "調査[ちょうさ]",
+        "場[ば]"
+      ],
+      "translation": "Aprovechemos esta ocasión para revisar cómo usamos las palabras.",
+      "explanation": "この機会に = aprovechando esta oportunidad."
+    }
+  ]
+}
