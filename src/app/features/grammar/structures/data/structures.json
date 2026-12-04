@@ -1142,7 +1142,7 @@
       "answers": [["せずに"]],
       "distractors": ["したまま", "しないと", "しなければ", "しない"],
       "translation": "Me fui a jugar sin hacer la tarea.",
-      "explanation": "Vない + ずに: «sin hacer V». Con する es せずに. しないで también significa «sin hacer»."
+      "explanation": "Vない + ずに: «sin hacer V». Con する es せずに."
     },
     {
       "id": "u10-f009",
@@ -1208,7 +1208,7 @@
       "id": "u10-fr04",
       "unit": 10,
       "segments": ["ゆうべ食事[しょくじ]を", "寝[ね]てしまった。"],
-      "answers": [["せずに", "しないで"]],
+      "answers": [["せずに"]],
       "distractors": ["しずに", "しなくて", "しなかった"],
       "translation": "Anoche me acosté sin cenar.",
       "explanation": "する es excepción: せずに (no しずに)."
@@ -1298,7 +1298,7 @@
       "id": "u10-fe04",
       "unit": 10,
       "segments": ["授業中[じゅぎょうちゅう]、スマホを", "よく勉強[べんきょう]する。"],
-      "answers": [["見[み]ずに", "見[み]ないで"]],
+      "answers": [["見[み]ずに"]],
       "distractors": ["見[み]るずに", "見[み]なずに", "見[み]ずで"],
       "translation": "En clase estudio bien sin mirar el móvil.",
       "explanation": "見る → 見ずに (grupo II: raíz + ずに)."
@@ -1307,7 +1307,7 @@
       "id": "u10-fe05",
       "unit": 10,
       "segments": ["教科書[きょうかしょ]を", "学校[がっこう]に来[く]る。"],
-      "answers": [["持[も]たずに", "持[も]たないで"]],
+      "answers": [["持[も]たずに"]],
       "distractors": ["持[も]ちずに", "持[も]つずに", "持[も]たなずに"],
       "translation": "Vengo a la escuela sin llevar el libro de texto.",
       "explanation": "持つ → 持たずに."
@@ -1316,7 +1316,7 @@
       "id": "u10-fe06",
       "unit": 10,
       "segments": ["サボ", "よく勉強[べんきょう]しよう。"],
-      "answers": [["らずに", "らないで"]],
+      "answers": [["らずに"]],
       "distractors": ["りずに", "らなずに", "らずで"],
       "translation": "Estudiemos bien sin hacer novillos.",
       "explanation": "サボる → サボらずに."
