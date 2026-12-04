@@ -78,7 +78,7 @@
     {
       "id": "u06-fr02",
       "unit": 6,
-      "segments": ["ポケットにお金[きん]を入[い]れた", "、シャツを洗濯[せんたく]してしまった。"],
+      "segments": ["ポケットにお金[かね]を入[い]れた", "、シャツを洗濯[せんたく]してしまった。"],
       "answers": ["まま"],
       "distractors": ["ため", "ように", "代[か]わりに", "うちに"],
       "translation": "Lavé la camisa sin sacar el dinero del bolsillo.",
@@ -517,7 +517,7 @@
     {
       "id": "u07-cl06",
       "unit": 7,
-      "segments": ["財布[さいふ]はお金[きん]を入[い]れるものです。 ➜ ものだ ＝ ", ""],
+      "segments": ["財布[さいふ]はお金[かね]を入[い]れるものです。 ➜ ものだ ＝ ", ""],
       "answers": ["cosa (objeto)"],
       "distractors": ["recuerdo del pasado", "verdad general", "deseo"],
       "translation": "La billetera es algo para guardar dinero.",
@@ -674,7 +674,7 @@
     {
       "id": "u08-fr07",
       "unit": 8,
-      "segments": ["私[わたし]は時々[ときどき]、朝食[ちょうしょく]事[こと]し", "ことがある。"],
+      "segments": ["私[わたし]は時々[ときどき]、朝[あさ]食事[しょくじ]し", "ことがある。"],
       "answers": ["ない"],
       "distractors": ["たら", "ます", "よう"],
       "translation": "A veces no desayuno.",
@@ -878,7 +878,7 @@
     {
       "id": "u09-fr04",
       "unit": 9,
-      "segments": ["日本[にほん]は大[おお]きく4つに分[わ]かれている島[しま]国[くに]", "。"],
+      "segments": ["日本[にほん]は大[おお]きく4つに分[わ]かれている島国[しまぐに]", "。"],
       "answers": ["である"],
       "distractors": ["いである", "なである", "にある"],
       "translation": "Japón es un país insular dividido en cuatro islas grandes.",
