@@ -35,18 +35,18 @@ import { FuriganaPipe } from '../furigana.pipe';
       </div>
     </section>
 
-    <div class="options">
-      @for (option of options(); track $index) {
-        <button
-          class="option"
-          [disabled]="checked() || isUsed($index) || complete()"
-          (click)="selectOption($index)"
-          [innerHTML]="option | furigana"
-        ></button>
-      }
-    </div>
-
     @if (!checked()) {
+      <div class="options">
+        @for (option of options(); track $index) {
+          <button
+            class="option"
+            [disabled]="isUsed($index) || complete()"
+            (click)="selectOption($index)"
+            [innerHTML]="option | furigana"
+          ></button>
+        }
+      </div>
+
       <button
         class="check"
         [disabled]="!complete()"
