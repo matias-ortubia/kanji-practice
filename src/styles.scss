@@ -38,9 +38,29 @@ body {
     sans-serif;
   -webkit-tap-highlight-color: transparent;
 }
+app-root { 
+  display: block; 
+}
 button {
   cursor: pointer;
 }
 rt {
   font-size: 0.5em;
+}
+@media (min-width: 700px) {
+  :root {
+    --content-width: 900px;
+  }
+  html {
+    font-size: 18px;
+  }
+}
+@media (hover: hover) {
+  button:not(:disabled):hover {
+    filter: brightness(1.12);
+  }
+}
+button:focus-visible {
+  outline: 2px solid var(--easy);
+  outline-offset: 2px;
 }

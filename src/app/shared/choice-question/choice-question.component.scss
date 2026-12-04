@@ -83,3 +83,18 @@ p {
   font: inherit;
   font-weight: 600;
 }
+@media (min-width: 700px) {
+  .options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .opt {
+    min-width: 200px;
+  }
+  .next {
+    width: 100%;
+    max-width: 320px;
+    margin-inline: auto;
+  }
+}

@@ -193,3 +193,21 @@ footer {
 .empty a {
   color: var(--easy);
 }
+@media (min-width: 700px) {
+  .card {
+    padding: 2rem;
+  }
+  .show {
+    width: 100%;
+    max-width: 360px;
+    margin-inline: auto;
+  }
+  .rates {
+    width: 100%;
+    max-width: 560px;
+    margin-inline: auto;
+  }
+  footer {
+    padding-bottom: 1.25rem;
+  }
+}
