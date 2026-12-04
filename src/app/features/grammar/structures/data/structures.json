@@ -592,7 +592,7 @@
       "unit": 8,
       "segments": ["朝[あさ]ご飯[はん]を", "ことがあります。"],
       "answers": ["食[た]べない"],
-      "distractors": ["食[た]べないで", "食[た]べず", "食[た]べなく"],
+      "distractors": ["食[た]べないで", "食[た]べず", "食[た]べた"],
       "translation": "A veces no desayuno.",
       "explanation": "Con la forma negativa se dice Vないことがある: «a veces no hago V»."
     },
@@ -712,7 +712,7 @@
       "unit": 8,
       "segments": ["晩[ばん]ごはんはたいてい家[いえ]で食[た]べているが、たまに外食[がいしょく]", "ことがある。"],
       "answers": ["する"],
-      "distractors": ["して", "しよう", "しに"],
+      "distractors": ["して", "しよう", "した"],
       "translation": "Normalmente ceno en casa, pero de vez en cuando como fuera.",
       "explanation": "Vることがある = «a veces ocurre que V»."
     },
@@ -728,7 +728,7 @@
     {
       "id": "u08-fe05",
       "unit": 8,
-      "segments": ["雪[ゆき]の日[ひ]は、電車[でんしゃ]が遅[おく]れる", "ことがある。"],
+      "segments": ["雪[ゆき]の日[ひ]は、電車[でんしゃ]が遅[おく]れる", "がある。"],
       "answers": ["こと"],
       "distractors": ["もの", "わけ", "はず"],
       "translation": "Los días de nieve a veces se retrasan los trenes.",

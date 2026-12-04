@@ -1,6 +1,5 @@
-import { computed, signal } from '@angular/core';
-import { CardState } from '../core/srs/srs.models';
-import { MASTERED_LEVEL, newState, pickNext, rate } from '../core/srs/scheduler';
+import { signal } from '@angular/core';
+import { SweepQueue } from './sweep-queue';
 
 export type Answer = string | string[];
 
@@ -49,64 +48,36 @@ export function present(q: FillBlanksQuestion, maxDistractors: number): FillBlan
   };
 }
 
-/** Sesión de estudio para preguntas de completar huecos (partículas, formas gramaticales...). */
+/**
+ * Sesión de estudio para preguntas de completar huecos (partículas, estructuras...).
+ * Recorre el mazo en cola: acierto → al final; error → reaparece más adelante (ver SweepQueue).
+ */
 export class FillBlanksSession {
-  readonly states = signal<Record<string, CardState>>({});
   readonly view = signal<FillBlanksView | null>(null);
+  readonly counts: SweepQueue['counts'];
 
-  private readonly key: string;
-  private readonly questions: FillBlanksQuestion[];
+  private readonly queue: SweepQueue;
   private readonly byId = new Map<string, FillBlanksQuestion>();
-  private readonly current = signal<FillBlanksQuestion | null>(null);
-  private readonly tick = signal(0);
   private readonly maxDistractors: number;
-
-  readonly counts = computed(() => {
-    const states = this.states();
-    let fresh = 0, learning = 0, mastered = 0;
-    for (const q of this.questions) {
-      const st = states[q.id];
-      if (!st || st.suspended) continue;
-      if (!st.seen) fresh++;
-      else if (st.level >= MASTERED_LEVEL) mastered++;
-      else learning++;
-    }
-    const total = fresh + learning + mastered;
-    return { new: fresh, learning, mastered, total, pct: total ? (100 * mastered) / total : 0 };
-  });
 
   constructor(key: string, questions: FillBlanksQuestion[], options: { maxDistractors?: number } = {}) {
     this.maxDistractors = options.maxDistractors ?? 3;
-    this.key = key;
-    this.questions = questions;
     for (const q of questions) this.byId.set(q.id, q);
-
-    let saved: { states?: Record<string, CardState>; tick?: number } = {};
-    try { saved = JSON.parse(localStorage.getItem(key) ?? '{}'); } catch { /* vacío o corrupto */ }
-    const states: Record<string, CardState> = {};
-    for (const q of questions) states[q.id] = { ...newState(q.id), ...saved.states?.[q.id] };
-    this.states.set(states);
-    this.tick.set(saved.tick ?? 0);
+    // Clave propia: no pisa el progreso del esquema anterior (srs:...:v1).
+    this.queue = new SweepQueue(key + ':sweep', questions.map(q => q.id));
+    this.counts = this.queue.counts;
     this.next();
   }
 
-  next(avoid?: string) {
-    const id = pickNext(this.questions.map(q => q.id), this.states(), this.tick(), avoid);
+  next() {
+    const id = this.queue.front;
     const q = id ? this.byId.get(id)! : null;
-    this.current.set(q);
     this.view.set(q ? present(q, this.maxDistractors) : null);
   }
 
-  /** Acierto = "Bien", error = "Otra vez". */
+  /** Acierto → la tarjeta va al final; error → vuelve más adelante. */
   answer(correct: boolean) {
-    const q = this.current();
-    if (!q) return;
-    const t = this.tick() + 1;
-    this.tick.set(t);
-    this.states.update(s => ({ ...s, [q.id]: rate(s[q.id], correct ? 3 : 1, t) }));
-    try {
-      localStorage.setItem(this.key, JSON.stringify({ states: this.states(), tick: this.tick() }));
-    } catch { /* modo privado o sin espacio */ }
-    this.next(q.id);
+    this.queue.answer(correct);
+    this.next();
   }
 }
