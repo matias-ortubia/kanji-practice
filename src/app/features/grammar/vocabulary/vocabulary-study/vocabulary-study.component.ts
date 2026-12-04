@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Rating } from '../../../../core/srs/srs.models';
+import { FillBlanksQuestionComponent } from '../../../../shared/fill-blanks-question/fill-blanks-question.component';
 import { FuriganaPipe } from '../../../../shared/furigana.pipe';
 import { fullPhrase, censoredPhrase } from '../vocabulary.models';
 import { VocabularyService } from '../vocabulary.service';
@@ -7,7 +8,7 @@ import { VocabularyService } from '../vocabulary.service';
 @Component({
   selector: 'app-vocabulary-study',
   standalone: true,
-  imports: [FuriganaPipe],
+  imports: [FuriganaPipe, FillBlanksQuestionComponent],
   styleUrl: '../../../../shared/study.scss',
   template: `
     <div class="units">
@@ -23,7 +24,7 @@ import { VocabularyService } from '../vocabulary.service';
     </div>
     <div class="bar"><i [style.width.%]="vocab.counts().pct"></i></div>
 
-    @if (vocab.current(); as c) {
+    @if (vocab.flashCard(); as c) {
       <section class="card" (click)="vocab.revealed.set(true)">
         <div class="inner">
           @if (c.dir === 'fwd') {
@@ -64,6 +65,16 @@ import { VocabularyService } from '../vocabulary.service';
           </div>
         }
       </footer>
+    }
+
+    @if (vocab.fillView(); as v) {
+      <app-fill-blanks-question
+        [segments]="v.segments"
+        [options]="v.options"
+        [answers]="v.answers"
+        [explanation]="v.explanation"
+        (done)="vocab.answerFill($event)"
+      />
     }
   `
 })

@@ -32,7 +32,7 @@ function shuffle<T>(items: T[]): T[] {
   return result;
 }
 
-function present(q: FillBlanksQuestion, maxDistractors: number): FillBlanksView {
+export function present(q: FillBlanksQuestion, maxDistractors: number): FillBlanksView {
   if (q.segments.length !== q.answers.length + 1) {
     throw new Error(`Cantidad de espacios inválida: ${q.id}`);
   }

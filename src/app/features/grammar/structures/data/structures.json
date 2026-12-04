@@ -66,6 +66,123 @@
       "translation": "Voy a Tokio para ver a mis amigos.",
       "explanation": "ために se usa con verbos volitivos cuando el sujeto de las dos partes es el mismo: ver a un amigo es algo que uno decide hacer. ように no sirve aquí."
     },
+    {
+      "id": "u06-fr01",
+      "unit": 6,
+      "segments": ["電車[でんしゃ]の故障[こしょう]の", "、約束[やくそく]の時間[じかん]に遅[おく]れてしまった。"],
+      "answers": ["ため"],
+      "distractors": ["ように", "まま", "代[か]わりに", "ほど"],
+      "translation": "Por una avería del tren llegué tarde a la cita.",
+      "explanation": "ため (causa) + resultado. Aquí 故障のため = «por la avería»."
+    },
+    {
+      "id": "u06-fr02",
+      "unit": 6,
+      "segments": ["ポケットにお金[きん]を入[い]れた", "、シャツを洗濯[せんたく]してしまった。"],
+      "answers": ["まま"],
+      "distractors": ["ため", "ように", "代[か]わりに", "うちに"],
+      "translation": "Lavé la camisa sin sacar el dinero del bolsillo.",
+      "explanation": "Vたまま = «dejando el estado tal cual». El dinero siguió en el bolsillo mientras lavaba."
+    },
+    {
+      "id": "u06-fe01",
+      "unit": 6,
+      "segments": ["青山[あおやま]さんは立[た]った", "食[た]べている。"],
+      "answers": ["まま"],
+      "distractors": ["ように", "ため", "代[か]わりに", "ばかり"],
+      "translation": "El Sr. Aoyama come de pie.",
+      "explanation": "Vたまま: la acción principal ocurre manteniendo el estado de 立つ."
+    },
+    {
+      "id": "u06-fe02",
+      "unit": 6,
+      "segments": ["山田[やまだ]さんは10年前[ねんまえ]の", "だ。"],
+      "answers": ["まま"],
+      "distractors": ["ように", "ため", "ばかり", "代[か]わりに"],
+      "translation": "El Sr. Yamada sigue igual que hace 10 años.",
+      "explanation": "Nのまま = «igual que N, sin cambios»."
+    },
+    {
+      "id": "u06-fe03",
+      "unit": 6,
+      "segments": ["風[かぜ]が強[つよ]い", "、電車[でんしゃ]が止[と]まっている。"],
+      "answers": ["ため"],
+      "distractors": ["ように", "まま", "ばかり", "代[か]わりに"],
+      "translation": "El tren está detenido por el fuerte viento.",
+      "explanation": "Fふつう形 + ため expresa causa (más formal que から)."
+    },
+    {
+      "id": "u06-fe04",
+      "unit": 6,
+      "segments": ["レポートを提出[ていしゅつ]しなかった", "に、単位[たんい]が取[と]れなかった。"],
+      "answers": ["ため"],
+      "distractors": ["ように", "まま", "ばかり", "うち"],
+      "translation": "No obtuve los créditos porque no entregué el informe.",
+      "explanation": "ため(に) puede unirse a una cláusula de causa en pasado."
+    },
+    {
+      "id": "u06-cl01",
+      "unit": 6,
+      "segments": ["時間[じかん]がなかったため、準備[じゅんび]ができなかった。 ➜ ため ＝ ", ""],
+      "answers": ["原因[げんいん]"],
+      "distractors": ["目的[もくてき]"],
+      "translation": "No pude prepararme porque no tenía tiempo.",
+      "explanation": "Lo que sigue es un hecho que ya ocurrió y no una intención: ため de causa."
+    },
+    {
+      "id": "u06-cl02",
+      "unit": 6,
+      "segments": ["家族[かぞく]のため、一生懸命[いっしょうけんめい]働[はたら]いている。 ➜ ため ＝ ", ""],
+      "answers": ["目的[もくてき]"],
+      "distractors": ["原因[げんいん]"],
+      "translation": "Trabajo duro por mi familia.",
+      "explanation": "N のため = «en beneficio de N»: ため de finalidad."
+    },
+    {
+      "id": "u06-cl03",
+      "unit": 6,
+      "segments": ["健康[けんこう]のため、できるだけ歩[ある]くようにしている。 ➜ ため ＝ ", ""],
+      "answers": ["目的[もくてき]"],
+      "distractors": ["原因[げんいん]"],
+      "translation": "Procuro caminar lo más posible por mi salud.",
+      "explanation": "Se camina con el fin de mantenerse sano: finalidad."
+    },
+    {
+      "id": "u06-cl04",
+      "unit": 6,
+      "segments": ["重[おも]い病気[びょうき]のため、学校[がっこう]を退学[たいがく]しなければならなかった。 ➜ ため ＝ ", ""],
+      "answers": ["原因[げんいん]"],
+      "distractors": ["目的[もくてき]"],
+      "translation": "Tuve que dejar la escuela por una enfermedad grave.",
+      "explanation": "La enfermedad es el motivo, no un objetivo: causa."
+    },
+    {
+      "id": "u06-cl05",
+      "unit": 6,
+      "segments": ["A大学[だいがく]に合格[ごうかく]するため、猛[もう]勉強[べんきょう]している。 ➜ ため ＝ ", ""],
+      "answers": ["目的[もくてき]"],
+      "distractors": ["原因[げんいん]"],
+      "translation": "Estudio como loco para aprobar la Universidad A.",
+      "explanation": "Vるため + acción voluntaria = objetivo."
+    },
+    {
+      "id": "u06-cl06",
+      "unit": 6,
+      "segments": ["学生[がくせい]の時[とき]、英語[えいご]を勉強[べんきょう]しなかったため、今[いま]英語[えいご]に苦労[くろう]している。 ➜ ため ＝ ", ""],
+      "answers": ["原因[げんいん]"],
+      "distractors": ["目的[もくてき]"],
+      "translation": "Como no estudié inglés de estudiante, ahora me cuesta el inglés.",
+      "explanation": "Vた/Vなかったため describe un motivo pasado: causa."
+    },
+    {
+      "id": "u06-fo01",
+      "unit": 6,
+      "segments": ["", "", "", "", "", "。"],
+      "answers": ["電車[でんしゃ]が", "遅[おく]れた", "ため、", "会議[かいぎ]に", "間[ま]に合[あ]わなかった"],
+      "distractors": [],
+      "translation": "Como el tren se retrasó, no llegué a tiempo a la reunión.",
+      "explanation": "Causa (…ため) primero y resultado después."
+    },
 
     {
       "id": "u07-f001",
@@ -253,6 +370,168 @@
       "translation": "Si vas a ir a Kioto, es mejor que leas este libro.",
       "explanation": "なら toma el plan del interlocutor y da un consejo previo («si vas a ir...»). たら significaría «después de ir», lo que no tiene sentido con este consejo."
     },
+    {
+      "id": "u07-fr01",
+      "unit": 7,
+      "segments": ["子[こ]どものころはよくけんか", "ものだ。"],
+      "answers": ["した"],
+      "distractors": ["する", "している", "しない", "したい"],
+      "translation": "De niño me peleaba mucho.",
+      "explanation": "Vたものだ evoca hábitos del pasado con nostalgia: forma た + ものだ."
+    },
+    {
+      "id": "u07-fr02",
+      "unit": 7,
+      "segments": ["以前[いぜん]は古[ふる]くなった物[もの]はすぐ", "ものだ。"],
+      "answers": ["捨[す]てた"],
+      "distractors": ["捨[す]てる", "捨[す]てて", "捨[す]てない"],
+      "translation": "Antes tirábamos enseguida las cosas viejas.",
+      "explanation": "Recuerdo de un hábito pasado: 捨てたものだ."
+    },
+    {
+      "id": "u07-fr03",
+      "unit": 7,
+      "segments": ["料理[りょうり]は作[つく]る", "食[た]べる", "好[す]きだ。"],
+      "answers": ["より", "ほうが"],
+      "distractors": ["ほど", "のに", "ほうを"],
+      "translation": "Me gusta más comer que cocinar.",
+      "explanation": "V1よりV2ほうが…: se prefiere V2 antes que V1."
+    },
+    {
+      "id": "u07-fr04",
+      "unit": 7,
+      "segments": ["スキーを", "、北海道[ほっかいどう]がいいですよ。"],
+      "answers": ["するなら"],
+      "distractors": ["すると", "したら", "して"],
+      "translation": "Si vas a esquiar, Hokkaido es buena opción.",
+      "explanation": "なら retoma lo que dijo el otro para dar una recomendación o consejo."
+    },
+    {
+      "id": "u07-fr05",
+      "unit": 7,
+      "segments": ["会社[かいしゃ]を作[つく]った", "、社員[しゃいん]は2人[ふたり]だ。"],
+      "answers": [["といっても", "と言[い]っても"]],
+      "distractors": ["から", "ので", "のに", "ために"],
+      "translation": "Aunque dije que monté una empresa, solo tiene 2 empleados.",
+      "explanation": "といっても: «aunque se diga X, en realidad es menos de lo que parece»."
+    },
+    {
+      "id": "u07-fr06",
+      "unit": 7,
+      "segments": ["市[し]では、ごみは決[き]められた日[ひ]に", "と呼[よ]びかけている。"],
+      "answers": [["出[だ]して欲[ほ]しい", "出[だ]してほしい"]],
+      "distractors": ["出[だ]さないで欲[ほ]しい", "出[だ]すのが欲[ほ]しい", "出[だ]したがる"],
+      "translation": "La ciudad pide que la basura se saque en los días establecidos.",
+      "explanation": "Vてほしい expresa lo que queremos que otro haga."
+    },
+    {
+      "id": "u07-fe01",
+      "unit": 7,
+      "segments": ["外国語[がいこくご]は習[なら]う", "その国[くに]に留学[りゅうがく]する", "上手[じょうず]になる。"],
+      "answers": ["より", "ほうが"],
+      "distractors": ["ほど", "のに", "ほうを"],
+      "translation": "Se mejora más estudiando en el país que aprendiendo un idioma.",
+      "explanation": "V1よりV2ほうが para comparar dos acciones."
+    },
+    {
+      "id": "u07-fe02",
+      "unit": 7,
+      "segments": ["スポーツは見[み]る", "する", "おもしろい。"],
+      "answers": ["より", "ほうが"],
+      "distractors": ["ほど", "のに", "ほうを"],
+      "translation": "El deporte es más divertido practicarlo que mirarlo.",
+      "explanation": "V1よりV2ほうが: se destaca V2."
+    },
+    {
+      "id": "u07-fe03",
+      "unit": 7,
+      "segments": ["宿題[しゅくだい]を", "欲[ほ]しい。"],
+      "answers": ["増[ふ]やさないで"],
+      "distractors": ["増[ふ]やして", "増[ふ]えないで", "増[ふ]やさず"],
+      "translation": "Quiero que no pongan más tarea.",
+      "explanation": "Vないでほしい = «quiero que no hagas V»."
+    },
+    {
+      "id": "u07-fe04",
+      "unit": 7,
+      "segments": ["面接[めんせつ]の時間[じかん]を", "欲[ほ]しいです。"],
+      "answers": ["変[か]えないで"],
+      "distractors": ["変[か]えて", "変[か]わらないで", "変[か]えない"],
+      "translation": "Quiero que no cambien la hora de la entrevista.",
+      "explanation": "Vないでほしい: pedir que algo no se haga."
+    },
+    {
+      "id": "u07-fe05",
+      "unit": 7,
+      "segments": ["環境[かんきょう]を大切[たいせつ]にする社会[しゃかい]になって", "ものだ。"],
+      "answers": [["欲[ほ]しい", "ほしい"]],
+      "distractors": ["欲[ほ]しかった", "欲[ほ]しくない", "欲[ほ]しがる"],
+      "translation": "Ojalá nos convirtamos en una sociedad que cuide el medio ambiente.",
+      "explanation": "Vてほしいものだ: deseo sincero sobre otros o el mundo."
+    },
+    {
+      "id": "u07-cl01",
+      "unit": 7,
+      "segments": ["昔[むかし]はよく川[かわ]で泳[およ]いだものだ。 ➜ ものだ ＝ ", ""],
+      "answers": ["recuerdo del pasado"],
+      "distractors": ["verdad general", "deseo", "cosa (objeto)"],
+      "translation": "De pequeño nadaba mucho en el río.",
+      "explanation": "Vたものだ = recuerdo nostálgico de un hábito pasado."
+    },
+    {
+      "id": "u07-cl02",
+      "unit": 7,
+      "segments": ["うれしいことは忘[わす]れないものだ。 ➜ ものだ ＝ ", ""],
+      "answers": ["verdad general"],
+      "distractors": ["recuerdo del pasado", "deseo", "cosa (objeto)"],
+      "translation": "Las cosas alegres no se olvidan.",
+      "explanation": "Vるものだ = verdad general o sentido común."
+    },
+    {
+      "id": "u07-cl03",
+      "unit": 7,
+      "segments": ["寝坊[ねぼう]すると、だれでも慌[あわ]てるものだ。 ➜ ものだ ＝ ", ""],
+      "answers": ["verdad general"],
+      "distractors": ["recuerdo del pasado", "deseo", "cosa (objeto)"],
+      "translation": "Cuando uno se queda dormido, todos se ponen nerviosos.",
+      "explanation": "Describe lo que ocurre normalmente: verdad general."
+    },
+    {
+      "id": "u07-cl04",
+      "unit": 7,
+      "segments": ["給料[きゅうりょう]をもっと増[ふ]やして欲[ほ]しいものだ。 ➜ ものだ ＝ ", ""],
+      "answers": ["deseo"],
+      "distractors": ["recuerdo del pasado", "verdad general", "cosa (objeto)"],
+      "translation": "Ojalá aumentaran más el sueldo.",
+      "explanation": "Vてほしいものだ = deseo."
+    },
+    {
+      "id": "u07-cl05",
+      "unit": 7,
+      "segments": ["これは母[はは]にもらったものだ。 ➜ ものだ ＝ ", ""],
+      "answers": ["cosa (objeto)"],
+      "distractors": ["recuerdo del pasado", "verdad general", "deseo"],
+      "translation": "Esto me lo dio mi madre.",
+      "explanation": "もの = «objeto, cosa», no es la estructura ものだ de nostalgia."
+    },
+    {
+      "id": "u07-cl06",
+      "unit": 7,
+      "segments": ["財布[さいふ]はお金[きん]を入[い]れるものです。 ➜ ものだ ＝ ", ""],
+      "answers": ["cosa (objeto)"],
+      "distractors": ["recuerdo del pasado", "verdad general", "deseo"],
+      "translation": "La billetera es algo para guardar dinero.",
+      "explanation": "もの = «cosa»; aquí define para qué sirve un objeto."
+    },
+    {
+      "id": "u07-fo01",
+      "unit": 7,
+      "segments": ["", "", "", "", "", "。"],
+      "answers": ["私[わたし]は", "料理[りょうり]は", "作[つく]るより", "食[た]べるほうが", "好[す]きだ"],
+      "distractors": [],
+      "translation": "Me gusta más comer que cocinar.",
+      "explanation": "Orden: V1よりV2ほうが + predicado."
+    },
 
     {
       "id": "u08-f001",
@@ -337,6 +616,141 @@
       "distractors": ["ついて", "とって"],
       "translation": "Desde la ventana del hotel, según el clima de ese día, a veces se ve el monte Fuji y a veces no.",
       "explanation": "によって indica que el resultado varía según un factor («dependiendo de»)."
+    },
+    {
+      "id": "u08-fr01",
+      "unit": 8,
+      "segments": ["日本[にほん]にいる", "、世界[せかい]遺産[いさん]になった城[しろ]を訪[たず]ねてみたい。"],
+      "answers": ["あいだに"],
+      "distractors": ["あいだ", "まで", "うちは", "ところに"],
+      "translation": "Mientras esté en Japón quiero visitar algún castillo Patrimonio de la Humanidad.",
+      "explanation": "あいだに: algo que sucede en un momento puntual dentro del período."
+    },
+    {
+      "id": "u08-fr02",
+      "unit": 8,
+      "segments": ["日本[にほん]にいる", "、毎朝[まいあさ]5キロのジョギングを続[つづ]けた。"],
+      "answers": ["あいだ"],
+      "distractors": ["あいだに", "あとで", "たびに", "まで"],
+      "translation": "Mientras estuve en Japón corrí 5 km cada mañana.",
+      "explanation": "あいだ: la acción continúa durante todo el período."
+    },
+    {
+      "id": "u08-fr03",
+      "unit": 8,
+      "segments": ["私[わたし]たちは先生[せんせい]の話[はなし]を聞[き]いている", "、ずっと黙[だま]っていた。"],
+      "answers": ["あいだ"],
+      "distractors": ["あいだに", "あとで", "たびに", "まで"],
+      "translation": "Mientras escuchábamos al profesor, estuvimos callados todo el tiempo.",
+      "explanation": "Con ずっと se usa あいだ (continuidad)."
+    },
+    {
+      "id": "u08-fr04",
+      "unit": 8,
+      "segments": ["私[わたし]が海外出張[かいがいしゅっちょう]している", "、日本[にほん]で大[おお]きな地震[じしん]があった。"],
+      "answers": ["あいだに"],
+      "distractors": ["あいだ", "あとで", "たびに", "まで"],
+      "translation": "Mientras yo estaba de viaje al extranjero hubo un gran terremoto en Japón.",
+      "explanation": "Un hecho puntual dentro del período: あいだに."
+    },
+    {
+      "id": "u08-fr05",
+      "unit": 8,
+      "segments": ["彼[かれ]が出[で]かけている", "、私[わたし]はずっとスマホでゲームをしていた。"],
+      "answers": ["あいだ"],
+      "distractors": ["あいだに", "あとで", "たびに", "まで"],
+      "translation": "Mientras él estaba fuera, yo jugué todo el rato con el móvil.",
+      "explanation": "ずっと + acción continua: あいだ."
+    },
+    {
+      "id": "u08-fr06",
+      "unit": 8,
+      "segments": ["学校[がっこう]が休[やす]みの日[ひ]でも暇[ひま]な", "ではない。"],
+      "answers": ["わけ"],
+      "distractors": ["こと", "もの", "はず"],
+      "translation": "Aunque la escuela esté de vacaciones, no es que esté libre.",
+      "explanation": "わけではない = «no es que…»; niega una conclusión que se podría sacar."
+    },
+    {
+      "id": "u08-fr07",
+      "unit": 8,
+      "segments": ["私[わたし]は時々[ときどき]、朝食[ちょうしょく]事[こと]し", "ことがある。"],
+      "answers": ["ない"],
+      "distractors": ["たら", "ます", "よう"],
+      "translation": "A veces no desayuno.",
+      "explanation": "Vないことがある = «hay veces en que no hago V»."
+    },
+    {
+      "id": "u08-fr08",
+      "unit": 8,
+      "segments": ["彼女[かのじょ]がここに来[く]る", "、座[すわ]って待[ま]ちましょう。"],
+      "answers": ["まで"],
+      "distractors": ["うちに", "ように", "ために"],
+      "translation": "Sentémonos a esperar hasta que ella venga.",
+      "explanation": "Vるまで marca el límite hasta donde dura la acción principal."
+    },
+    {
+      "id": "u08-fe01",
+      "unit": 8,
+      "segments": ["このレストランはいつも込[こ]んでいる。でも、料理[りょうり]の値段[ねだん]が安[やす]い", "ない。"],
+      "answers": ["わけでは"],
+      "distractors": ["ものでは", "ことでは", "はずでは"],
+      "translation": "Este restaurante siempre está lleno, pero no es que los precios sean baratos.",
+      "explanation": "わけではない: no se puede concluir que sea así."
+    },
+    {
+      "id": "u08-fe02",
+      "unit": 8,
+      "segments": ["料理[りょうり]が好[す]きですか。ええ。でも、毎日[まいにち]作[つく]る", "ないんです。"],
+      "answers": ["わけでは"],
+      "distractors": ["ことは", "ものは", "はずは"],
+      "translation": "¿Te gusta cocinar? Sí, pero no es que cocine todos los días.",
+      "explanation": "わけではない matiza una afirmación anterior."
+    },
+    {
+      "id": "u08-fe03",
+      "unit": 8,
+      "segments": ["晩[ばん]ごはんはたいてい家[いえ]で食[た]べているが、たまに外食[がいしょく]", "ことがある。"],
+      "answers": ["する"],
+      "distractors": ["して", "しよう", "しに"],
+      "translation": "Normalmente ceno en casa, pero de vez en cuando como fuera.",
+      "explanation": "Vることがある = «a veces ocurre que V»."
+    },
+    {
+      "id": "u08-fe04",
+      "unit": 8,
+      "segments": ["雨[あめ]がやむ", "、喫茶[きっさ]コーナーでコーヒーでも飲[の]みませんか。"],
+      "answers": ["まで"],
+      "distractors": ["ように", "ために", "うちに"],
+      "translation": "¿Tomamos un café en la cafetería hasta que pare de llover?",
+      "explanation": "まで = hasta que."
+    },
+    {
+      "id": "u08-fe05",
+      "unit": 8,
+      "segments": ["雪[ゆき]の日[ひ]は、電車[でんしゃ]が遅[おく]れる", "ことがある。"],
+      "answers": ["こと"],
+      "distractors": ["もの", "わけ", "はず"],
+      "translation": "Los días de nieve a veces se retrasan los trenes.",
+      "explanation": "Vることがある: frecuencia ocasional."
+    },
+    {
+      "id": "u08-fo01",
+      "unit": 8,
+      "segments": ["", "", "", "", "", "", "。"],
+      "answers": ["日本人[にほんじん]は", "相手[あいて]の話[はなし]を", "聞[き]いている", "あいだ、", "何回[なんかい]も", "うなずく"],
+      "distractors": [],
+      "translation": "Mientras escuchan a su interlocutor, los japoneses asienten muchas veces.",
+      "explanation": "Cláusula de あいだ primero y la acción continua después."
+    },
+    {
+      "id": "u08-fo02",
+      "unit": 8,
+      "segments": ["", "", "", "", "。"],
+      "answers": ["相手[あいて]の話[はなし]に", "100%", "賛成[さんせい]している", "わけではない"],
+      "distractors": [],
+      "translation": "No es que esté 100 % de acuerdo con lo que dice el otro.",
+      "explanation": "わけではない cierra la frase."
     },
 
     {
@@ -434,6 +848,231 @@
       "translation": "Ojalá mis padres estén sanos para siempre.",
       "explanation": "Vてほしいものだ expresa un deseo sentido hacia otra persona, con tono de «ojalá» o «cómo me gustaría que...»."
     },
+    {
+      "id": "u09-fr01",
+      "unit": 9,
+      "segments": ["町[まち]が大[おお]きくなる", "、いろいろな問題[もんだい]が生[う]まれている。"],
+      "answers": [["にともなって", "に伴[ともな]って"]],
+      "distractors": ["によって", "について", "として", "ために"],
+      "translation": "A medida que la ciudad crece, surgen diversos problemas.",
+      "explanation": "にともなって: dos cambios que avanzan juntos."
+    },
+    {
+      "id": "u09-fr02",
+      "unit": 9,
+      "segments": ["燃[も]えるごみは月[げつ]・水[すい]・金[きん]、燃[も]えないごみは土曜日[どようび]に出[だ]します。", "、ごみによって出[だ]す曜日[ようび]が違[ちが]います。"],
+      "answers": ["つまり"],
+      "distractors": ["一方[いっぽう]", "しかし", "ところで"],
+      "translation": "La basura quemable se saca lunes, miércoles y viernes y la no quemable el sábado. Es decir, el día depende del tipo de basura.",
+      "explanation": "つまり introduce una reformulación o conclusión de lo anterior."
+    },
+    {
+      "id": "u09-fr03",
+      "unit": 9,
+      "segments": ["男性[だんせい]の家事労働[かじろうどう]は39分[ふん]程度[ていど]だという。", "、女性[じょせい]は4時間[じかん]53分[ふん]だ。"],
+      "answers": ["一方[いっぽう]"],
+      "distractors": ["つまり", "だから", "それで"],
+      "translation": "Dicen que los hombres hacen unos 39 minutos de tareas domésticas. En cambio, las mujeres, 4 h 53 min.",
+      "explanation": "一方 contrasta dos situaciones paralelas."
+    },
+    {
+      "id": "u09-fr04",
+      "unit": 9,
+      "segments": ["日本[にほん]は大[おお]きく4つに分[わ]かれている島[しま]国[くに]", "。"],
+      "answers": ["である"],
+      "distractors": ["いである", "なである", "にある"],
+      "translation": "Japón es un país insular dividido en cuatro islas grandes.",
+      "explanation": "N + である es la forma escrita/formal de だ."
+    },
+    {
+      "id": "u09-fr05",
+      "unit": 9,
+      "segments": ["男性[だんせい]は父[ちち]に話[はな]したくないことを", "。"],
+      "answers": ["話[はな]させられた"],
+      "distractors": ["話[はな]された", "話[はな]させた", "話[はな]さされた"],
+      "translation": "Me obligaron a contarle a mi padre lo que no quería contar.",
+      "explanation": "話す → 話させられた (voz causativa-pasiva)."
+    },
+    {
+      "id": "u09-fr06",
+      "unit": 9,
+      "segments": ["子[こ]どもの頃[ごろ]、親[おや]に自分[じぶん]の部屋[へや]を", "。"],
+      "answers": ["掃除[そうじ]させられた"],
+      "distractors": ["掃除[そうじ]された", "掃除[そうじ]させた", "掃除[そうじ]したかった"],
+      "translation": "De niño mis padres me obligaban a limpiar mi cuarto.",
+      "explanation": "する → させられる."
+    },
+    {
+      "id": "u09-fe01",
+      "unit": 9,
+      "segments": ["地球[ちきゅう]の温暖化[おんだんか]", "、いろいろな問題[もんだい]が起[お]きている。"],
+      "answers": [["にともなって", "に伴[ともな]って"]],
+      "distractors": ["によって", "について", "として"],
+      "translation": "Con el calentamiento global surgen muchos problemas.",
+      "explanation": "にともなって: cambio en paralelo con otro."
+    },
+    {
+      "id": "u09-fe02",
+      "unit": 9,
+      "segments": ["私[わたし]の姉[あね]の息子[むすこ]、", "おいは中学生[ちゅうがくせい]だ。"],
+      "answers": ["つまり"],
+      "distractors": ["一方[いっぽう]", "しかし", "でも"],
+      "translation": "El hijo de mi hermana, es decir, mi sobrino, está en secundaria.",
+      "explanation": "つまり = «es decir»: nueva forma de nombrar lo mismo."
+    },
+    {
+      "id": "u09-fe03",
+      "unit": 9,
+      "segments": ["北[きた]の地方[ちほう]は雪[ゆき]が多[おお]い。", "、南[みなみ]の地方[ちほう]は1年中[ねんじゅう]暖[あたた]かい。"],
+      "answers": ["一方[いっぽう]"],
+      "distractors": ["つまり", "だから", "それで"],
+      "translation": "En el norte nieva mucho. En cambio, en el sur hace calor todo el año.",
+      "explanation": "一方 contrasta norte y sur."
+    },
+    {
+      "id": "u09-fe04",
+      "unit": 9,
+      "segments": ["日本[にほん]の気候[きこう]は温暖[おんだん]", "。"],
+      "answers": ["である"],
+      "distractors": ["いである", "なである", "にある"],
+      "translation": "El clima de Japón es templado.",
+      "explanation": "Na adj + である en estilo escrito."
+    },
+    {
+      "id": "u09-fe05",
+      "unit": 9,
+      "segments": ["女性[じょせい]の家事労働[かじろうどう]は4時間[じかん]53分[ふん]", "。"],
+      "answers": ["である"],
+      "distractors": ["にある", "なである", "いである"],
+      "translation": "Las tareas domésticas de las mujeres son 4 h 53 min.",
+      "explanation": "N + である (estilo escrito)."
+    },
+    {
+      "id": "u09-fe06",
+      "unit": 9,
+      "segments": ["病院[びょういん]で一時間[いちじかん]", "。"],
+      "answers": [["待[ま]たされた", "待[ま]たせられた"]],
+      "distractors": ["待[ま]たせた", "待[ま]たれた", "待[ま]った"],
+      "translation": "En el hospital me hicieron esperar una hora.",
+      "explanation": "待つ → 待たされる (causativo-pasivo): aguanté la espera."
+    },
+    {
+      "id": "u09-fe07",
+      "unit": 9,
+      "segments": ["先生[せんせい]に毎週[まいしゅう]レポートを", "。"],
+      "answers": [["書[か]かされた", "書[か]かせられた"]],
+      "distractors": ["書[か]かせた", "書[か]かれた", "書[か]いた"],
+      "translation": "El profesor me obliga a escribir un informe cada semana.",
+      "explanation": "書く → 書かされる."
+    },
+    {
+      "id": "u09-fe08",
+      "unit": 9,
+      "segments": ["嫌[いや]な上司[じょうし]にお酒[さけ]を", "。"],
+      "answers": [["飲[の]まされた", "飲[の]ませられた"]],
+      "distractors": ["飲[の]ませた", "飲[の]まれた", "飲[の]んだ"],
+      "translation": "Mi jefe desagradable me obligó a beber alcohol.",
+      "explanation": "飲む → 飲まされる."
+    },
+    {
+      "id": "u09-fe09",
+      "unit": 9,
+      "segments": ["面接[めんせつ]で自己紹介[じこしょうかい]を", "。"],
+      "answers": ["させられた"],
+      "distractors": ["された", "させた", "した"],
+      "translation": "En la entrevista me hicieron presentarme.",
+      "explanation": "する → させられる."
+    },
+    {
+      "id": "u09-fe10",
+      "unit": 9,
+      "segments": ["病気[びょうき]の時[とき]、母[はは]に苦[にが]い薬[くすり]を", "。"],
+      "answers": [["飲[の]まされた", "飲[の]ませられた"]],
+      "distractors": ["飲[の]ませた", "飲[の]まれた", "飲[の]んだ"],
+      "translation": "Cuando estaba enfermo, mi madre me hizo tomar una medicina amarga.",
+      "explanation": "Tú no querías: 使役受身."
+    },
+    {
+      "id": "u09-fe11",
+      "unit": 9,
+      "segments": ["大切[たいせつ]に隠[かく]しておいた恋人[こいびと]の写真[しゃしん]を友[とも]だちに", "。"],
+      "answers": ["見[み]られた"],
+      "distractors": ["見[み]させられた", "見[み]せた", "見[み]た"],
+      "translation": "Mi amigo vio la foto de mi pareja que había escondido con cuidado.",
+      "explanation": "Acción de otro que me molesta, pero no me obligan a hacer nada: 受身."
+    },
+    {
+      "id": "u09-fe12",
+      "unit": 9,
+      "segments": ["体[からだ]にいいので、親[おや]は毎日[まいにち]子[こ]どもに牛乳[ぎゅうにゅう]を", "。"],
+      "answers": ["飲[の]ませた"],
+      "distractors": ["飲[の]まされた", "飲[の]まれた", "飲[の]んだ"],
+      "translation": "Como es bueno para la salud, los padres hacían beber leche a los niños cada día.",
+      "explanation": "El sujeto obliga a otro: 使役."
+    },
+    {
+      "id": "u09-cl01",
+      "unit": 9,
+      "segments": ["私[わたし]は子[こ]どもに薬[くすり]を飲[の]ませた。 ➜ 薬[くすり]を飲[の]んだ人[ひと] ＝ ", ""],
+      "answers": ["子[こ]ども"],
+      "distractors": ["私[わたし]"],
+      "translation": "Le hice tomar la medicina al niño.",
+      "explanation": "使役: quien bebe es el niño."
+    },
+    {
+      "id": "u09-cl02",
+      "unit": 9,
+      "segments": ["私[わたし]は嫌[いや]な上司[じょうし]にお酒[さけ]を飲[の]まされた。 ➜ お酒[さけ]を飲[の]んだ人[ひと] ＝ ", ""],
+      "answers": ["私[わたし]"],
+      "distractors": ["上司[じょうし]"],
+      "translation": "Mi desagradable jefe me hizo beber.",
+      "explanation": "使役受身: quien bebe es el sujeto (yo)."
+    },
+    {
+      "id": "u09-cl03",
+      "unit": 9,
+      "segments": ["子[こ]どもの時[とき]、私[わたし]は母[はは]によく買[か]い物[もの]に行[い]かされた。 ➜ 買[か]い物[もの]に行[い]った人[ひと] ＝ ", ""],
+      "answers": ["私[わたし]"],
+      "distractors": ["母[はは]"],
+      "translation": "De niño mi madre me mandaba a menudo a hacer compras.",
+      "explanation": "使役受身: quien va es el sujeto (yo)."
+    },
+    {
+      "id": "u09-cl04",
+      "unit": 9,
+      "segments": ["私[わたし]は隣[となり]の人[ひと]に足[あし]を踏[ふ]まれた。 ➜ 足[あし]を踏[ふ]んだ人[ひと] ＝ ", ""],
+      "answers": ["隣[となり]の人[ひと]"],
+      "distractors": ["私[わたし]"],
+      "translation": "La persona de al lado me pisó el pie.",
+      "explanation": "受身: la acción la hace el agente con に."
+    },
+    {
+      "id": "u09-cl05",
+      "unit": 9,
+      "segments": ["先生[せんせい]は遅刻[ちこく]した学生[がくせい]にその理由[りゆう]を言[い]わせた。 ➜ 理由[りゆう]を言[い]った人[ひと] ＝ ", ""],
+      "answers": ["学生[がくせい]"],
+      "distractors": ["先生[せんせい]"],
+      "translation": "El profesor hizo que el estudiante que llegó tarde explicara el motivo.",
+      "explanation": "使役: quien actúa es el estudiante."
+    },
+    {
+      "id": "u09-fo01",
+      "unit": 9,
+      "segments": ["", "", "", "", "", "", "。"],
+      "answers": ["町[まち]が", "大[おお]きくなる", "にともなって、", "いろいろな", "問題[もんだい]が", "生[う]まれている"],
+      "distractors": [],
+      "translation": "A medida que la ciudad crece surgen diversos problemas.",
+      "explanation": "N/V + にともなって + cambio paralelo."
+    },
+    {
+      "id": "u09-fo02",
+      "unit": 9,
+      "segments": ["", "", "", "", "。"],
+      "answers": ["子[こ]どもの頃[ごろ]、", "母[はは]に", "嫌[きら]いな野菜[やさい]を", "食[た]べさせられた"],
+      "distractors": [],
+      "translation": "De niño mi madre me obligaba a comer verduras que no me gustaban.",
+      "explanation": "Agente (に) + objeto (を) + verbo causativo-pasivo."
+    },
 
     {
       "id": "u10-f001",
@@ -500,8 +1139,8 @@
         "宿題[しゅくだい]を",
         "、遊[あそ]びに行[い]ってしまいました。"
       ],
-      "answers": [["せずに", "しないで"]],
-      "distractors": ["したまま", "しないと", "しなければ"],
+      "answers": [["せずに"]],
+      "distractors": ["したまま", "しないと", "しなければ", "しない"],
       "translation": "Me fui a jugar sin hacer la tarea.",
       "explanation": "Vない + ずに: «sin hacer V». Con する es せずに. しないで también significa «sin hacer»."
     },
@@ -537,6 +1176,186 @@
       "distractors": ["持[も]ったまま", "持[も]つために", "持[も]つように"],
       "translation": "Salí sin llevar paraguas y me mojé con la lluvia.",
       "explanation": "持つ → 持たずに (Vない形 + ずに). 持たないで también significa «sin llevar»."
+    },
+    {
+      "id": "u10-fr01",
+      "unit": 10,
+      "segments": ["最近[さいきん]、車[くるま]を持[も]つ", "、カーシェアリングを利用[りよう]する人[ひと]が多[おお]い。"],
+      "answers": [["代[か]わりに", "かわりに"]],
+      "distractors": ["ために", "ように", "まま", "うちに"],
+      "translation": "Últimamente mucha gente usa carsharing en lugar de tener coche.",
+      "explanation": "V/N + の代わりに = «en lugar de»."
+    },
+    {
+      "id": "u10-fr02",
+      "unit": 10,
+      "segments": ["事故[じこ]の原因[げんいん]をもっと丁寧[ていねい]に調査[ちょうさ]", "べきだ。"],
+      "answers": [["す", "する"]],
+      "distractors": ["した", "して", "され"],
+      "translation": "Habría que investigar con más cuidado la causa del accidente.",
+      "explanation": "調査する + べきだ → 調査すべきだ / するべきだ."
+    },
+    {
+      "id": "u10-fr03",
+      "unit": 10,
+      "segments": ["宿題[しゅくだい]を忘[わす]れ", "よく勉強[べんきょう]しよう。"],
+      "answers": ["ずに"],
+      "distractors": ["なくに", "ないに", "ずで"],
+      "translation": "Estudiemos bien sin olvidar la tarea.",
+      "explanation": "Vない形 + ずに = «sin hacer V» (する → せずに)."
+    },
+    {
+      "id": "u10-fr04",
+      "unit": 10,
+      "segments": ["ゆうべ食事[しょくじ]を", "寝[ね]てしまった。"],
+      "answers": [["せずに", "しないで"]],
+      "distractors": ["しずに", "しなくて", "しなかった"],
+      "translation": "Anoche me acosté sin cenar.",
+      "explanation": "する es excepción: せずに (no しずに)."
+    },
+    {
+      "id": "u10-fr05",
+      "unit": 10,
+      "segments": ["道[みち]を歩[ある]いていたら、上[うえ]から紙[かみ]が落[お]ち", "。"],
+      "answers": ["てきた"],
+      "distractors": ["ていった", "ておいた", "てあった"],
+      "translation": "Caminando por la calle me cayó un papel desde arriba.",
+      "explanation": "Vてくる: movimiento hacia el hablante."
+    },
+    {
+      "id": "u10-fr06",
+      "unit": 10,
+      "segments": ["母[はは]は毎週[まいしゅう]自分[じぶん]で作[つく]った野菜[やさい]を私[わたし]の家[いえ]に送[おく]っ", "。"],
+      "answers": ["てくる"],
+      "distractors": ["ていく", "ておく", "てある"],
+      "translation": "Mi madre me manda cada semana verduras que cultiva.",
+      "explanation": "Vてくる: la acción viene hacia mí."
+    },
+    {
+      "id": "u10-fr07",
+      "unit": 10,
+      "segments": ["大学時代[だいがくじだい]の友[とも]だちが、ある日[ひ]、突然[とつぜん]私[わたし]を訪[たず]ね", "。"],
+      "answers": ["てきた"],
+      "distractors": ["ていった", "ておいた", "てしまった"],
+      "translation": "Un día, un amigo de la universidad me visitó de repente.",
+      "explanation": "Alguien se acerca al hablante: Vてくる."
+    },
+    {
+      "id": "u10-fr08",
+      "unit": 10,
+      "segments": ["あ、帽子[ぼうし]が飛[と]ん", "。"],
+      "answers": ["でいく"],
+      "distractors": ["でくる", "でおく", "でいる"],
+      "translation": "Ay, se va volando el sombrero.",
+      "explanation": "Se aleja del hablante: Vていく."
+    },
+    {
+      "id": "u10-fr09",
+      "unit": 10,
+      "segments": ["先生[せんせい]、花子[はなこ]がうれしそうに帰[かえ]っ", "んですよ。"],
+      "answers": ["てきた"],
+      "distractors": ["ていった", "ておいた", "てみた"],
+      "translation": "Profesor, Hanako volvió muy contenta.",
+      "explanation": "Vてくる con 帰る: regresa hacia donde está el hablante."
+    },
+    {
+      "id": "u10-fr10",
+      "unit": 10,
+      "segments": ["気象[きしょう]衛星[えいせい]から送[おく]られ", "データによって、多[おお]くの事実[じじつ]がわかってきました。"],
+      "answers": ["てくる"],
+      "distractors": ["ていく", "ておく", "てある"],
+      "translation": "Gracias a los datos que llegan de los satélites meteorológicos se han descubierto muchos hechos.",
+      "explanation": "送られてくる = «llegan enviados»."
+    },
+    {
+      "id": "u10-fe01",
+      "unit": 10,
+      "segments": ["今日[きょう]の発表[はっぴょう]はラオさん", "、リーさんがする。"],
+      "answers": ["の代[か]わりに"],
+      "distractors": ["のために", "によって", "として"],
+      "translation": "La presentación de hoy la hará Li en lugar de Rao.",
+      "explanation": "N の代わりに = «en vez de / en lugar de N»."
+    },
+    {
+      "id": "u10-fe02",
+      "unit": 10,
+      "segments": ["ここでは危険[きけん]な仕事[しごと]は人[ひと]", "、ロボットがしている。"],
+      "answers": ["の代[か]わりに"],
+      "distractors": ["のために", "によって", "にとって"],
+      "translation": "Aquí los trabajos peligrosos los hacen robots en lugar de personas.",
+      "explanation": "Sustitución de un agente por otro."
+    },
+    {
+      "id": "u10-fe03",
+      "unit": 10,
+      "segments": ["借[か]りた物[もの]は返[かえ]す", "。"],
+      "answers": ["べきだ"],
+      "distractors": ["はずだ", "ようだ", "そうだ"],
+      "translation": "Lo que se toma prestado hay que devolverlo.",
+      "explanation": "Vるべきだ = «se debe»."
+    },
+    {
+      "id": "u10-fe04",
+      "unit": 10,
+      "segments": ["授業中[じゅぎょうちゅう]、スマホを", "よく勉強[べんきょう]する。"],
+      "answers": [["見[み]ずに", "見[み]ないで"]],
+      "distractors": ["見[み]るずに", "見[み]なずに", "見[み]ずで"],
+      "translation": "En clase estudio bien sin mirar el móvil.",
+      "explanation": "見る → 見ずに (grupo II: raíz + ずに)."
+    },
+    {
+      "id": "u10-fe05",
+      "unit": 10,
+      "segments": ["教科書[きょうかしょ]を", "学校[がっこう]に来[く]る。"],
+      "answers": [["持[も]たずに", "持[も]たないで"]],
+      "distractors": ["持[も]ちずに", "持[も]つずに", "持[も]たなずに"],
+      "translation": "Vengo a la escuela sin llevar el libro de texto.",
+      "explanation": "持つ → 持たずに."
+    },
+    {
+      "id": "u10-fe06",
+      "unit": 10,
+      "segments": ["サボ", "よく勉強[べんきょう]しよう。"],
+      "answers": [["らずに", "らないで"]],
+      "distractors": ["りずに", "らなずに", "らずで"],
+      "translation": "Estudiemos bien sin hacer novillos.",
+      "explanation": "サボる → サボらずに."
+    },
+    {
+      "id": "u10-fe07",
+      "unit": 10,
+      "segments": ["彼女[かのじょ]は傘[かさ]を忘[わす]れた", "帰[かえ]っていった。"],
+      "answers": ["まま"],
+      "distractors": ["ように", "ために", "ばかり"],
+      "translation": "Ella se fue a casa dejándose el paraguas.",
+      "explanation": "Vたまま: el estado (olvidado) se mantiene."
+    },
+    {
+      "id": "u10-fe08",
+      "unit": 10,
+      "segments": ["日本[にほん]を訪[おとず]れる外国人旅行者[がいこくじんりょこうしゃ]の数[かず]は年々[ねんねん]多[おお]くなっ", "いる。"],
+      "answers": ["てきて"],
+      "distractors": ["ていって", "ておいて", "てあって"],
+      "translation": "El número de turistas extranjeros que visitan Japón aumenta año tras año.",
+      "explanation": "Vてくる: cambio desde el pasado hasta ahora."
+    },
+    {
+      "id": "u10-fo01",
+      "unit": 10,
+      "segments": ["", "", "", "", "", "", "。"],
+      "answers": ["最近[さいきん]の旅行[りょこう]は", "マイカーで行[い]く", "代[か]わりに、", "バスツアーに", "参加[さんか]する人[ひと]が", "多[おお]くなった"],
+      "distractors": [],
+      "translation": "En los viajes recientes más gente participa en tours en autobús en vez de ir en coche propio.",
+      "explanation": "Vる代わりに: «en lugar de V»."
+    },
+    {
+      "id": "u10-fo02",
+      "unit": 10,
+      "segments": ["", "", "", "。"],
+      "answers": ["傘[かさ]を", "持[も]たずに", "出[で]かけた"],
+      "distractors": [],
+      "translation": "Salí sin llevar paraguas.",
+      "explanation": "Vずに modifica al verbo principal."
     }
   ]
 }

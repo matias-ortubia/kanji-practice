@@ -1,11 +1,12 @@
 import { Component, inject } from '@angular/core';
 import { ChoiceQuestionComponent } from '../../../../shared/choice-question/choice-question.component';
+import { FillBlanksQuestionComponent } from '../../../../shared/fill-blanks-question/fill-blanks-question.component';
 import { KeigoService } from '../keigo.service';
 
 @Component({
   selector: 'app-keigo-study',
   standalone: true,
-  imports: [ChoiceQuestionComponent],
+  imports: [ChoiceQuestionComponent, FillBlanksQuestionComponent],
   styleUrl: '../../../../shared/study.scss',
   template: `
     <div class="counts">
@@ -19,6 +20,13 @@ import { KeigoService } from '../keigo.service';
       <app-choice-question
         [prompt]="v.prompt" [hint]="v.hint" [options]="v.options"
         [correct]="v.correct" [explanation]="v.explanation"
+        (done)="keigo.answer($event)" />
+    }
+
+    @if (keigo.fillView(); as f) {
+      <app-fill-blanks-question
+        [segments]="f.segments" [options]="f.options" [answers]="f.answers"
+        [explanation]="f.explanation"
         (done)="keigo.answer($event)" />
     }
   `

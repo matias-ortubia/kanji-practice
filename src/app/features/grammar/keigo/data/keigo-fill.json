@@ -1,0 +1,238 @@
+{
+  "questions": [
+    {
+      "id": "k10-01",
+      "unit": 10,
+      "segments": [
+        "どちらに",
+        "か。"
+      ],
+      "answers": [
+        "いらっしゃいます"
+      ],
+      "distractors": [
+        "参[まい]ります",
+        "おります",
+        "なさいます"
+      ],
+      "translation": "¿Adónde va (usted)?",
+      "explanation": "Acción del interlocutor → sonkeigo: いらっしゃいます."
+    },
+    {
+      "id": "k10-02",
+      "unit": 10,
+      "segments": [
+        "（食事[しょくじ]で）何[なに]を",
+        "か。"
+      ],
+      "answers": [
+        "召[め]し上[あ]がります"
+      ],
+      "distractors": [
+        "いただきます",
+        "おっしゃいます",
+        "いたします"
+      ],
+      "translation": "¿Qué va a comer/beber?",
+      "explanation": "Comer/beber del otro → 召し上がります."
+    },
+    {
+      "id": "k10-03",
+      "unit": 10,
+      "segments": [
+        "休[やす]みの日[ひ]は何[なに]を",
+        "か。"
+      ],
+      "answers": [
+        "なさいます"
+      ],
+      "distractors": [
+        "いたします",
+        "参[まい]ります",
+        "おっしゃいます"
+      ],
+      "translation": "¿Qué hace usted en sus días libres?",
+      "explanation": "する del otro → なさいます."
+    },
+    {
+      "id": "k10-04",
+      "unit": 10,
+      "segments": [
+        "先生[せんせい]は何[なん]と",
+        "か。"
+      ],
+      "answers": [
+        "おっしゃいます"
+      ],
+      "distractors": [
+        "申[もう]します",
+        "いらっしゃいます",
+        "なさいます"
+      ],
+      "translation": "¿Qué dice el profesor?",
+      "explanation": "言う del otro → おっしゃいます."
+    },
+    {
+      "id": "k10-05",
+      "unit": 10,
+      "segments": [
+        "私[わたし]は大阪[おおさか]に",
+        "。"
+      ],
+      "answers": [
+        "おります"
+      ],
+      "distractors": [
+        "いらっしゃいます",
+        "おっしゃいます",
+        "参[まい]ります"
+      ],
+      "translation": "Yo estoy en Osaka.",
+      "explanation": "いる propio → おります (kenjougo)."
+    },
+    {
+      "id": "k10-06",
+      "unit": 10,
+      "segments": [
+        "ありがたく",
+        "。"
+      ],
+      "answers": [
+        "いただきます"
+      ],
+      "distractors": [
+        "召[め]し上[あ]がります",
+        "なさいます",
+        "いらっしゃいます"
+      ],
+      "translation": "Lo acepto con gratitud.",
+      "explanation": "Recibir/comer con humildad → いただきます."
+    },
+    {
+      "id": "k10-07",
+      "unit": 10,
+      "segments": [
+        "私[わたし]が説明[せつめい]",
+        "。"
+      ],
+      "answers": [
+        "いたします"
+      ],
+      "distractors": [
+        "なさいます",
+        "おっしゃいます",
+        "参[まい]ります"
+      ],
+      "translation": "Yo me encargo de explicarlo.",
+      "explanation": "する propio → いたします."
+    },
+    {
+      "id": "k10-08",
+      "unit": 10,
+      "segments": [
+        "私[わたし]は田中[たなか]",
+        "。"
+      ],
+      "answers": [
+        "と申[もう]します"
+      ],
+      "distractors": [
+        "とおっしゃいます",
+        "といらっしゃいます",
+        "となさいます"
+      ],
+      "translation": "Me llamo Tanaka.",
+      "explanation": "言う propio → 申します (自己紹介)."
+    },
+    {
+      "id": "k10-09",
+      "unit": 10,
+      "segments": [
+        "社長[しゃちょう]は話[はなし]を",
+        "。"
+      ],
+      "answers": [
+        "お聞[き]きになります"
+      ],
+      "distractors": [
+        "お聞[き]きします",
+        "聞[き]いてまいります",
+        "お聞[き]きいたします"
+      ],
+      "translation": "El presidente escucha la historia.",
+      "explanation": "Verbos de otros → お/ご + ます形 + になります."
+    },
+    {
+      "id": "k10-10",
+      "unit": 10,
+      "segments": [
+        "お荷物[にもつ]はこちらで",
+        "。"
+      ],
+      "answers": [
+        "お預[あず]かりします"
+      ],
+      "distractors": [
+        "お預[あず]かりになります",
+        "預[あず]かっていらっしゃいます",
+        "お預[あず]けします"
+      ],
+      "translation": "Su equipaje lo guardamos aquí.",
+      "explanation": "Acción propia con humildad → お + ます形 + します."
+    },
+    {
+      "id": "k10-11",
+      "unit": 10,
+      "segments": [
+        "本来[ほんらい]なら、お客様[きゃくさま]には「受付[うけつけ]で",
+        "ください」と言[い]うべきだ。"
+      ],
+      "answers": [
+        "お聞[き]きになって"
+      ],
+      "distractors": [
+        "お聞[き]きして",
+        "お聞[き]きいたして",
+        "聞[き]きになって"
+      ],
+      "translation": "Lo correcto es decirle al cliente «por favor, pregunte en recepción».",
+      "explanation": "Para el cliente se usa sonkeigo: お聞きになってください."
+    },
+    {
+      "id": "k10-12",
+      "unit": 10,
+      "segments": [
+        "食事[しょくじ]の場[ば]でお客様[きゃくさま]には「どうぞ",
+        "ください」と言[い]うべきだ。"
+      ],
+      "answers": [
+        "召[め]し上[あ]がって"
+      ],
+      "distractors": [
+        "いただいて",
+        "お食[た]べして",
+        "食[た]べて"
+      ],
+      "translation": "En la mesa a los clientes se les dice «por favor, sírvase».",
+      "explanation": "Para la acción del cliente: 召し上がる."
+    },
+    {
+      "id": "k10-13",
+      "unit": 10,
+      "segments": [
+        "食事[しょくじ]の場[ば]で「皆[みな]さん、いっしょに",
+        "」と言[い]うべきだ。"
+      ],
+      "answers": [
+        "いただきましょう"
+      ],
+      "distractors": [
+        "召[め]し上[あ]がりましょう",
+        "食[た]べなさい",
+        "お食[た]べになりましょう"
+      ],
+      "translation": "En la mesa se dice «comamos juntos».",
+      "explanation": "Nosotros comemos → kenjougo. 召し上がりましょう sería un error común."
+    }
+  ]
+}
