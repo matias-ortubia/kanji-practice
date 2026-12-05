@@ -167,7 +167,7 @@
     "unit": 7,
     "word": "考[かんが]え",
     "reading": "かんがえ",
-    "meaning": "idea, opinión, manera de pensar",
+    "meaning": "idea, opinión, forma de pensar",
     "example": "それは とても いい {{考[かんが]え}}ですね。",
     "translation": "Esa es una muy buena idea."
   },
@@ -194,9 +194,9 @@
     "unit": 7,
     "word": "十分[じゅうぶん]",
     "reading": "じゅうぶん",
-    "meaning": "suficiente, bastante; suficientemente",
-    "example": "{{十分[じゅうぶん]}} 寝[ね]たので、 元気[げんき]です。",
-    "translation": "Dormí lo suficiente, así que estoy con energía."
+    "meaning": "bien, suficientemente (十分使える = se puede usar perfectamente)",
+    "example": "この 靴[くつ]は まだ {{十分[じゅうぶん]}} 履[は]けます。",
+    "translation": "Estos zapatos todavía se pueden usar perfectamente."
   },
   {
     "id": "u07-14",
@@ -376,9 +376,9 @@
     "unit": 9,
     "word": "表[あらわ]す",
     "reading": "あらわす",
-    "meaning": "expresar, representar, mostrar",
-    "example": "この 言葉[ことば]は 何[なに]を {{表[あらわ]}}して いますか。",
-    "translation": "¿Qué expresa esta palabra?"
+    "meaning": "indicar, designar (que una palabra o nombre se refiere a algo)",
+    "example": "「看護婦[かんごふ]」は 女性[じょせい]の 仕事[しごと]を {{表[あらわ]}}す 名称[めいしょう]です。",
+    "translation": "«看護婦» es una denominación que designa un trabajo de mujeres."
   },
   {
     "id": "u09-05",
@@ -475,9 +475,9 @@
     "unit": 9,
     "word": "区別[くべつ]",
     "reading": "くべつ",
-    "meaning": "distinción; diferenciar",
-    "example": "二[ふた]つの 言葉[ことば]の 意味[いみ]を {{区別[くべつ]}}するのは 難[むずか]しいです。",
-    "translation": "Es difícil diferenciar el significado de las dos palabras."
+    "meaning": "distinción, diferenciación entre categorías (ej.: 男女の区別)",
+    "example": "最近[さいきん]は、 仕事[しごと]の 男女[だんじょ]の {{区別[くべつ]}}が 少[すく]なく なりました。",
+    "translation": "Últimamente se ha reducido la distinción entre hombres y mujeres en el trabajo."
   },
   {
     "id": "u09-16",
@@ -593,9 +593,9 @@
     "unit": 10,
     "word": "感[かん]じる",
     "reading": "かんじる",
-    "meaning": "sentir, percibir",
-    "example": "この 部屋[へや]は 少[すこ]し 寒[さむ]く {{感[かん]}}じます。",
-    "translation": "Esta habitación se siente un poco fría."
+    "meaning": "sentir; tener la impresión (de que…)",
+    "example": "最近[さいきん]、 仕事[しごと]が 大変[たいへん]だと {{感[かん]}}じて います。",
+    "translation": "Últimamente tengo la impresión de que el trabajo es duro."
   },
   {
     "id": "u10-04",
@@ -639,9 +639,9 @@
     "unit": 10,
     "word": "本来[ほんらい]",
     "reading": "ほんらい",
-    "meaning": "originalmente, por naturaleza, en realidad",
-    "example": "この 言葉[ことば]は {{本来[ほんらい]}}、 別[べつ]の 意味[いみ]で 使[つか]われて いました。",
-    "translation": "Originalmente, esta palabra se usaba con otro significado."
+    "meaning": "en principio, originalmente, en realidad",
+    "example": "{{本来[ほんらい]}}なら、 お客様[きゃくさま]には 「召[め]し上[あ]がって ください」と 言[い]うべきですが、 「いただいて ください」と 言[い]う 人[ひと]が 多[おお]いです。",
+    "translation": "En principio, al cliente se le debería decir 「召し上がってください」, pero mucha gente dice 「いただいてください」."
   },
   {
     "id": "u10-09",
