@@ -305,7 +305,7 @@
     {
       "id": "u07-f016",
       "unit": 7,
-      "segments": ["もし良[よ]い雑誌[ざっし]が", "、買[か]ってきてください。"],
+      "segments": ["もし良[い]い雑誌[ざっし]が", "、買[か]ってきてください。"],
       "answers": [["あったら", "あるなら"]],
       "distractors": ["あれば", "あると"],
       "translation": "Si hay una buena revista, por favor cómprala.",
