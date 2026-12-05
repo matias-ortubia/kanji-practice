@@ -1299,6 +1299,78 @@
       "distractors": [],
       "translation": "Salí sin llevar paraguas.",
       "explanation": "Vずに modifica al verbo principal."
+    },
+    {
+      "id": "u07-fm01",
+      "unit": 7,
+      "segments": [
+        "ごみを道[みち]に",
+        "ものだ。"
+      ],
+      "answers": [
+        "捨[す]てない"
+      ],
+      "distractors": [
+        "捨[す]てた",
+        "捨[す]てて",
+        "捨[す]てよう"
+      ],
+      "translation": "No se tira la basura en la calle.",
+      "explanation": "Vるものだ / Vないものだ: lo que se considera normal o correcto según el sentido común («se hace / no se hace»). Es más suave que べきだ. Con ない indica lo que no se hace."
+    },
+    {
+      "id": "u07-fm02",
+      "unit": 7,
+      "segments": [
+        "約束[やくそく]は",
+        "ものだ。"
+      ],
+      "answers": [
+        "守[まも]る"
+      ],
+      "distractors": [
+        "守[まも]らない",
+        "守[まも]って",
+        "守[まも]ろう"
+      ],
+      "translation": "Las promesas se cumplen.",
+      "explanation": "Vるものだ / Vないものだ: lo que se considera normal o correcto según el sentido común («se hace / no se hace»). Es más suave que べきだ."
+    },
+    {
+      "id": "u07-fm04",
+      "unit": 7,
+      "segments": [
+        "年上[としうえ]の人[ひと]には敬語[けいご]を",
+        "ものだ。"
+      ],
+      "answers": [
+        "使[つか]う"
+      ],
+      "distractors": [
+        "使[つか]わない",
+        "使[つか]って",
+        "使[つか]おう"
+      ],
+      "translation": "A las personas mayores se les habla con keigo.",
+      "explanation": "Vるものだ / Vないものだ: lo que se considera normal o correcto según el sentido común («se hace / no se hace»). Es más suave que べきだ."
+    },
+    {
+      "id": "u07-fm05",
+      "unit": 7,
+      "segments": [
+        "お年寄[としよ]りには席[せき]を",
+        "ものだ。"
+      ],
+      "answers": [
+        "譲[ゆず]る"
+      ],
+      "distractors": [
+        "譲[ゆず]って",
+        "譲[ゆず]ろう",
+        "譲[ゆず]らない"
+      ],
+      "translation": "A los ancianos se les cede el asiento.",
+      "explanation": "Vるものだ / Vないものだ: lo que se considera normal o correcto según el sentido común («se hace / no se hace»). Es más suave que べきだ."
     }
   ]
 }
