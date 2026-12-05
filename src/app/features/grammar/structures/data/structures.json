@@ -276,15 +276,6 @@
       "explanation": "Vないでほしい: quiero que otra persona no haga V."
     },
     {
-      "id": "u07-f013",
-      "unit": 7,
-      "segments": ["このボタンを", "、ドアが開[あ]きます。"],
-      "answers": [["押[お]すと", "押[お]せば", "押[お]したら"]],
-      "distractors": ["押[お]すなら"],
-      "translation": "Si presionas este botón, la puerta se abre.",
-      "explanation": "Con una máquina y un resultado automático, と es lo más típico; ば y たら también son posibles. なら no encaja: sirve para retomar un tema o dar un consejo, no para un resultado automático."
-    },
-    {
       "id": "u07-f014",
       "unit": 7,
       "segments": ["ドアを", "、中[なか]に猫[ねこ]がいました。"],
