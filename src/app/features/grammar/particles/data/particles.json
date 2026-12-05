@@ -1442,28 +1442,6 @@
       "explanation": "で indica la causa de estar ocupado. との relaciona 家族 con 時間. 一方で presenta otro aspecto de la situación."
     },
     {
-      "id": "u09-p009",
-      "unit": 9,
-      "segments": [
-        "男性[だんせい]",
-        "育児[いくじ]",
-        "参加[さんか]して欲[ほ]しいものです。"
-      ],
-      "answers": [
-        "にも",
-        "に"
-      ],
-      "distractors": [
-        "が",
-        "を",
-        "で",
-        "として",
-        "について"
-      ],
-      "translation": "Ojalá los hombres también participaran en la crianza de los hijos.",
-      "explanation": "Vて欲しいものだ expresa un deseo; に marca la actividad y にも a los hombres como participantes deseados."
-    },
-    {
       "id": "u09-p010",
       "unit": 9,
       "segments": [
@@ -1616,50 +1594,6 @@
       ],
       "translation": "Mi hermano menor me obligó a ordenar la habitación.",
       "explanation": "使役受身 indica obligación impuesta; に marca al causante y を el objeto."
-    },
-    {
-      "id": "u09-p017",
-      "unit": 9,
-      "segments": [
-        "もっと多[おお]くの人[ひと]",
-        "育児[いくじ]",
-        "参加[さんか]して欲[ほ]しいものです。"
-      ],
-      "answers": [
-        "に",
-        "に"
-      ],
-      "distractors": [
-        "が",
-        "を",
-        "で",
-        "として",
-        "について"
-      ],
-      "translation": "Ojalá más personas participaran en la crianza de los hijos.",
-      "explanation": "Vて欲しいものだ expresa un deseo intenso; に marca tanto al participante deseado como la actividad."
-    },
-    {
-      "id": "u09-p018",
-      "unit": 9,
-      "segments": [
-        "会社[かいしゃ]",
-        "、働[はたら]きやすい環境[かんきょう]",
-        "作[つく]って欲[ほ]しいものです。"
-      ],
-      "answers": [
-        "には",
-        "を"
-      ],
-      "distractors": [
-        "が",
-        "で",
-        "に",
-        "は",
-        "として"
-      ],
-      "translation": "Quisiera que las empresas crearan un entorno donde fuera fácil trabajar.",
-      "explanation": "Vて欲しいものだ expresa un deseo; には marca al destinatario enfatizado y を el objeto."
     },
     {
       "id": "u09-pr01",

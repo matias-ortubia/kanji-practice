@@ -25,18 +25,6 @@
       "explanation": "分かる no es una acción que se elija hacer, por eso va con ように."
     },
     {
-      "id": "u06-f003",
-      "unit": 6,
-      "segments": [
-        "早[はや]く風邪[かぜ]が治[なお]る",
-        "、薬[くすり]を飲[の]んで寝[ね]ました。"
-      ],
-      "answers": ["ように"],
-      "distractors": ["ために", "として", "まま", "によって"],
-      "translation": "Tomé la medicina y me acosté para que el resfriado se curara pronto.",
-      "explanation": "治る es un cambio que no depende de la voluntad de quien actúa. ように también expresa deseos: 早く治るように祈ります («ojalá te cures pronto»)."
-    },
-    {
       "id": "u06-f005",
       "unit": 6,
       "segments": ["窓[まど]を", "まま、出[で]かけてしまいました。"],
@@ -92,15 +80,6 @@
       "distractors": ["ように", "ため", "代[か]わりに", "ばかり"],
       "translation": "El Sr. Aoyama come de pie.",
       "explanation": "Vたまま: la acción principal ocurre manteniendo el estado de 立つ."
-    },
-    {
-      "id": "u06-fe02",
-      "unit": 6,
-      "segments": ["山田[やまだ]さんは10年前[ねんまえ]の", "だ。"],
-      "answers": ["まま"],
-      "distractors": ["ように", "ため", "ばかり", "代[か]わりに"],
-      "translation": "El Sr. Yamada sigue igual que hace 10 años.",
-      "explanation": "Nのまま = «igual que N, sin cambios»."
     },
     {
       "id": "u06-fe03",
@@ -452,15 +431,6 @@
       "explanation": "Vないでほしい: pedir que algo no se haga."
     },
     {
-      "id": "u07-fe05",
-      "unit": 7,
-      "segments": ["環境[かんきょう]を大切[たいせつ]にする社会[しゃかい]になって", "ものだ。"],
-      "answers": [["欲[ほ]しい", "ほしい"]],
-      "distractors": ["欲[ほ]しかった", "欲[ほ]しくない", "欲[ほ]しがる"],
-      "translation": "Ojalá nos convirtamos en una sociedad que cuide el medio ambiente.",
-      "explanation": "Vてほしいものだ: deseo sincero sobre otros o el mundo."
-    },
-    {
       "id": "u07-cl01",
       "unit": 7,
       "segments": ["昔[むかし]はよく川[かわ]で泳[およ]いだものだ。 ➜ ものだ ＝ ", ""],
@@ -486,15 +456,6 @@
       "distractors": ["recuerdo del pasado", "deseo", "cosa (objeto)"],
       "translation": "Cuando uno se queda dormido, todos se ponen nerviosos.",
       "explanation": "Describe lo que ocurre normalmente: verdad general."
-    },
-    {
-      "id": "u07-cl04",
-      "unit": 7,
-      "segments": ["給料[きゅうりょう]をもっと増[ふ]やして欲[ほ]しいものだ。 ➜ ものだ ＝ ", ""],
-      "answers": ["deseo"],
-      "distractors": ["recuerdo del pasado", "verdad general", "cosa (objeto)"],
-      "translation": "Ojalá aumentaran más el sueldo.",
-      "explanation": "Vてほしいものだ = deseo."
     },
     {
       "id": "u07-cl05",
@@ -829,15 +790,6 @@
       "distractors": ["言[い]わせて", "言[い]われて", "言[い]わない"],
       "translation": "En la reunión me hicieron dar mi opinión de repente y me puse muy nervioso.",
       "explanation": "言う → 言わされる (causativa-pasiva): te hacen decir algo."
-    },
-    {
-      "id": "u09-f008",
-      "unit": 9,
-      "segments": ["親[おや]には、いつまでも元気[げんき]で", "ものだ。"],
-      "answers": ["いてほしい"],
-      "distractors": ["いてほしくない", "いてもらう", "いてあげる"],
-      "translation": "Ojalá mis padres estén sanos para siempre.",
-      "explanation": "Vてほしいものだ expresa un deseo sentido hacia otra persona, con tono de «ojalá» o «cómo me gustaría que...»."
     },
     {
       "id": "u09-fr01",
